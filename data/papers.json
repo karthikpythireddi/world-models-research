@@ -321,7 +321,7 @@
       "authors": "Xuan Zhang, Wenxuan Zhang, See-Kiong Ng +1",
       "paper_url": "https://arxiv.org/abs/2606.30639v1",
       "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -597,7 +597,7 @@
       "authors": "Xuan Zhang, Zhijian Zhou, Lingfeng Qiao +6",
       "paper_url": "https://arxiv.org/abs/2606.27483v1",
       "venue": "Conference on EMNLP (EMNLP)",
-      "citations": 5,
+      "citations": 6,
       "code_url": ""
     },
     {
@@ -741,7 +741,7 @@
       "authors": "Guangfeng Cai, Kaibing Yang, Shuo He +4",
       "paper_url": "https://arxiv.org/abs/2606.25421v1",
       "venue": "Conference on EMNLP (EMNLP)",
-      "citations": 10,
+      "citations": 11,
       "code_url": ""
     },
     {
@@ -933,7 +933,7 @@
       "authors": "Haoran Zhang, Yifu Lu, Boyang Wang +5",
       "paper_url": "https://arxiv.org/abs/2606.23085v1",
       "venue": "",
-      "citations": 27,
+      "citations": 29,
       "code_url": ""
     },
     {
@@ -1593,7 +1593,7 @@
       "authors": "Xiaoxin Lu, Ranran Haoran Zhang, Rui Zhang",
       "paper_url": "https://arxiv.org/abs/2606.14574v1",
       "venue": "",
-      "citations": 2,
+      "citations": 3,
       "code_url": ""
     },
     {
@@ -1665,7 +1665,7 @@
       "authors": "Arnav Kumar Jain, Yilin Wu, Jesse Farebrother +2",
       "paper_url": "https://arxiv.org/abs/2606.13672v2",
       "venue": "",
-      "citations": 13,
+      "citations": 14,
       "code_url": ""
     },
     {
@@ -2433,7 +2433,7 @@
       "authors": "Ning Lu, Baijiong Lin, Shengcai Liu +9",
       "paper_url": "https://arxiv.org/abs/2606.02388v1",
       "venue": "Conference on EMNLP (EMNLP)",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -2577,7 +2577,7 @@
       "authors": "Junwon Seo, Sushant Veer, Ran Tian +6",
       "paper_url": "https://arxiv.org/abs/2606.00267v1",
       "venue": "",
-      "citations": 6,
+      "citations": 7,
       "code_url": ""
     },
     {
@@ -2733,7 +2733,7 @@
       "authors": "Tianzhuo Yang, Zihan Shen, Zirui Mi +7",
       "paper_url": "https://arxiv.org/abs/2605.29360v1",
       "venue": "",
-      "citations": 25,
+      "citations": 26,
       "code_url": ""
     },
     {
@@ -3453,7 +3453,7 @@
       "authors": "Fabio Rovai",
       "paper_url": "https://arxiv.org/abs/2605.15967v1",
       "venue": "",
-      "citations": 1,
+      "citations": 2,
       "code_url": ""
     },
     {
@@ -4461,7 +4461,7 @@
       "authors": "Yaxuan Li, Zhongyi Zhou, Yefei Chen +2",
       "paper_url": "https://arxiv.org/abs/2604.22152v1",
       "venue": "",
-      "citations": 24,
+      "citations": 25,
       "code_url": ""
     },
     {
@@ -4701,7 +4701,7 @@
       "authors": "Team HY-World, Chenjie Cao, Xuhui Zuo +42",
       "paper_url": "https://arxiv.org/abs/2604.14268v1",
       "venue": "",
-      "citations": 92,
+      "citations": 93,
       "code_url": ""
     },
     {
@@ -5013,7 +5013,7 @@
       "authors": "Wancong Zhang, Basile Terver, Artem Zholus +8",
       "paper_url": "https://arxiv.org/abs/2604.03208v2",
       "venue": "",
-      "citations": 89,
+      "citations": 90,
       "code_url": ""
     },
     {
@@ -5037,7 +5037,7 @@
       "authors": "Zihao Sheng, Xin Ye, Jingru Luo +2",
       "paper_url": "https://arxiv.org/abs/2604.02714v2",
       "venue": "ECCV 2026",
-      "citations": 38,
+      "citations": 39,
       "code_url": ""
     },
     {
@@ -6033,7 +6033,7 @@
       "authors": "Isaac R. Ward, Michelle Ho, Houjun Liu +7",
       "paper_url": "https://arxiv.org/abs/2603.06987v1",
       "venue": "the 2026",
-      "citations": 17,
+      "citations": 18,
       "code_url": ""
     },
     {
@@ -6141,7 +6141,7 @@
       "authors": "Samuel Garcin, Thomas Walker, Steven McDonagh +5",
       "paper_url": "https://arxiv.org/abs/2603.03482v2",
       "venue": "ICML",
-      "citations": 34,
+      "citations": 35,
       "code_url": ""
     },
     {
@@ -6501,7 +6501,7 @@
       "authors": "Shiyi Cao, Ziming Mao, Joseph E. Gonzalez +1",
       "paper_url": "https://arxiv.org/abs/2602.19128v2",
       "venue": "",
-      "citations": 44,
+      "citations": 45,
       "code_url": ""
     },
     {
@@ -6633,7 +6633,7 @@
       "authors": "Avinandan Bose, Shuyue Stella Li, Faeze Brahman +6",
       "paper_url": "https://arxiv.org/abs/2602.15012v1",
       "venue": "ICML",
-      "citations": 8,
+      "citations": 9,
       "code_url": ""
     },
     {
@@ -6657,7 +6657,7 @@
       "authors": "Zikai Xiao, Jianhong Tu, Chuhang Zou +7",
       "paper_url": "https://arxiv.org/abs/2602.14721v1",
       "venue": "ICML",
-      "citations": 40,
+      "citations": 41,
       "code_url": ""
     },
     {
@@ -7137,7 +7137,7 @@
       "authors": "Shenyuan Gao, William Liang, Kaiyuan Zheng +27",
       "paper_url": "https://arxiv.org/abs/2602.06949v1",
       "venue": "ICML",
-      "citations": 272,
+      "citations": 275,
       "code_url": ""
     },
     {
@@ -7233,7 +7233,7 @@
       "authors": "Xiao Yu, Baolin Peng, Ruize Xu +6",
       "paper_url": "https://arxiv.org/abs/2602.05842v2",
       "venue": "",
-      "citations": 40,
+      "citations": 41,
       "code_url": ""
     },
     {
@@ -7641,7 +7641,7 @@
       "authors": "Lin Li, Qihang Zhang, Yiming Luo +9",
       "paper_url": "https://arxiv.org/abs/2601.21998v2",
       "venue": "RSS",
-      "citations": 685,
+      "citations": 686,
       "code_url": ""
     },
     {
@@ -8097,7 +8097,7 @@
       "authors": "Rong Zhou, Dongping Chen, Zihan Jia +24",
       "paper_url": "https://arxiv.org/abs/2601.01321v1",
       "venue": "",
-      "citations": 36,
+      "citations": 37,
       "code_url": ""
     },
     {
@@ -8241,7 +8241,7 @@
       "authors": "Yufan He, Pengfei Guo, Mengya Xu +11",
       "paper_url": "https://arxiv.org/abs/2512.23162v4",
       "venue": "",
-      "citations": 42,
+      "citations": 43,
       "code_url": ""
     },
     {
@@ -8289,7 +8289,7 @@
       "authors": "Jintao Chen, Junjun Hu, Haochen Bai +11",
       "paper_url": "https://arxiv.org/abs/2512.21714v2",
       "venue": "",
-      "citations": 33,
+      "citations": 34,
       "code_url": ""
     },
     {
@@ -8349,7 +8349,7 @@
       "authors": "Yixia Li, Hongru Wang, Jiahao Qiu +7",
       "paper_url": "https://arxiv.org/abs/2512.18832v2",
       "venue": "conference - Association for Computational Linguistics. Meeting",
-      "citations": 61,
+      "citations": 62,
       "code_url": ""
     },
     {
@@ -8481,7 +8481,7 @@
       "authors": "Hongzhe Bi, Hengkai Tan, Shenghao Xie +13",
       "paper_url": "https://arxiv.org/abs/2512.13030v2",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 517,
+      "citations": 518,
       "code_url": ""
     },
     {
@@ -8565,7 +8565,7 @@
       "authors": "Shuhan Tan, Kashyap Chitta, Yuxiao Chen +8",
       "paper_url": "https://arxiv.org/abs/2512.10226v2",
       "venue": "CVPR 2026",
-      "citations": 29,
+      "citations": 30,
       "code_url": ""
     },
     {
@@ -8997,7 +8997,7 @@
       "authors": "Jiahua Wang, Leqi Zheng, Jialong Wu +2",
       "paper_url": "https://arxiv.org/abs/2512.00883v3",
       "venue": "",
-      "citations": 11,
+      "citations": 12,
       "code_url": ""
     },
     {
@@ -9237,7 +9237,7 @@
       "authors": "Mohammad Areeb Qazi, Maryam Nadeem, Mohammad Yaqub",
       "paper_url": "https://arxiv.org/abs/2511.16333v1",
       "venue": "",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -9333,7 +9333,7 @@
       "authors": "Wei-Cheng Tseng, Jinwei Gu, Qinsheng Zhang +4",
       "paper_url": "https://arxiv.org/abs/2511.11520v3",
       "venue": "",
-      "citations": 41,
+      "citations": 42,
       "code_url": ""
     },
     {
@@ -9645,7 +9645,7 @@
       "authors": "Yucen Wang, Fengming Zhang, De-Chuan Zhan +3",
       "paper_url": "https://arxiv.org/abs/2510.26433v2",
       "venue": "ICML",
-      "citations": 24,
+      "citations": 25,
       "code_url": ""
     },
     {
@@ -9921,7 +9921,7 @@
       "authors": "Kangrui Wang, Pingyue Zhang, Zihan Wang +13",
       "paper_url": "https://arxiv.org/abs/2510.16907v1",
       "venue": "NeurIPS 2025",
-      "citations": 111,
+      "citations": 112,
       "code_url": ""
     },
     {
@@ -9969,7 +9969,7 @@
       "authors": "Shiqi Chen, Tongyao Zhu, Zian Wang +7",
       "paper_url": "https://arxiv.org/abs/2510.15047v1",
       "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
-      "citations": 39,
+      "citations": 40,
       "code_url": ""
     },
     {
@@ -10233,7 +10233,7 @@
       "authors": "Wolfgang Lehrach, Daniel Hennes, Miguel Lazaro-Gredilla +13",
       "paper_url": "https://arxiv.org/abs/2510.04542v1",
       "venue": "ICLR",
-      "citations": 47,
+      "citations": 48,
       "code_url": ""
     },
     {
@@ -10365,7 +10365,7 @@
       "authors": "Danijar Hafner, Wilson Yan, Timothy Lillicrap",
       "paper_url": "https://arxiv.org/abs/2509.24527v1",
       "venue": "",
-      "citations": 223,
+      "citations": 224,
       "code_url": ""
     },
     {
@@ -10833,7 +10833,7 @@
       "authors": "Quanjian Song, Xinyu Wang, Donghao Zhou +3",
       "paper_url": "https://arxiv.org/abs/2508.17588v2",
       "venue": "",
-      "citations": 11,
+      "citations": 12,
       "code_url": ""
     },
     {
@@ -10845,7 +10845,7 @@
       "authors": "Ziyang Luo, Zhiqi Shen, Wenzhuo Yang +7",
       "paper_url": "https://arxiv.org/abs/2508.14704v1",
       "venue": "",
-      "citations": 151,
+      "citations": 152,
       "code_url": ""
     },
     {
@@ -11025,7 +11025,7 @@
       "authors": "Mingkai Deng, Jinyu Hou, Zhiting Hu +1",
       "paper_url": "https://arxiv.org/abs/2507.23773v3",
       "venue": "",
-      "citations": 26,
+      "citations": 27,
       "code_url": ""
     },
     {
@@ -11145,7 +11145,7 @@
       "authors": "Lance Ying, Katherine M. Collins, Prafull Sharma +11",
       "paper_url": "https://arxiv.org/abs/2507.12821v2",
       "venue": "",
-      "citations": 32,
+      "citations": 33,
       "code_url": ""
     },
     {
@@ -11841,7 +11841,7 @@
       "authors": "Jan Robine, Marc H\u00f6ftmann, Stefan Harmeling",
       "paper_url": "https://arxiv.org/abs/2506.02612v1",
       "venue": "ICLR 2025",
-      "citations": 5,
+      "citations": 6,
       "code_url": ""
     },
     {
@@ -11961,7 +11961,7 @@
       "authors": "Julian Quevedo, Ansh Kumar Sharma, Yixiang Sun +3",
       "paper_url": "https://arxiv.org/abs/2506.00613v3",
       "venue": "ICLR",
-      "citations": 158,
+      "citations": 159,
       "code_url": ""
     },
     {
@@ -11985,7 +11985,7 @@
       "authors": "Xiao Yu, Baolin Peng, Ruize Xu +5",
       "paper_url": "https://arxiv.org/abs/2506.00320v3",
       "venue": "",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -12177,7 +12177,7 @@
       "authors": "Ruijie Zheng, Jing Wang, Scott Reed +18",
       "paper_url": "https://arxiv.org/abs/2505.15659v1",
       "venue": "CoRL",
-      "citations": 218,
+      "citations": 219,
       "code_url": ""
     },
     {
@@ -12297,7 +12297,7 @@
       "authors": "Yuhang Huang, Jiazhao Zhang, Shilong Zou +3",
       "paper_url": "https://arxiv.org/abs/2505.11528v6",
       "venue": "CoRL 2025",
-      "citations": 52,
+      "citations": 53,
       "code_url": ""
     },
     {
@@ -12345,7 +12345,7 @@
       "authors": "Siyuan Zhou, Yilun Du, Yuncong Yang +4",
       "paper_url": "https://arxiv.org/abs/2505.05495v1",
       "venue": "NeurIPS",
-      "citations": 50,
+      "citations": 51,
       "code_url": ""
     },
     {
@@ -12669,7 +12669,7 @@
       "authors": "Chuning Zhu, Raymond Yu, Siyuan Feng +3",
       "paper_url": "https://arxiv.org/abs/2504.02792v3",
       "venue": "RSS",
-      "citations": 467,
+      "citations": 469,
       "code_url": ""
     },
     {
@@ -12741,7 +12741,7 @@
       "authors": "Lloyd Russell, Anthony Hu, Lorenzo Bertoni +4",
       "paper_url": "https://arxiv.org/abs/2503.20523v1",
       "venue": "",
-      "citations": 282,
+      "citations": 284,
       "code_url": ""
     },
     {
@@ -12789,7 +12789,7 @@
       "authors": "Shenyuan Gao, Siyuan Zhou, Yilun Du +2",
       "paper_url": "https://arxiv.org/abs/2503.18938v4",
       "venue": "ICML 2025",
-      "citations": 177,
+      "citations": 178,
       "code_url": ""
     },
     {
@@ -12909,7 +12909,7 @@
       "authors": "Siyin Wang, Zhaoye Fei, Qinyuan Cheng +4",
       "paper_url": "https://arxiv.org/abs/2503.10480v1",
       "venue": "conference - Association for Computational Linguistics. Meeting",
-      "citations": 43,
+      "citations": 44,
       "code_url": ""
     },
     {
@@ -12969,7 +12969,7 @@
       "authors": "Qi Wang, Zhipeng Zhang, Baao Xie +6",
       "paper_url": "https://arxiv.org/abs/2503.08751v3",
       "venue": "ICCV 2025",
-      "citations": 13,
+      "citations": 14,
       "code_url": ""
     },
     {
@@ -13041,7 +13041,7 @@
       "authors": "Maxime Burchi, Radu Timofte",
       "paper_url": "https://arxiv.org/abs/2503.04416v2",
       "venue": "ICLR",
-      "citations": 43,
+      "citations": 45,
       "code_url": ""
     },
     {
@@ -13053,7 +13053,7 @@
       "authors": "Fabian Domberg, Georg Schildbach",
       "paper_url": "https://arxiv.org/abs/2503.02552v1",
       "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "citations": 9,
+      "citations": 10,
       "code_url": ""
     },
     {
@@ -13149,7 +13149,7 @@
       "authors": "Aidan Scannell, Mohammadreza Nakhaei, Kalle Kujanp\u00e4\u00e4 +4",
       "paper_url": "https://arxiv.org/abs/2503.00653v1",
       "venue": "ICLR 2025",
-      "citations": 19,
+      "citations": 20,
       "code_url": ""
     },
     {
@@ -13617,7 +13617,7 @@
       "authors": "Leonardo Barcellona, Andrii Zadaianchuk, Davide Allegro +3",
       "paper_url": "https://arxiv.org/abs/2412.14957v2",
       "venue": "UvA-DARE (University of Amsterdam)",
-      "citations": 72,
+      "citations": 73,
       "code_url": ""
     },
     {
@@ -13665,7 +13665,7 @@
       "authors": "Mariam Hassan, Sebastian Stapf, Ahmad Rahimi +17",
       "paper_url": "https://arxiv.org/abs/2412.11198v1",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 115,
+      "citations": 117,
       "code_url": ""
     },
     {
@@ -13821,7 +13821,7 @@
       "authors": "Chaojun Ni, Guosheng Zhao, Xiaofeng Wang +13",
       "paper_url": "https://arxiv.org/abs/2411.19548v1",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 140,
+      "citations": 141,
       "code_url": ""
     },
     {
@@ -13953,7 +13953,7 @@
       "authors": "Anson Lei, Bernhard Sch\u00f6lkopf, Ingmar Posner",
       "paper_url": "https://arxiv.org/abs/2411.06890v3",
       "venue": "NeurIPS",
-      "citations": 19,
+      "citations": 20,
       "code_url": ""
     },
     {
@@ -13965,7 +13965,7 @@
       "authors": "Yu Gu, Kai Zhang, Yuting Ning +9",
       "paper_url": "https://arxiv.org/abs/2411.06559v2",
       "venue": "Transactions on machine learning research",
-      "citations": 209,
+      "citations": 210,
       "code_url": ""
     },
     {
@@ -13989,7 +13989,7 @@
       "authors": "Gaoyue Zhou, Hengkai Pan, Yann LeCun +1",
       "paper_url": "https://arxiv.org/abs/2411.04983v2",
       "venue": "ICML",
-      "citations": 750,
+      "citations": 752,
       "code_url": ""
     },
     {
@@ -14073,7 +14073,7 @@
       "authors": "Yichao Liang, Nishanth Kumar, Hao Tang +5",
       "paper_url": "https://arxiv.org/abs/2410.23156v2",
       "venue": "ICLR 2025",
-      "citations": 68,
+      "citations": 69,
       "code_url": ""
     },
     {
@@ -14169,7 +14169,7 @@
       "authors": "Guosheng Zhao, Chaojun Ni, Xiaofeng Wang +9",
       "paper_url": "https://arxiv.org/abs/2410.13571v3",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 187,
+      "citations": 188,
       "code_url": ""
     },
     {
@@ -14181,7 +14181,7 @@
       "authors": "Hyungjoo Chae, Namyoung Kim, Kai Tzu-iunn Ong +6",
       "paper_url": "https://arxiv.org/abs/2410.13232v2",
       "venue": "ICLR 2025",
-      "citations": 183,
+      "citations": 184,
       "code_url": ""
     },
     {
@@ -14481,7 +14481,7 @@
       "authors": "Xinyang Gu, Yen-Jen Wang, Xiang Zhu +4",
       "paper_url": "https://arxiv.org/abs/2408.14472v1",
       "venue": "RSS",
-      "citations": 165,
+      "citations": 166,
       "code_url": ""
     },
     {
@@ -14589,7 +14589,7 @@
       "authors": "Chenyang Cao, Yucheng Xin, Silang Wu +4",
       "paper_url": "https://arxiv.org/abs/2407.04942v2",
       "venue": "ICLR2025",
-      "citations": 7,
+      "citations": 8,
       "code_url": ""
     },
     {
@@ -14721,7 +14721,7 @@
       "authors": "Fangqi Zhu, Hongtao Wu, Song Guo +3",
       "paper_url": "https://arxiv.org/abs/2406.14540v2",
       "venue": "IEEE/CVF ICCV (ICCV)",
-      "citations": 260,
+      "citations": 261,
       "code_url": ""
     },
     {
@@ -14817,7 +14817,7 @@
       "authors": "Jiannan Xiang, Guangyi Liu, Yi Gu +10",
       "paper_url": "https://arxiv.org/abs/2406.09455v1",
       "venue": "",
-      "citations": 126,
+      "citations": 127,
       "code_url": ""
     },
     {
@@ -14865,7 +14865,7 @@
       "authors": "Keyon Vafa, Justin Y. Chen, Ashesh Rambachan +2",
       "paper_url": "https://arxiv.org/abs/2406.03689v3",
       "venue": "NeurIPS",
-      "citations": 248,
+      "citations": 249,
       "code_url": ""
     },
     {
@@ -14985,7 +14985,7 @@
       "authors": "Jialong Wu, Shaofeng Yin, Ningya Feng +4",
       "paper_url": "https://arxiv.org/abs/2405.15223v3",
       "venue": "NeurIPS 2024",
-      "citations": 268,
+      "citations": 269,
       "code_url": ""
     },
     {
@@ -15021,7 +15021,7 @@
       "authors": "Eloi Alonso, Adam Jelley, Vincent Micheli +4",
       "paper_url": "https://arxiv.org/abs/2405.12399v2",
       "venue": "NeurIPS 2024",
-      "citations": 568,
+      "citations": 570,
       "code_url": ""
     },
     {
@@ -15177,7 +15177,7 @@
       "authors": "Anson Lei, Frederik Nolte, Bernhard Sch\u00f6lkopf +1",
       "paper_url": "https://arxiv.org/abs/2404.15109v1",
       "venue": "",
-      "citations": 4,
+      "citations": 5,
       "code_url": ""
     },
     {
@@ -15285,7 +15285,7 @@
       "authors": "Zohar Rimon, Tom Jurgenson, Orr Krupnik +2",
       "paper_url": "https://arxiv.org/abs/2403.09859v1",
       "venue": "ICLR",
-      "citations": 27,
+      "citations": 28,
       "code_url": ""
     },
     {
@@ -15297,7 +15297,7 @@
       "authors": "Haoyu Zhen, Xiaowen Qiu, Peihao Chen +5",
       "paper_url": "https://arxiv.org/abs/2403.09631v1",
       "venue": "ICML",
-      "citations": 513,
+      "citations": 516,
       "code_url": ""
     },
     {
@@ -15393,7 +15393,7 @@
       "authors": "Qifeng Li, Xiaosong Jia, Shaobo Wang +1",
       "paper_url": "https://arxiv.org/abs/2402.16720v2",
       "venue": "ECCV 2024",
-      "citations": 208,
+      "citations": 210,
       "code_url": ""
     },
     {
@@ -15405,7 +15405,7 @@
       "authors": "Hao Tang, Darren Key, Kevin Ellis",
       "paper_url": "https://arxiv.org/abs/2402.12275v3",
       "venue": "NeurIPS",
-      "citations": 216,
+      "citations": 217,
       "code_url": ""
     },
     {
@@ -15417,7 +15417,7 @@
       "authors": "Jonathan Richens, Tom Everitt",
       "paper_url": "https://arxiv.org/abs/2402.10877v7",
       "venue": "ICLR 2024",
-      "citations": 143,
+      "citations": 144,
       "code_url": ""
     },
     {
@@ -15477,7 +15477,7 @@
       "authors": "Zihan Ding, Amy Zhang, Yuandong Tian +1",
       "paper_url": "https://arxiv.org/abs/2402.03570v4",
       "venue": "",
-      "citations": 90,
+      "citations": 91,
       "code_url": ""
     },
     {
@@ -15537,7 +15537,7 @@
       "authors": "Tianhe Ren, Shilong Liu, Ailing Zeng +14",
       "paper_url": "https://arxiv.org/abs/2401.14159v1",
       "venue": "",
-      "citations": 2025,
+      "citations": 2031,
       "code_url": ""
     },
     {
@@ -15609,7 +15609,7 @@
       "authors": "Jyothir S, Siddhartha Jalagam, Yann LeCun +1",
       "paper_url": "https://arxiv.org/abs/2312.17227v1",
       "venue": "",
-      "citations": 27,
+      "citations": 28,
       "code_url": ""
     },
     {
@@ -15825,7 +15825,7 @@
       "authors": "Nicklas Hansen, Hao Su, Xiaolong Wang",
       "paper_url": "https://arxiv.org/abs/2310.16828v2",
       "venue": "ICLR 2024",
-      "citations": 1010,
+      "citations": 1013,
       "code_url": ""
     },
     {
@@ -15873,7 +15873,7 @@
       "authors": "Weipu Zhang, Gang Wang, Jian Sun +2",
       "paper_url": "https://arxiv.org/abs/2310.09615v1",
       "venue": "NeurIPS",
-      "citations": 209,
+      "citations": 210,
       "code_url": ""
     },
     {
@@ -15945,7 +15945,7 @@
       "authors": "Anthony Hu, Lloyd Russell, Hudson Yeo +5",
       "paper_url": "https://arxiv.org/abs/2309.17080v1",
       "venue": "",
-      "citations": 1012,
+      "citations": 1014,
       "code_url": ""
     },
     {
@@ -16137,7 +16137,7 @@
       "authors": "Lionel Wong, Gabriel Grand, Alexander K. Lew +4",
       "paper_url": "https://arxiv.org/abs/2306.12672v2",
       "venue": "",
-      "citations": 218,
+      "citations": 219,
       "code_url": ""
     },
     {
@@ -16233,7 +16233,7 @@
       "authors": "Qi Wang, Junming Yang, Yunbo Wang +3",
       "paper_url": "https://arxiv.org/abs/2305.15260v4",
       "venue": "NeurIPS 2024",
-      "citations": 13,
+      "citations": 14,
       "code_url": ""
     },
     {
@@ -16245,7 +16245,7 @@
       "authors": "Shibo Hao, Yi Gu, Haodi Ma +4",
       "paper_url": "https://arxiv.org/abs/2305.14992v2",
       "venue": "EMNLP 2023",
-      "citations": 1505,
+      "citations": 1506,
       "code_url": ""
     },
     {
@@ -16257,7 +16257,7 @@
       "authors": "Lin Guan, Karthik Valmeekam, Sarath Sreedharan +1",
       "paper_url": "https://arxiv.org/abs/2305.14909v2",
       "venue": "NeurIPS 2023",
-      "citations": 439,
+      "citations": 440,
       "code_url": ""
     },
     {
@@ -16389,7 +16389,7 @@
       "authors": "Jan Robine, Marc H\u00f6ftmann, Tobias Uelwer +1",
       "paper_url": "https://arxiv.org/abs/2303.07109v1",
       "venue": "ICLR 2023",
-      "citations": 221,
+      "citations": 222,
       "code_url": ""
     },
     {
@@ -16449,7 +16449,7 @@
       "authors": "Younggyo Seo, Junsu Kim, Stephen James +3",
       "paper_url": "https://arxiv.org/abs/2302.02408v2",
       "venue": "ICML 2023",
-      "citations": 141,
+      "citations": 142,
       "code_url": ""
     },
     {
@@ -16533,7 +16533,7 @@
       "authors": "Danijar Hafner, Jurgis Pasukonis, Jimmy Ba +1",
       "paper_url": "https://arxiv.org/abs/2301.04104v2",
       "venue": "Nature",
-      "citations": 2988,
+      "citations": 2995,
       "code_url": ""
     },
     {
@@ -16725,7 +16725,7 @@
       "authors": "Younggyo Seo, Danijar Hafner, Hao Liu +4",
       "paper_url": "https://arxiv.org/abs/2206.14244v3",
       "venue": "CoRL 2022",
-      "citations": 241,
+      "citations": 242,
       "code_url": ""
     },
     {
@@ -16737,7 +16737,7 @@
       "authors": "Philipp Wu, Alejandro Escontrela, Danijar Hafner +2",
       "paper_url": "https://arxiv.org/abs/2206.14176v1",
       "venue": "CoRL",
-      "citations": 688,
+      "citations": 691,
       "code_url": ""
     },
     {
@@ -16749,7 +16749,7 @@
       "authors": "Cansu Sancaktar, Sebastian Blaes, Georg Martius",
       "paper_url": "https://arxiv.org/abs/2206.11403v2",
       "venue": "NeurIPS 2022",
-      "citations": 56,
+      "citations": 57,
       "code_url": ""
     },
     {
@@ -16761,7 +16761,7 @@
       "authors": "Anson Lei, Bernhard Sch\u00f6lkopf, Ingmar Posner",
       "paper_url": "https://arxiv.org/abs/2206.11131v1",
       "venue": "Transactions on machine learning research",
-      "citations": 21,
+      "citations": 22,
       "code_url": ""
     },
     {
@@ -16857,7 +16857,7 @@
       "authors": "Jung Yeon Park, Ondrej Biza, Linfeng Zhao +2",
       "paper_url": "https://arxiv.org/abs/2204.11371v2",
       "venue": "ICML 2022",
-      "citations": 67,
+      "citations": 68,
       "code_url": ""
     },
     {
@@ -17181,7 +17181,7 @@
       "authors": "Danijar Hafner, Timothy Lillicrap, Mohammad Norouzi +1",
       "paper_url": "https://arxiv.org/abs/2010.02193v4",
       "venue": "ICLR 2021",
-      "citations": 1639,
+      "citations": 1641,
       "code_url": ""
     },
     {
@@ -17193,7 +17193,7 @@
       "authors": "Zhixuan Lin, Yi-Fu Wu, Skand Peri +3",
       "paper_url": "https://arxiv.org/abs/2010.02054v1",
       "venue": "ICML 2020",
-      "citations": 102,
+      "citations": 104,
       "code_url": ""
     },
     {
@@ -17217,7 +17217,7 @@
       "authors": "Ramanan Sekar, Oleh Rybkin, Kostas Daniilidis +3",
       "paper_url": "https://arxiv.org/abs/2005.05960v2",
       "venue": "ICML 2020",
-      "citations": 598,
+      "citations": 601,
       "code_url": ""
     },
     {
@@ -17289,7 +17289,7 @@
       "authors": "Jindong Jiang, Sepehr Janghorbani, Gerard de Melo +1",
       "paper_url": "https://arxiv.org/abs/1910.02384v4",
       "venue": "ICLR 2020",
-      "citations": 148,
+      "citations": 150,
       "code_url": ""
     },
     {
@@ -17385,7 +17385,7 @@
       "authors": "David Ha, J\u00fcrgen Schmidhuber",
       "paper_url": "https://arxiv.org/abs/1809.01999v1",
       "venue": "NIPS 2018",
-      "citations": 1555,
+      "citations": 1557,
       "code_url": ""
     },
     {
@@ -17421,7 +17421,7 @@
       "authors": "David Ha, J\u00fcrgen Schmidhuber",
       "paper_url": "https://arxiv.org/abs/1803.10122v4",
       "venue": "",
-      "citations": 2703,
+      "citations": 2708,
       "code_url": ""
     },
     {
@@ -18633,7 +18633,7 @@
       "authors": "Byeongguk Jeon, Seonghyeon Ye, JaeHyeok Doo +4",
       "paper_url": "https://arxiv.org/abs/2607.01060v1",
       "venue": "ICML 2026",
-      "citations": 18,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -18993,7 +18993,7 @@
       "authors": "Chanh Nguyen, Shutong Jin, Florian T. Pokorny +1",
       "paper_url": "https://arxiv.org/abs/2603.19418v1",
       "venue": "",
-      "citations": 4,
+      "citations": 5,
       "code_url": ""
     },
     {
@@ -19137,7 +19137,7 @@
       "authors": " Gemini Robotics Team, Krzysztof Choromanski, Coline Devin +20",
       "paper_url": "https://arxiv.org/abs/2512.10675v2",
       "venue": "",
-      "citations": 102,
+      "citations": 103,
       "code_url": ""
     },
     {
@@ -19209,7 +19209,7 @@
       "authors": "Zhuoyang Liu, Jiaming Liu, Jiadong Xu +10",
       "paper_url": "https://arxiv.org/abs/2509.26642v2",
       "venue": "Proceedings - IEEE ICRA/Proceedings",
-      "citations": 37,
+      "citations": 38,
       "code_url": ""
     },
     {
@@ -19293,7 +19293,7 @@
       "authors": "Dongxiu Liu, Haoyi Niu, Zhihao Wang +6",
       "paper_url": "https://arxiv.org/abs/2505.06861v2",
       "venue": "ICML 2025",
-      "citations": 23,
+      "citations": 25,
       "code_url": ""
     },
     {
@@ -19557,7 +19557,7 @@
       "authors": "Oier Mees, Lukas Hermann, Erick Rosete-Beas +1",
       "paper_url": "https://arxiv.org/abs/2112.03227v4",
       "venue": "IEEE Robotics and Automation Letters",
-      "citations": 1085,
+      "citations": 1088,
       "code_url": ""
     },
     {
@@ -19905,7 +19905,7 @@
       "authors": " GigaWorld Team, Angyuan Ma, Boyuan Wang +24",
       "paper_url": "https://arxiv.org/abs/2607.02642v1",
       "venue": "",
-      "citations": 35,
+      "citations": 36,
       "code_url": ""
     },
     {
@@ -20241,7 +20241,7 @@
       "authors": "Anxing Xiao, Hanbo Zhang, Tianrun Hu +1",
       "paper_url": "https://arxiv.org/abs/2607.06501v1",
       "venue": "RSS",
-      "citations": 10,
+      "citations": 11,
       "code_url": ""
     },
     {
@@ -20601,7 +20601,7 @@
       "authors": "Byeongguk Jeon, Seonghyeon Ye, JaeHyeok Doo +4",
       "paper_url": "https://arxiv.org/abs/2607.01060v2",
       "venue": "",
-      "citations": 18,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -20685,7 +20685,7 @@
       "authors": "Byeongguk Jeon, Seonghyeon Ye, JaeHyeok Doo +4",
       "paper_url": "https://arxiv.org/abs/2607.01060v3",
       "venue": "",
-      "citations": 18,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -20841,7 +20841,7 @@
       "authors": "Byeongguk Jeon, Seonghyeon Ye, JaeHyeok Doo +4",
       "paper_url": "https://arxiv.org/abs/2607.01060v4",
       "venue": "",
-      "citations": 18,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -20997,7 +20997,7 @@
       "authors": "Priyanka V. Setty, Arvind Ramanathan, Ian Foster +1",
       "paper_url": "https://arxiv.org/abs/2607.15620v1",
       "venue": "",
-      "citations": 4,
+      "citations": 5,
       "code_url": ""
     },
     {
@@ -21009,7 +21009,7 @@
       "authors": "Letian Cheng, Qi Zhang, Yisen Wang",
       "paper_url": "https://arxiv.org/abs/2607.17973v1",
       "venue": "",
-      "citations": 14,
+      "citations": 15,
       "code_url": ""
     },
     {
@@ -21045,7 +21045,7 @@
       "authors": "Qing Zong, Yue Guo, Mengxin Yang +2",
       "paper_url": "https://arxiv.org/abs/2607.17250v1",
       "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
-      "citations": 3,
+      "citations": 4,
       "code_url": ""
     },
     {
@@ -21189,7 +21189,7 @@
       "authors": "Guanxiong Chen, Qianjun Xia, Jiawei Peng +20",
       "paper_url": "https://arxiv.org/abs/2607.19190v1",
       "venue": "",
-      "citations": 44,
+      "citations": 46,
       "code_url": ""
     },
     {
@@ -21345,7 +21345,7 @@
       "authors": "Guanxiong Chen, Qianjun Xia, Jiawei Peng +20",
       "paper_url": "https://arxiv.org/abs/2607.19190v2",
       "venue": "",
-      "citations": 44,
+      "citations": 46,
       "code_url": ""
     },
     {
@@ -21405,7 +21405,7 @@
       "authors": "Mykola Khandoga, Yevhen Kostiuk, Anton Polishko +4",
       "paper_url": "https://arxiv.org/abs/2607.20441v1",
       "venue": "UNLP 2026",
-      "citations": 1,
+      "citations": 2,
       "code_url": ""
     },
     {
@@ -21501,7 +21501,7 @@
       "authors": "Guanxiong Chen, Qianjun Xia, Jiawei Peng +21",
       "paper_url": "https://arxiv.org/abs/2607.19190v3",
       "venue": "",
-      "citations": 44,
+      "citations": 46,
       "code_url": ""
     },
     {
@@ -21753,7 +21753,7 @@
       "authors": "Yushan Liu, Peibo Sun, Xintao Chao +8",
       "paper_url": "https://arxiv.org/abs/2607.26789v1",
       "venue": "",
-      "citations": 22,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -44615,8 +44615,716 @@
       "venue": "",
       "citations": 0,
       "code_url": null
+    },
+    {
+      "paperId": "2612.22219v1",
+      "title": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials",
+      "abstract": "Early in a trial, few control patients are available, yet the treatment effect still has to be estimated. In this paper, we study when virtual control patients from a patient model give a reliable treatment effect. We judge them by the hazard ratio of the trial rather than by patient-level accuracy. We propose a patient world model that simulates monthly laboratory values, progression and death. We combine it with a hybrid design in which a few real controls correct the risk level of the model. We test both on public oncology trials from Project Data Sphere. The data cover 72 trials (43,793 patients), each hidden from training, and ten randomized trials among them provide the real hazard ratios. We further perform zero-shot testing on R0, a 4B-parameter clinical language model pretrained on IQVIA patient health records that contain no clinical-trial data. As a fully virtual control, the world model gives the most accurate hazard ratios for progression-free survival (median bias 0.098 against 0.327 for gradient boosting). With 10% of the real controls, its 95% intervals are 26% narrower than with these controls alone, the bias is lower, and coverage is 100%. Without fine-tuning, R0 ranks patients by overall survival as well as the models trained on the trials, and its intervals in the hybrid design are 11% narrower. A patient model can thus sharpen the estimate of a treatment effect when only a few randomized controls are available.",
+      "year": 2026,
+      "pub_date": "2026-12-14T13:16:44Z",
+      "authors": "Yunlong Wang, David Ka-Wai Yung, Jay Nanavati +5",
+      "paper_url": "https://arxiv.org/abs/2612.22219v1",
+      "venue": "AAAI",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.22006v1",
+      "title": "A World-modelling Account of Long-term Theory of Mind in Humans and Machines",
+      "abstract": "Social coordination depends on tracking what others learn about the world and about one another. How accumulated social experience supports accurate and efficient judgements about other minds remains unclear. Here we investigate long-term theory of mind in people and language models across evolving social interactions. Even at a fixed order of attribution, language models are less accurate when they must combine more perspectives, and competing information further disrupts their judgements. By formulating world modelling and mental-state inference as sequential state estimation, we derive a cognitively inspired mental world model that continually updates a structured memory of others' perspectives. Reusing the memory improves accuracy and token efficiency across representative open and proprietary language models, with accuracy gains extending to multi-party conversations, human-authored dialogue and multi-agent gameplay. With the same base model, accuracy rises from 69.4% to 98.6% while token use per question falls by 72%. In a human pilot, participants who spontaneously record each update and its audience, mirroring the model's memory structure, outperform their peers on higher-order questions. Given a completed record, participants who filter evidence one perspective at a time, following the model's procedure, likewise outperform their peers. These findings provide a computational basis for understanding and building social intelligence, linking what individuals learn about other minds to what they can achieve collectively.",
+      "year": 2026,
+      "pub_date": "2026-12-14T11:15:59Z",
+      "authors": "Zhengqi Wang, Hao Liu, Shanshan You +6",
+      "paper_url": "https://arxiv.org/abs/2612.22006v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.21472v1",
+      "title": "Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin",
+      "abstract": "Industrial roller kilns exhibit strong multi-zone coupling, large thermal inertia, and unobservable internal product states, so conventional zone-wise PID controllers tracking fixed gas setpoints cannot directly optimize product firing quality. We propose a closed-loop framework combining a lightweight physics-aware spatio-temporal world model with grouped Model Predictive Path Integral (MPPI) control, evaluated on a 20-zone mechanistic kiln physics twin. The world model (617,417 trainable parameters) integrates a structured physical transport attention bias, a multi-scale 800 s horizon (terminal RMSE 5.22 K), and a three-head bootstrap ensemble whose uncalibrated dispersion penalizes out-of-distribution rollouts. Using 28-dimensional grouped temporal splines, the controller steers the slab core temperature, estimated by a mismatched two-node Eulerian soft sensor, into [1237.94, 1267.94] K while penalizing thermal gradients, gas excursions, and control jitter. Across n = 10 independent seeds with common random numbers, WM-MPPI reaches 0.787 +/- 0.088 core-window occupancy (inner-margin band 0.613 +/- 0.096, zero over-firing) vs. 0.649 (gas PID), 0.718 (cascade PID), and 0.695 (LQ-MPC), and cuts gradient exceedance gap44 to 0.51 K*min (98.0%-99.5% reduction, aided by a conservative soft-sensor bias), with per-metric Holm-corrected Wilcoxon p_holm = 0.0059 (m = 3), zero gas violations, no significant energy difference detected (p_holm = 0.1934, shifts < 0.4%), and a shared 8/10 hard-constraint pass rate across all arms (two extreme fuel-drift seeds). Gradient bias calibration yields 0/3 gate support yet exposes a core-gradient-gas physical trade-off. On a 4 GB GPU (K = 256), P99 latency is 4.64 s end-to-end and 5.29-5.85 s under synchronized profiling (1.7x-2.2x margin in the 10 s cycle). All results are simulation-only and not plant-ready.",
+      "year": 2026,
+      "pub_date": "2026-12-14T04:35:09Z",
+      "authors": "Zhiyi Cheng, Shun Cheng",
+      "paper_url": "https://arxiv.org/abs/2612.21472v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.21440v1",
+      "title": "WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them",
+      "abstract": "A control policy trained on one robot usually fails on a changed one. Two recent ideas repair such a policy from opposite ends: language-model agents that edit its weights, and gradient-based optimisation through a learned, differentiable world model. WorldEdit combines them. Agents write short edit programs for the source policy. A world model, relabelled from the source robot and fine-tuned on twenty seconds of target data, checks their hypotheses about the target's interface without a simulator step, ranks every program in imagination, and supplies gradients. We move a Unitree Go2 walking policy to eight changed quadrupeds in MuJoCo with 30,000 simulator steps per run. After a third of that budget WorldEdit reaches 70% of the source return, against at most 50% for agents alone, gradient loops alone, CMA-ES and a random-edit control; a replication on fresh seeds, read by rules fixed in advance, reproduced all five claims it tested. Not everything holds up: given the whole budget, training from scratch catches up (90% against 85%), on pure changes of dynamics random programs do as well as the agents, and one mixed target defeats the method in most runs. Unchanged on a Unitree G1 humanoid (six targets), WorldEdit reaches 61% after a third of the budget and 87% at its end (other methods: at most 33% and 35%). On a Sharpa Wave dexterous hand with 22 joints that turns an object in its fingers (seven targets) it reaches 62% and 79% (other methods: at most 49% and 62%), restores the source return on both interface targets in every run, and fails on an object of another shape. A brief side check found that the unchanged code also runs on four small systems that are not robots. All experiments are small and in simulation.",
+      "year": 2026,
+      "pub_date": "2026-12-14T03:51:54Z",
+      "authors": "Jia Luo, Jiaqi Bai",
+      "paper_url": "https://arxiv.org/abs/2612.21440v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.21397v1",
+      "title": "PWM: Supply--Demand-Informed Conditional Koopman World Model for Probabilistic Electricity Forecasting",
+      "abstract": "Electricity load and price series exhibit a damped, repeatedly re-excited oscillation governed by supply--demand dynamics: daily and weekly cycles persist, while imbalances triggered by unit outages or extreme weather relax toward a temporary equilibrium. Encoding these two laws as latent dynamics remains largely unexplored in time-series forecasting. Existing models rarely impose such physics-informed inductive biases and therefore struggle to combine stable long-horizon rollouts, event-conditioned forecasting, and counterfactual simulation. We propose the Power World Model (PWM), a conditional Koopman world model for distribution-aware electricity forecasting. PWM constructs latent states through delay embedding and a Transformer encoder, and evolves them with a condition-affine Koopman generator that is structurally factorized into a positive-semidefinite imbalance-relaxation component and a skew-symmetric recurrence component advancing the supply--demand cycle. For admissible controls the induced discrete operator has spectral radius at most one, so latent imbalance magnitude cannot grow and long-horizon rollouts remain bounded by construction. Unlike conventional conditional forecasting methods that concatenate side information at the input layer, PWM embeds control signals into the transition generator, enabling event-conditioned forecasting and low-cost counterfactual rollouts with the same learned operator. A quantile head trained with pinball loss further yields distribution-aware probabilistic forecasts. Under a unified experimental protocol on multiple public benchmarks and a private electricity spot-market dataset, PWM achieves state-of-the-art point prediction accuracy over mainstream time-series models. Mechanism studies on synthetic load-shedding events further show that PWM improves prediction in extreme scenarios.",
+      "year": 2026,
+      "pub_date": "2026-12-14T03:08:57Z",
+      "authors": "Bin Liu, Guangyao Bei, Wei Lan +1",
+      "paper_url": "https://arxiv.org/abs/2612.21397v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.21326v1",
+      "title": "From Pixels to Structure: Compact State-Space Memory for Video World Models",
+      "abstract": "Video world models predicting agent views should have effective memory of the space. Past image views offer abundant visual evidence for the world but each capturing only a partial view, requiring the world model to extract the underlying shared environment: its layout, appearance, and geometry: these are naturally compacted. However, existing DiT-based world models might be limited by transformer algorithm capacity, with no prior designed for such compact nature. A question comes: can these models be augmented with light and compressed representations that offer extracted and useful information about the environment? We introduce state-space memory to learn such an accumulated representation implicitly and use it to condition a diffusion world model alongside visual context. Context frames provide detailed visual evidence, while state-space memory learns to represent the underlying environment structure shared across views. We evaluate our approach across video world modeling settings and observe improved generation quality. These findings point toward video world models that learn to remember the shared world behind their observations, motivating memory representations grounded in the underlying structure of visual experience.",
+      "year": 2026,
+      "pub_date": "2026-12-14T01:52:23Z",
+      "authors": "Qinwei Ma, Meiqi Gu, Jingzhe Shi +3",
+      "paper_url": "https://arxiv.org/abs/2612.21326v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.21260v1",
+      "title": "Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models",
+      "abstract": "Pretrained JEPA world models predict latent dynamics accurately, yet planning with them fails on long-horizon tasks that require a detour. The cause lies in how planning is posed: existing planners fix only the current state and push the predicted future toward the goal, but latent distance does not measure reachability, so paths that must first move away from the goal lose to staying stuck at the obstacle. Fixing both the current state and the goal removes this bias but raises a harder question: in a frozen, unlabeled latent space, which transitions can actually be executed? We introduce Preplay, a planner built around a world-model-consistent feasibility test: a lightweight inverse dynamics model proposes the action for a latent step, and the frozen world model verifies whether it reaches its target. This one test lets Preplay stitch training trajectories into a graph of executable transitions, plan without backpropagating through the world model, and detect and replan around obstacles that are invisible in the image, using a single planner configuration shared across all environments and world models. Across four benchmarks and two families of world models, Preplay raises long-detour success from 8.0% to 85.0% with about 1,400x fewer world-model calls than sampling-based planning, outperforms a planner trained jointly with its world model, and lifts success under invisible obstacles from near zero to up to 66%.",
+      "year": 2026,
+      "pub_date": "2026-12-14T00:11:45Z",
+      "authors": "Zihan Jin, Shawn Li, Yuehan Qin +2",
+      "paper_url": "https://arxiv.org/abs/2612.21260v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": "https://github.com/Zihan-Zoe/PreplayWM"
+    },
+    {
+      "paperId": "2612.21024v1",
+      "title": "ReGen: Agentic Video World Modeling with Synergized Reasoning and Generation",
+      "abstract": "Video world models aim to simulate environmental dynamics under interaction. However, most existing approaches entangle transition reasoning with pixel-level generation within a single model, thereby limiting narrative continuity and long-horizon coherence. We reformulate video world modeling as an agentic process that synergizes reasoning and generation, and present ReGen, which couples a streaming vision-language planner with a causal diffusion generator. At each step, the planner infers a structured action-state specification from history, while the generator realizes it as the next video segment. The planner further verifies the outcome and decides to continue, end, or re-generate, forming a closed-loop sense-plan-act-verify pipeline. To support this formulation, we carefully construct a large-scale action-grounded video dataset with over 2M segments that instantiates the planner-generator interface, and introduce action-grounded reward alignment that turns the action specification into an enforced reward and mitigates semantic drift across segments. Experiments show that ReGen improves long-horizon narrative coherence over prior work, supporting autonomous long-horizon rollouts without step-by-step user intervention.",
+      "year": 2026,
+      "pub_date": "2026-12-13T18:06:46Z",
+      "authors": "Chenguo Lin, Yu Tang, Weiqiao Zheng +11",
+      "paper_url": "https://arxiv.org/abs/2612.21024v1",
+      "venue": "NeurIPS 2026",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.20875v1",
+      "title": "Fast World Models Without Losing Sight of Objects",
+      "abstract": "Latent world models built on Joint-Embedding Predictive Architectures (JEPAs) let embodied agents plan directly in a learned feature space, but current designs trade planning speed against object-level detail. Object-centric models keep objects separate, but plan slowly and blur boundaries on coarse patch grids; holistic models plan quickly, but lose objects under occlusion. We show that this trade-off is not inherent, because the two limits arise at separate stages that require different inductive biases. Perception on continuous images needs local spatial precision and multi-scale detail to separate objects from occluders, whereas dynamics and planning over unordered objects benefit from relational attention over compact states. We introduce StreamST-WM, an object-centric world model built around this separation. A feature-pyramid tokenizer follows each object as a pixel-aligned tube and summarizes it into a compact appearance-and-geometry token; a factorized predictor forecasts the whole planning horizon in one pass and matches slots directly on the GPU. Trained offline with simulator masks or prompt-free SAM 2 pseudo-masks, the model runs from raw RGB video alone at test time. Across occluded 2D manipulation, 3D multi-object rollouts, and complex video discovery on a consumer GPU, StreamST-WM plans roughly 30 times faster than a slot-based JEPA baseline and improves closed-loop occluded control over mask-free and same-supervision baselines. Single-factor controls confirm that compact tokens and single-pass prediction drive the speed, while the pyramid tokenizer cuts occluded pose error sixfold and makes the model nine times smaller than a matched ViT control.",
+      "year": 2026,
+      "pub_date": "2026-12-13T15:32:32Z",
+      "authors": "Xingdong Li, Junyu Chen, Jiaxiang Zhou +3",
+      "paper_url": "https://arxiv.org/abs/2612.20875v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.20739v1",
+      "title": "EvolveWM: Sustaining Continuous World State Evolution in World Models",
+      "abstract": "Generative world models should sustain continuous world state evolution even when the world is unobserved. However, existing video world models often produce stalled or inconsistent states after observation interruptions. We propose EvolveWM, a world model that separates explicit world state evolution from visual appearance generation to address this problem. EvolveWM identifies relevant entities, state variables, and evolution rules from the initial scene and task conditions, then implements them as an executable world program that advances states with world time independently of visibility. A state-to-appearance bridge converts evolved states into proxy conditions for a frozen video generator. A dual-level verifier checks state progression in program execution and generated observations, providing feedback to refine the program and caption. Experiments demonstrate EvolveWM's improved state evolution during observation interruptions and consistent gains across multiple frozen video backbones without architectural modifications.",
+      "year": 2026,
+      "pub_date": "2026-12-13T13:11:38Z",
+      "authors": "Junjie Yang, Yixuan Ding, Ruijie Quan +1",
+      "paper_url": "https://arxiv.org/abs/2612.20739v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.20678v1",
+      "title": "Can a Driving World Model Take Both Exits? Shortcut Certificates, Interaction Thresholds, and Observer Error",
+      "abstract": "If a driving model takes either exit on request, did it need to see the road? A camera-blind rule solves all 60 paired histories at every travel distance from 29.67 to 82.49 metres. We test which inputs a task requires, which interactions its scores imply, and how motion is measured. The same limit applies at both ends. Identical detections with opposite targets defeat every deterministic box-only predictor on all 70 public sites. At two night sites the fitted motion record is identical for a drive and its stationary replay, defeating every deterministic reader of that record. Between these limits we derive sharp thresholds for ruling out additive explanations and for passing all four decisions when either branch can be blocked. Editing Vista films after generation exposes a trade-off. A temporal median reduces binary changes from 46 to 17 of 280, yet falsely rules out a monotone response to a sum at 20 sites versus 17. It eliminates 44 false crossings on 70 frozen cameras while misses on real drives rise from 3 to 9. Together, these bounds define a three-stage counterfactual identifiability audit separating channel sufficiency, decision interaction, and observer reliability.",
+      "year": 2026,
+      "pub_date": "2026-12-13T11:39:40Z",
+      "authors": "Tianyi Yang, Jiazhe Wang, Jianyun Xu",
+      "paper_url": "https://arxiv.org/abs/2612.20678v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.20446v1",
+      "title": "World Models as Non-Fading Diversity: Probabilistic 3D JEPA for Hybrid Digital-Analog Semantic Communication",
+      "abstract": "Collaborative three-dimensional (3D) perception with multiple edge nodes underpins low-altitude urban monitoring and cooperative driving. However, the lightweight nodes are constrained in computation and uplink bandwidth, and the semantics conveyed in each individual frame are vulnerable to deep fading. To overcome these limitations, we propose a multi-node hybrid digital-analog (HDA) semantic communication (SemCom) framework, where each node transmits Slepian-Wolf coded semantic decisions over a digital layer and linear measurements of latent vectors over an analog layer. At the fusion center, a probabilistic 3D joint-embedding predictive architecture (JEPA) world model serves as the decoder side information of both layers and plans the transmission by feeding back the posterior error probabilities, while the nodes remain stateless. Unlike the measurements received over block-fading links, the world-model prior is proved to be equivalent to a non-fading diversity branch for the fused semantic decision, where the error probability is derived in an exact integral form. To determine the fusion update and the JEPA training criterion, a closed-form expression of the minimum mean square error (MMSE) distortion is derived for analog decoding with the world-model prior under Rayleigh block fading. Simulation results show that the proposed framework improves the mean intersection over union of 3D semantic mapping by up to 32.2% over state-of-the-art SemCom baselines, and remains robust at low signal-to-noise ratios with a lightweight transmit module at each node. The source code and interactive demonstrations are available at https://jepa-wm-semcom.github.io/.",
+      "year": 2026,
+      "pub_date": "2026-12-13T05:28:04Z",
+      "authors": "Yunfan Bai, Yuwen Qian, Cheng Zeng +5",
+      "paper_url": "https://arxiv.org/abs/2612.20446v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.20272v1",
+      "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
+      "abstract": "World Models enable counterfactual reasoning and planning but struggle in long horizon tasks because prediction errors compound over the horizon. Temporal abstraction can mitigate these errors by simply requiring fewer consecutive predictions for a given horizon. We propose a Temporally-extended Latent Action World Model (Te-LAWM) and present a hierarchical model-based framework for goal-conditioned reinforcement learning that leverages it to generate subgoals for a value-based model-free policy. Our temporally-extended latent action model learns a multi-step action abstraction, a multi-step dynamics model conditioned on these abstract actions (the Te-LAWM), and a prior policy over the actions within a single objective. Subgoal planning is done by rolling out the prior policy within the Te-LAWM. We study the capabilities of our framework compared to representative model-based and model-free approaches for solving long-horizon tasks. Our approach matches or outperforms baselines in a variety of navigation and manipulation tasks, and does so by a large margin in long-horizon tasks that require stitching. Ablations show that autoregressive subgoal generation allows the agent to stitch together experience from different trajectories, and that temporal action abstraction is essential for scaling world model predictions to long horizons and large action spaces.",
+      "year": 2026,
+      "pub_date": "2026-12-12T22:07:43Z",
+      "authors": "Dan Haramati, Chandradithya S Jonnalagadda, Akhil Bagaria +1",
+      "paper_url": "https://arxiv.org/abs/2612.20272v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": "https://github.com/DanHrmti/TeLAWM"
+    },
+    {
+      "paperId": "2612.20225v1",
+      "title": "Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control",
+      "abstract": "Generalist pretrained robot world models may fail zero-shot when deployed under new camera viewpoints, lighting conditions, or visual settings. Existing remedies are largely additive, with Full Fine-Tuning (FFT) and Low-Rank Adaptation (LoRA) leveraging direct perturbations to model weights, sometimes inadvertently corrupting physical priors valuable to source-domain task performance. We ask whether large world models truly lack the representations necessary to accomplish downstream tasks, or whether potentially reusable dynamics are merely obfuscated by interfering circuits. We apply \\emph{Deletion Tuning} to pretrained RoboJEPA predictors ($300\\text{M}$--$4\\text{B}$), learning only elementwise binary masks $\\{0,1\\}$ over MLP up-projections; changing none of the pretrained weights. Purely subtractive adaptation exhibits a clear scaling law: as model size grows, held-out adaptation performance converges to FFT while the fraction of MLP up-projection weights deleted decays monotonically. At $4\\text{B}$, deleting $<1\\%$ of total weights attains $96.7\\%$--$98.5\\%$ of the FFT improvement across held-out LIBERO test splits, while requiring only a $29.1$--$41.2\\,\\text{MiB}$ compressed binary mask at inference and matching FFT within $\\pm 1.0\\,\\text{cm}$ in closed-loop MuJoCo rollouts. At $4\\text{B}$, Deletion Tuning alone incurs $5.5\\times$ less source-domain (DROID-100) forgetting than FFT and $3.3\\times$ less than parameter-matched LoRA ($r{=}16$, single-seed), while reducing $3.75\\,\\text{s}$ ($15$-step) target-domain rollout error by $14.0\\%$ relative to $4\\text{B}$ FFT. We note that deletions concentrate in the final third of predictor blocks, and that independent seeds converge on overlapping deleted subnetworks ($12.2$--$12.7\\times$ random chance).",
+      "year": 2026,
+      "pub_date": "2026-12-12T20:22:53Z",
+      "authors": "Jonathan Gallagher",
+      "paper_url": "https://arxiv.org/abs/2612.20225v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.20149v1",
+      "title": "Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models",
+      "abstract": "We introduce Trajectory Prior World Model (TP-WM), a framework that learns which intermediate visual goals to pursue. Long-horizon planning with world models is expensive and error-prone, while short-horizon planning can miss the steps needed to reach distant goals. Instead of predicting an entire trajectory, our approach learns a denoising prior that imagines an intermediate subgoal and future keyframes from the current observation and goal image. The same prior serves two purposes. During training, it improves the visual representations learned by an action-conditioned world model. During execution, it proposes subgoals that guide short-horizon action planning. By repeatedly updating these subgoals from new observations, the model can plan toward distant goals without knowing how long the task will take. Experiments across three navigation and manipulation benchmarks show 70.3% average success, compared with 55.1% for the strongest baseline. With only four to five demonstrations per task, our approach achieves 59.5-75.6% success on two full-episode manipulation benchmarks, substantially outperforming goal-conditioned behavior cloning (35.6-35.7%). Although the model is never shown recovery examples during adaptation, we observe it regrasping an object dropped during execution. These results suggest that learning to imagine intermediate goals can enable long-horizon behavior from short-horizon world models.",
+      "year": 2026,
+      "pub_date": "2026-12-12T17:49:33Z",
+      "authors": "Shilong Xiang, Kevin Zhang, Zirui Zhang +3",
+      "paper_url": "https://arxiv.org/abs/2612.20149v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.20098v1",
+      "title": "RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation",
+      "abstract": "Remote sensing (RS) captures the dynamic world at large spatial scales with fine-grained details, and supports a broad spectrum of tasks spanning perception, understanding, prediction, and generation. However, existing RS foundation models each cover only a subset of these tasks, leaving the cross-task spatiotemporal regularities that connect them largely unmodeled. Moreover, world models developed for natural scenes cannot be directly transferred to RS due to its densely co-existing targets, tightly coupled spatiotemporal interactions, and broad scales ranging from sub-meter to kilometers and from seconds to decades. To address these gaps, we propose RingMo-World, an RS world modeling framework that couples representation learning with generative modeling through two components. The world representation model (WR-Model) integrates a hypergraph correlation module with a spatiotemporally decoupled self-attention design under a Joint Embedding Predictive Architecture, and is pre-trained in two stages to progressively learn spatial structure and joint temporal evolution. The world generation model (WG-Model) injects WR-Model representations into a video generation backbone and routes inputs to three regime-specific LoRA experts that decouple object motion from background changes across distinct dynamic regimes. The two components are trained in stages, with task-specific heads and adapters attached to the shared WR-Model representations. To support training, we further construct a large-scale multi-platform spatiotemporal RS corpus comprising 8.8 million frames with temporal scales spanning from seconds to decades. Experiments on 8 representative RS tasks show competitive performance across the four task families, including a 35.6\\% FVD reduction over the strongest baseline on the RS video prediction task. The code is publicly available at https://github.com/AICyberTeam/RingMo-World.",
+      "year": 2026,
+      "pub_date": "2026-12-12T16:26:46Z",
+      "authors": "Yingyan Hou, Yi Jiang, Wanxuan Lu +6",
+      "paper_url": "https://arxiv.org/abs/2612.20098v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": "https://github.com/AICyberTeam/RingMo-World"
+    },
+    {
+      "paperId": "2612.19749v1",
+      "title": "LRTI: Latent Real-Time Iteration for Per-Step Feedback in World-Model Planning",
+      "abstract": "Searches with image world models are expensive, so many planners execute several actions between searches without visual feedback. We present latent real-time iteration (LRTI), an execution layer for frozen image world models that predict in action blocks. At every step between two searches, LRTI encodes the newest image and updates the remaining plan with one Gauss-Newton iteration, so later actions collect several corrections before they are executed. It uses only forward rollouts, without backpropagation or retraining, and attaches to existing planners. On LeWM's evaluation tasks in four simulated scenes, under action noise, pushes and a constant action bias, LRTI raises mean task success from 69% to 83%, averaged over five world models, ours and four public ones, each with one planner. With our model and planner it rises from 79% to 91%, against 87% when the same correction is applied only every 5 steps (1 block). In this setting, a search every 25 steps with LRTI reaches 91.0%, against 90.8% for a shrinking-horizon search at every step with about 14 times as many model calls.",
+      "year": 2026,
+      "pub_date": "2026-12-12T08:18:02Z",
+      "authors": "Miaomiao Dai, Yijie Liao, Siyuan Li +1",
+      "paper_url": "https://arxiv.org/abs/2612.19749v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.19747v1",
+      "title": "ForensicWorld: A Residual World Model of Authentic Imaging for Generalizable Image Manipulation Localization",
+      "abstract": "Image manipulation localizers generalize poorly beyond the editors, generators and postprocessing seen in training. We argue that what they lack is an explicit model of authentic imaging: an edited region is one whose low-level traces cannot be explained by the rest of the image. ForensicWorld makes this model concrete. A masked-state predictor regenerates the forensic trace state of any region from its visible context; its targets are exclusively authentic trace states, including those of the true pre-edit image whenever one can be recovered, and it includes a learned prior over authentic camera traces. The predictor is attached as a residual to a frozen foundation-scale localizer, which it reproduces exactly at initialization, so every change in output comes from the trained world-model branch. The localizer fuses a LoRA-adapted DINOv2 ViT-g with eight forensic streams and is trained on recovered originals, generated inpainting pairs and real manual edits under format-balanced sampling. On eight corpora that none of the compared methods trains on, ForensicWorld's localizer reaches 57.4% pixel F_1, 13.9 points above the strongest of TruFor, Mesorch and IML-ViT run on identical records, and 78.2% on COVERAGE, Columbia, NIST16 and AutoSplice (+19.5). The residual world model improves the localization F_1 of its frozen ViT-g base on every seed, more on unseen corpora than on in-distribution ones. With an authentic-image objective it lowers the false-alarm rate of the strongest localizer by 38% on average (62.0% to 38.4%, below every seed of that localizer) at a cost of 1.6 test-standard F_1 points, and removes more false alarms than fine-tuning the localizer itself in a matched single-seed control. Finally, we show that a widely used generated-image benchmark confounds file format with label, and give a format-balanced training scheme and a within-format evaluation that avoid the shortcut.",
+      "year": 2026,
+      "pub_date": "2026-12-12T08:09:56Z",
+      "authors": "Abhineet Kumar Pandey",
+      "paper_url": "https://arxiv.org/abs/2612.19747v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.19717v1",
+      "title": "KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees",
+      "abstract": "Interactive robot world models let policies be trained and evaluated without real-world interaction, but a policy is only as good as the physics of its model. Reinforcement learning (RL) post-training can optimize physical consistency, yet it is prohibitively expensive for these autoregressive models, and mostly wasted: physically critical moments are sparse, so most frames carry little signal yet cost as much as the rest. We present KeyTree, which organizes each clip's rollouts as a physics-aware prefix tree: rooted at a key moment, it generates its shared prefix once and branches only where the physical outcomes of its leaves can diverge. Rollouts share one copy of the key-value cache, and training computes and back-propagates each shared prefix once. Since sharing favors a late branch, which narrows reward spread, KeyTree decides per clip when to branch, with a speculative fork that keeps a branch only if its probes differ, and where to inject noise, with a noise head that predicts the reward-sensitive region. On a 1B-parameter DROID world model, with the same frames and scored steps as vanilla GRPO, KeyTree runs each update up to 9.0$\\times$ faster, and a policy trained in the world model post-trained by KeyTree succeeds in 65.0% of real-robot trials, against 40.0% for the same policy trained in the pretrained world model on the same tasks.",
+      "year": 2026,
+      "pub_date": "2026-12-12T07:03:21Z",
+      "authors": "Wenqi Jia, Sian Jin, Sheng Di +1",
+      "paper_url": "https://arxiv.org/abs/2612.19717v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.19482v1",
+      "title": "MR-World: An Evidence Dynamics World Model for Active Multi-Task MRI Understanding",
+      "abstract": "Clinical brain MRI relies on complementary contrasts for tumor delineation, disease recognition and reporting. Acquiring additional contrasts extends examination time, creating a need to improve interpretation from partial scans and select further acquisitions according to task needs. The central technical challenge is to preserve diagnostic information from observed images while predicting the benefit of an unseen contrast. We introduce MR-World, an evidence dynamics world model that learns how diagnostic evidence changes across acquisitions over fixed anatomy. Shared-subset supervision assigns different acquisition paths a common observed target when they reach the same contrast subset. Chained action-conditioned prediction learns evidence updates through imagined intermediate states. Task adapters decode observed Belief for segmentation, classification and reporting. Task values rank predicted updates, and each acquired image re-grounds the state. A conditional regret bound separates state-prediction error from task-score error. MR-World leads the compared segmentors in three-contrast mean Dice (0.915) and trained report generators in two-/four-contrast keyword macro-F1 (0.112/0.108). Its policies lead internal/external budget-average Dice (0.892/0.681). On MR-RATE development data, Belief increases fixed-path classification macro-F1 from 0.1610 to 0.1655, and one-step dynamics reduces weighted-BCE regret by 17.6 under a common read-out. These results demonstrate the complementary value of learned Belief representations for downstream interpretation and predicted evidence updates for acquisition.",
+      "year": 2026,
+      "pub_date": "2026-12-11T23:26:09Z",
+      "authors": "Zhenxuan Zhang, Anbang Wang, Chenyu Zhang +6",
+      "paper_url": "https://arxiv.org/abs/2612.19482v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.19475v1",
+      "title": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering",
+      "abstract": "Video world models predict the consequences of robot actions, but their predictions are difficult to inspect and correct through pixels alone. We present a world model that exposes its predicted future as metric 3D point trajectories over time, i.e. 4D points, providing an editable geometric plan. The model jointly generates video and point trajectories using a pretrained video diffusion transformer and decodes robot actions solely from the point latent. A vision-language agent inspects the generated trajectories alongside current observations, identifies anticipated task failures, and edits the relevant points. The world model then regenerates video and point trajectories from the edited plan and decodes actions from the regenerated point latent. This connects geometric corrections to both future prediction and action generation. In simulation, agent steering increases average success from 20.8% to 47.5% on four FurnitureBench assembly tasks and from 7.7% to 27.4% on RoboCasa365 composite tasks. These results show that an explicit metric plan lets agent reasoning correct anticipated failures before execution, with the largest gains on long tasks whose later steps depend on earlier ones.",
+      "year": 2026,
+      "pub_date": "2026-12-11T23:12:13Z",
+      "authors": "Howard Ji, Yang Zheng, Chongkai Gao +4",
+      "paper_url": "https://arxiv.org/abs/2612.19475v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.19374v1",
+      "title": "From Representation Learning to Reshaping Latent Geometry in World Models",
+      "abstract": "Latent world models encode high-dimensional observations into compact representations, where the dynamics can be learned and used for planning. Their representation quality is typically evaluated based on few-step prediction accuracy, while goal-conditioned planning aims to minimize the distance between long-term predictions and an encoded goal. In this work, we show that without proper supervision, the representation's metric consistency is poor, meaning that latent distances do not align well with the optimal cost of reaching the goal. We then reshape latent geometry using these costs and generalize the method through temporal ordering within recorded trajectories. Next, we show that geometry reshaping does not require extensive visual representation learning. We introduce an inexpensive test for representation sufficiency, based on the recovery of task-relevant state variables. We show empirically that this test is an early indicator that adaptation in latent space may be worthwhile. After two epochs of visual training in TwoRoom, a checkpoint fixed in advance, the representation already passes our sufficiency test, but CEM planning success is only 11%. Freezing the encoder and continuing training in latent space raises success to 88% with proportional task-distance supervision and 90% with temporal ordering, compared with 27% using the base objective. Continued expensive visual training without reshaping plateaus at 37%.",
+      "year": 2026,
+      "pub_date": "2026-12-11T20:51:29Z",
+      "authors": "R\u00e9mi Al Ajroudi, Oumayma Bounou, Frederike D\u00fcmbgen",
+      "paper_url": "https://arxiv.org/abs/2612.19374v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.19314v1",
+      "title": "Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy",
+      "abstract": "We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in world-model-based policy optimization without any in-domain reward training. Learned world models let Vision-Language-Action (VLA) policies improve by reinforcement learning in imagination, but the reward is still a classifier trained on labeled frames of each target task suite, and this classifier stops working outside the suite it was trained on. Robotic Reward-R1 is a vision-language model trained with Group Relative Policy Optimization (GRPO) to produce chain-of-thought reasoning followed by a five-level progress score, and it is paired with a clip-construction recipe that controls how many frames, and at what resolution, of an imagined rollout the model sees. On RoboRewardBench, Robotic Reward-R1 lowers mean absolute error from 0.597 to 0.499 relative to the supervised RoboReward model of the same size, with the gain concentrated on RoboArena, the subset of real policy rollouts (0.992 to 0.694). Measured against simulator ground truth on LIBERO, Robotic Reward-R1 detects success with 87.5%, 93.8%, and 71.9% accuracy on three task suites it has never seen, whereas a classifier trained on a different suite is at chance (44-51%); used as the reward inside a video world model on LIBERO-Spatial, it yields the same policy success as the in-domain classifier (60.0% vs. 60.3%). Clip construction is decisive: showing the model 8 frames at 256 px recovers 9% of true successes, and showing it 33 frames at 512 px recovers 83%.",
+      "year": 2026,
+      "pub_date": "2026-12-11T19:41:53Z",
+      "authors": "Ming Liu, Liwen Wang, Yunbei Zhang +3",
+      "paper_url": "https://arxiv.org/abs/2612.19314v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.18985v1",
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "abstract": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines conditioned on text and an initial frame. In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. To probe action following, we hold or reverse the commanded trajectory and generate counterfactual futures from the same initial frame. During continued world-action pretraining at a fixed update count, expanding Mixture-H from 10k to 982k distinct windows monotonically reduces held-out action loss from 0.02561 to 0.00781. In a RoboTwin fine-tuning pilot, replacing 20% of simulator head views raises clean Elo by +52 over simulator-only training, whereas larger quotas hurt clean performance despite gains under randomization. Together, these results point to a single world model as a data platform for both pretraining and task fine-tuning.",
+      "year": 2026,
+      "pub_date": "2026-12-11T18:42:05Z",
+      "authors": "Weiyang Jin, Haoyu Wu, Songchun Zhang +13",
+      "paper_url": "https://arxiv.org/abs/2612.18985v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.19224v1",
+      "title": "Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models",
+      "abstract": "Hierarchical world models plan from pixels by searching for action sequences whose predicted outcome matches a goal. Every plan grows forward from the current state, so when the direct route is blocked the most promising candidates all lead into the obstacle. We introduce FoBA, a planner for frozen hierarchical JEPA models that pairs learned forward proposals with a backward module. The module generates backward anchors, candidate plan endings conditioned on the goal that are spliced onto forward prefixes, and a reachability head that rejects splices moving away from the goal and ranks all candidates with a penalty calibrated to its held-out error. Without fine-tuning the world model, FoBA beats every released LeWM, H-JEPA and HWM model with its official planner on all seven standard and hard tasks of Push-T, Cube, AntMaze and FourRoom. On the same frozen model it lifts the official planner's success rate by up to 47 percentage points (pp), from 56.5% to 96.8% on Cube, 68.7% to 96.3% on AntMaze, 55.0% to 95.8% on a hard FourRoom layout and 3.5% to 50.5% on the hardest one, using no more model FLOPs per episode than the official planner (63% of them on AntMaze). With search budgets of up to eight times the default, the official planner's best tested configuration stays 5 to 39 pp below FoBA. On harder task variants the backward module adds up to 12.7 pp and cuts closed-door stalls by a quarter.",
+      "year": 2026,
+      "pub_date": "2026-12-11T11:40:24Z",
+      "authors": "Yican Zhao, Haoyu Liu, Ruizhe Wang +5",
+      "paper_url": "https://arxiv.org/abs/2612.19224v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.18338v1",
+      "title": "WorldTriage: Typed Evidence Repair for Multimodal World Models",
+      "abstract": "A corrupted multimodal observation can distort a world model's belief and its predicted future. Noise, semantic conflict, delay, and staleness require different responses, and some repairs are unsupported by available evidence. We introduce WorldTriage, a belief-conditioned inference-time repair layer for frozen multimodal world models whose declared scope is local embedding noise and anchored suffix conflict. WorldTriage separates whether to intervene from how to repair. An event head uses the predictive prior and innovation to route local noise to temporal shrinkage; a set-level head localizes a conflicting suffix and routes it to a last-trusted estimator. Corrected evidence is re-filtered before rollout; low-confidence decisions and invalid anchors follow an exact identity path. Under a strictly causal feature protocol and across three independently trained EPIC-KITCHENS-100 models, WorldTriage reduces semantic-conflict rollout risk by 1.095 nats and improves future video/audio R@1 by 4.36/12.23 percentage points, with every per-model video-bootstrap interval above zero. The gains transfer to AVE, posterior-mean belief propagation, Transformer-encoder world models, off-grid suffix boundaries, and simultaneous noise and conflict, and they carry over to action anticipation. Swapping the type-specific estimators turns the conflict and joint gains negative, confirming that failure-to-repair matching is essential. WorldTriage thus repairs supported corruptions at test time while leaving unsupported cases unchanged.",
+      "year": 2026,
+      "pub_date": "2026-12-11T11:04:13Z",
+      "authors": "Yupeng Tang",
+      "paper_url": "https://arxiv.org/abs/2612.18338v1",
+      "venue": "AAAI 2027",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.18259v1",
+      "title": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
+      "abstract": "Protein function often relies on transitions between long-lived conformations, known as metastable states, which are costly to capture with molecular dynamics (MD) simulations that advance in femtosecond steps. Existing generative approaches sample equilibrium conformations or emulate MD, but steering them toward a chosen state relies on a specified target structure or on external guidance. We introduce ProtWorld, an action-conditioned protein dynamics world model that predicts future structures at a specified physical time lag. Trained solely on unlabeled MD trajectories, an action lens maps protein structures to discrete codes that capture persistent conformational behavior and generalize to unseen proteins. The code assigned to each future MD frame serves as a hindsight action for training an action policy and an action-conditioned flow-matching generator. Selecting a target code steers a protein toward that state (Task 1), while sampling codes from the learned policy produces coarse trajectories at specified physical times (Task 2). On tetrapeptides, for target codes forecast to be rarely visited, a single call reaches the target in 47.3% of requests versus 31.2% for tuned classifier guidance, with substantially fewer deep atomic overlaps. On held-out protein domains at 450 K, trajectories spanning 500 ns take at most five calls and agree with MD better than MARS in secondary structure and benchmark state populations, and better than chained MDGen in time-resolved unfolding.",
+      "year": 2026,
+      "pub_date": "2026-12-11T10:01:56Z",
+      "authors": "Jeongchan Kim, Hongeun Kim, Jong Chul Ye",
+      "paper_url": "https://arxiv.org/abs/2612.18259v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.18243v1",
+      "title": "Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models",
+      "abstract": "Latent world models support visual planning by predicting action consequences in compact representation spaces. In long-horizon tasks, longer action-conditioned rollouts accumulate model error, while matching a distant goal over a short horizon provides insufficient guidance for intermediate behavior. To guide planning with latent world models toward long-horizon task completion, we propose Future Context Planning (FCP), which uses predicted future context to generate locally executable subgoals consistent with subsequent task progress. A Future Context Generator jointly predicts sparse later states, and an independent Future-Guided Subgoal Solver holds them fixed to condition every velocity update that generates the next target. The frozen world model scores candidate action sequences against this target to select local actions. Observation feedback updates both stages after execution. Across six simulated manipulation and navigation settings, readout analyses show the predictive utility of future context, structural comparisons support decomposed solving, and executed trajectories connect these improvements to subsequent progress and task completion. For manipulation, FCP-Generated improves Scene2 success from 48.67% with SAGE, the strongest evaluated existing baseline, to 70.67%. For navigation on FourRoom at H = 100, FCP-True achieves 100% success compared with 26% for H-JEPA. FCP completes 39 of 50 physical PushT trials.",
+      "year": 2026,
+      "pub_date": "2026-12-11T09:47:24Z",
+      "authors": "Zichen Ai, Shaobo Yang, Yuhao Sun +5",
+      "paper_url": "https://arxiv.org/abs/2612.18243v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.18226v1",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "abstract": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. A cold start teaches the world model diverse text and code forms. During joint training, the agent keeps or revises each action based on world-model predictions, so the task outcome selects those that help the agent succeed. Unlike prior joint training, where the world model still reproduces the environment and gains only more training data from the improving agent, CoWISE lets it adapt what it expresses as the agent's abilities change. Since both roles share one backbone, the agent in turn internalizes the world model's abilities: beyond anticipating action outcomes, it also learns to locate important world information in real observations. With only 7B and 9B backbones, CoWISE outperforms all baselines and many frontier API-called models on four benchmarks. Analyses confirm both effects: the agent performs well alone and under noisy observations, and the world model's preferred forms vary across tasks but remain consistent across backbones, showing that task outcome indeed shapes them.",
+      "year": 2026,
+      "pub_date": "2026-12-11T09:35:04Z",
+      "authors": "Qing Zong, Yue Guo, Zecong Tang +6",
+      "paper_url": "https://arxiv.org/abs/2612.18226v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.17885v1",
+      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+      "abstract": "Interactive dashboards are critical for data analysis in healthcare, business, and other domains. To collaborate effectively in this setting, however, an AI model must do more than understand what a dashboard currently shows: it must predict the visual consequences of an interaction, such as filtering, selection, or navigation, before observing its outcome. In essence, it needs a reliable world model of the dashboard, allowing it to plan and evaluate candidate interactions without executing them. Yet whether recent vision-language models (VLMs) and instruction-based image editing (IIE) models can serve as such world models remains largely unexplored. To investigate this capability, we introduce DashWorld, a benchmark comprising 188 real-world dashboards across six categories and 12 languages. DashWorld includes five complementary tasks that require models to select, generate, or describe either the outcome of an interaction or the action behind an observed transition. Experiments on open- and closed-source VLMs and IIE models indicate that recognizing the outcome of an interaction is far easier than predicting it and establish DashWorld as a benchmark for advancing interactive dashboard understanding and visual world modeling.",
+      "year": 2026,
+      "pub_date": "2026-12-11T02:38:24Z",
+      "authors": "Amirhossein Dabiriaghdam, Amirhossein Abaskohi, Mir Rayat Imtiaz Hossain +3",
+      "paper_url": "https://arxiv.org/abs/2612.17885v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.17132v2",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+      "year": 2026,
+      "pub_date": "2026-12-10T17:13:33Z",
+      "authors": "Kangye Ji, Lei Bai, Huanan Liu +7",
+      "paper_url": "https://arxiv.org/abs/2612.17132v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.17126v2",
+      "title": "JoLI: Boosting Driving World Models with LiDAR Supervision",
+      "abstract": "Driving world models have made significant progress in generating realistic future frames conditioned on ego vehicle actions. Effective approaches rely on image-derived geometric supervision, however, overlook accurate $360^\\circ$ LiDAR measurements available in many autonomous driving settings. We introduce JoLI, to the best of our knowledge, the first open driving world model that jointly generates RGB videos and LiDAR range images. Our dual-stream architecture uses ray-based cross-modal attention to leverage LiDAR measurements for improved video generation, without requiring LiDAR observations at inference. We further propose trajectory-aligned AdaLN with raxel-based conditioning for spatially explicit motion guidance and a ray-local coordinate system for cross-modal geometric alignment. Extensive experiments show state-of-the-art video quality and trajectory adherence on nuScenes, achieving an FVD of 59 and reducing mean ADE by 43% compared with the strongest competing baseline. Our method also demonstrates strong zero-shot generalization across driving datasets, and competitive LiDAR generation. Code is available at https://github.com/stephecw/JoLI.",
+      "year": 2026,
+      "pub_date": "2026-12-10T17:10:44Z",
+      "authors": "St\u00e9phane Eilles-Chan Way, Nicolas Sereyjol-Garros, Renaud Marlet +2",
+      "paper_url": "https://arxiv.org/abs/2612.17126v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": "https://github.com/stephecw/JoLI"
+    },
+    {
+      "paperId": "2612.17071v2",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "abstract": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released.",
+      "year": 2026,
+      "pub_date": "2026-12-10T16:48:38Z",
+      "authors": "Tianyi Yang, Chenjin Wang, Zexuan Wen +5",
+      "paper_url": "https://arxiv.org/abs/2612.17071v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.16990v2",
+      "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+      "abstract": "Video world models predict future states through video generation conditioned on scene history and interactive controls. Maintaining spatial consistency remains challenging over long-horizons, particularly when revisiting previously established scenes. Recent advances in memory mechanisms have improved generation consistency, yet their effectiveness degrades as generation extends. We present PersistentMem, a continual 3D memory mechanism for long-horizon video world models. Our method maintains a persistent RGB-D memory through geometric alignment and constructs 3D geometry for subsequent video generation. We further introduce a training strategy to effectively integrate this memory into long-term video generation. Extensive experiments demonstrate that PersistentMem maintains more stable spatial consistency than existing methods over extended rollouts.",
+      "year": 2026,
+      "pub_date": "2026-12-10T16:02:38Z",
+      "authors": "Jiaxing Yu, Dongyang Ren, Yishuo Xu +6",
+      "paper_url": "https://arxiv.org/abs/2612.16990v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.19163v1",
+      "title": "JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards",
+      "abstract": "JEPA-style latent world models offer efficient future prediction in representation space, but their action-conditioned predictors are typically trained on narrow embodied datasets and struggle to generalize beyond the training distribution. In contrast, large controllable video world models encode broad visual-dynamics priors through large-scale video pretraining, but are too computationally expensive for online rollout and lack a direct interface to latent action-conditioned prediction. We introduce JEPAGeneralist, a framework that transfers generalist motion priors from video world models to efficient action-conditioned JEPA predictors. Rather than directly distilling generated futures, whose latents entangle useful action dynamics with source-mismatched content and generation artifacts, JEPAGeneralist factorizes future latent prediction into source-conditioned content continuation and action-induced dynamics. Controllable video world models serve as same-action environment randomizers to construct an offline motion-reward bank. Generated rollouts are encoded with a frozen JEPA encoder, and only their patch-level temporal deltas are distilled as motion rewards, while real future latents anchor the full prediction. This preserves the efficiency of latent rollout without requiring video generation at inference. We evaluate JEPAGeneralist on EgoDex for held-out subtask generalization and action recoverability, BAIR robot pushing for latent prediction and action sensitivity, and Physion for physical contact readout. On EgoDex, motion rewards improve action-relevant prediction over real-only training and naive generated-latent distillation. Across benchmarks, JEPAGeneralist improves latent prediction, action sensitivity, action recoverability, and physical contact readout, suggesting a scalable training path for more generalist action-conditioned latent world models.",
+      "year": 2026,
+      "pub_date": "2026-12-08T18:59:22Z",
+      "authors": "Haichao Zhang, Yijiang Li, Shwai He +3",
+      "paper_url": "https://arxiv.org/abs/2612.19163v1",
+      "venue": "NeurIPS 2026",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.10559v2",
+      "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
+      "abstract": "Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks. A substantial sim-to-real gap limits the transfer of policies trained in physics-based simulators. To address these challenges, we introduce LinearEWM, a video world model that acts as a fast, closed-loop simulator for robot manipulation. Given a sequence of end-effector poses and gripper states, it predicts what the head camera and the two wrist cameras will see next. Our robot action positional embedding RPE encodes dual-wrist poses using per-token ray-coordinate transforms with linear complexity. Multiview Pl\u00fccker encodes robot actions as dense ray fields aligned with the head and wrist views and injects the resulting features as per-token residuals. Together, these encodings form Unified Robot Action Encoding URAE, a lightweight adapter (0.2x the backbone parameters) that conditions a pretrained video transformer on robot actions. By combining the hybrid-attention Sana Video 2.0 backbone with four-step distillation, LinearEWM generates 40 frames at 480p in about 1 s on a single RTX 4090. On the official TriWorldBench benchmark for video generation quality, LinearEWM achieves the state-of-the-art score. We also validate LinearEWM as a simulator for improving downstream robot policies. Policies trained on its generated videos gain 26.5 points on RoboTwin (from 71.5% to 98.0%) and 8.7 points on LIBERO (from 88.1% to 96.8%) over their SFT baselines. Finally, real-robot experiments show that a policy trained on LinearEWM rollouts achieves improvements comparable to one trained on real-robot data.",
+      "year": 2026,
+      "pub_date": "2026-12-07T07:56:46Z",
+      "authors": "Hongyu Yan, Jiahang Cao, Bin Li +5",
+      "paper_url": "https://arxiv.org/abs/2612.10559v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.09444v2",
+      "title": "SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model",
+      "abstract": "Most manipulation skills are judged by where objects end up. Some are judged by what is heard: in ASMR-style tapping, knocking and scratching the object stays in place, and the outcome is the sound of the hand on it. A robot hand that only follows the human hand's motion gets such contacts wrong, and the object does not move, so its motion gives no correction. The recorded sound carries the missing contact information: every contact makes the object vibrate, and one inexpensive microphone records it from anywhere on the hand, including the nails and the finger joints, which tactile sensors do not cover. Contact and its sound depend on millimeters and milliseconds, which an open-loop plan cannot hold once the robot differs from its model. We propose SoundMimic, one feedback policy that tracks two references of a human demonstration it has never seen: the hand motion, and the contact sound, which tells the policy what contact to make. To predict the sound of a robot contact we learn an acoustic world model from the human demonstrations: it maps a hand-independent description of the contact and a short sound signature of the object to sound. The policy is trained offline by backpropagating motion and sound errors through learned robot dynamics, contact geometry and the acoustic world model. In simulation, on held-out test demonstrations, the policy makes 83% of the demonstrated clicks and taps where open-loop replay makes 67% and a motion-only policy 55%. Added to commands that were optimized in physics for each demonstration, the same policy keeps their contacts when the robot differs from its model: 85% against 79% with hand joints off by up to 4 degrees. In a hardware experiment involving a sequence of 48 clicks across three objects, replaying the gradient-based plan without feedback produces 40 out of 48, and SoundMimic produces all 48.",
+      "year": 2026,
+      "pub_date": "2026-12-06T06:29:18Z",
+      "authors": "Ruochen Hou, Dennis W. Hong",
+      "paper_url": "https://arxiv.org/abs/2612.09444v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.06903v2",
+      "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+      "abstract": "Action-conditioned world models (AWMs) are essential for model-based planning, yet environment dynamics often shift at deployment time. Existing test-time adaptation methods accumulate past observational transitions to recalibrate the predictor. Such retrospective updates lag behind the current decision and confound state variation with the causal effect of actions on task outcomes. To address this challenge, we model dynamics-shift adaptation from a causal perspective and present PAIRS, a framework driven by executed counterfactual supervision. Grounded in the potential outcomes framework, PAIRS treats candidate action sequences as interventions, executes alternative branches from the same restored state, and compares their measured task outcomes. This paired causal attribution removes initial-state confounding and provides direct, timely supervision to train a lightweight action adapter with a calibrated gate, while keeping the world model and base controller fixed. Once trained, the adapter applies reusable causal action corrections in a single forward pass and transfers zero-shot across JEPA world-model planners, such as from LE-WM to C-JEPA. Across eight control tasks, PAIRS achieves 69.6% average success under shifted dynamics and 78.3% under nominal dynamics, outperforming the frozen baseline by 26.1 percentage points. Our code and checkpoints are available at https://github.com/OpenCausaLab/PAIRS.",
+      "year": 2026,
+      "pub_date": "2026-12-04T05:41:43Z",
+      "authors": "Hanrui Xu, Zongji Yu, Bo Peng +4",
+      "paper_url": "https://arxiv.org/abs/2612.06903v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": "https://github.com/OpenCausaLab/PAIRS"
+    },
+    {
+      "paperId": "2612.03058v2",
+      "title": "CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models",
+      "abstract": "Assessing the safety of autonomous driving policies requires evaluation in realistic scenarios with exposure to crashes and near-misses that are undesirable to collect at scale with production vehicle fleets. Physics-based simulation offers controlled, repeatable evaluation, but its usefulness depends on realistic models of surrounding-agent behavior. Driving world models can learn such behavior directly from observation data, yet models trained primarily on nominal driving often fail to reliably produce safety-critical interactions. We introduce CrashTransfer, a framework that leverages unstructured dashcam crash footage to construct reusable safety-critical driving scenarios for evaluation in physics-based simulation. Our core contribution is a reference-conditioned video world model that transfers unsafe interactions from naturalistic dashcam footage into counterfactual continuations of initially safe fleet driving scenes. An agentic reconstruction procedure then recovers trajectories from the generated videos and constructs simulator-ready driving logs. Replaying the recovered non-ego trajectories enables closed-loop evaluation of different policies against the same surrounding-agent behavior. In closed-loop log-replay evaluation, we deploy 11 driving policies and reveal that even the safest policies incur collisions in 18.4\\% of our generated scenarios. Our results establish a practical route from naturalistic failure videos to reusable scenarios for closed-loop safety benchmarking.",
+      "year": 2026,
+      "pub_date": "2026-12-02T03:15:11Z",
+      "authors": "Kensuke Nakamura, Wenhao Ding, Ran Tian +6",
+      "paper_url": "https://arxiv.org/abs/2612.03058v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2611.35062v2",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "abstract": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.",
+      "year": 2026,
+      "pub_date": "2026-11-25T16:01:13Z",
+      "authors": " Zoooo Team, Zeyu Zhang, Xianghao Kong +12",
+      "paper_url": "https://arxiv.org/abs/2611.35062v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2611.32944v2",
+      "title": "DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking",
+      "abstract": "Whole-body motion tracking enables humanoid robots to reproduce diverse skills from human demonstrations. Existing model-free reinforcement learning methods either distill motion specialists into a single policy at the cost of performance or train a generalist policy directly using cluster-scale computation. SuperMimic reduces this computational cost through a differentiable world model that implicitly learns the physics shared across motions by predicting the next state from the current state and action. However, this implicit formulation may not fully capture the underlying physical processes. Errors around changes of support can accumulate over imagined rollouts used to train the tracking policy. To address this challenge, we introduce DynaMimic, a differentiable world model that explicitly incorporates shared physics into state prediction. Specifically, its network predicts a contact wrench at each candidate support link and a residual generalized force. DynaMimic then uses these predictions to compute the next state through closed-form Lagrangian forward dynamics. Across 60 full LAFAN1 motions, DynaMimic reduces mean per-joint position error (MPJPE) by 18.6% relative to SuperMimic. For terrain tracking, we give both methods the same local height maps. Relative to terrain-conditioned SuperMimic, DynaMimic reduces MPJPE by 14.9% on A3 Parkour (66.15 to 56.28~mm) and by 10.8% on GRAIL terrain clips (141.88 to 126.57~mm). On a real A3 humanoid, the learned policies can perform diverse skills, such as floor recovery, cartwheel and a box vault.",
+      "year": 2026,
+      "pub_date": "2026-11-24T16:47:34Z",
+      "authors": "Chaoyue Xing, Linyi Huang, Yiting He +6",
+      "paper_url": "https://arxiv.org/abs/2611.32944v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.19092v1",
+      "title": "ABR-JEPA: Energy-Aware ABR Algorithm using JEPA World Models",
+      "abstract": "Energy-aware Adaptive Bitrate (ABR) algorithms aim to reduce energy consumption while maintaining a high level of Quality-of- Experience (QoE). However, achieving both objectives simultaneously remains a challenge as reducing energy consumption can negatively affect video quality. This work introduces ABR-JEPA, which integrates a Joint Embedded Predictive Architecture (JEPA) world model directly into representation selection, with the aim of maximising the perceptual quality obtained per unit of energy. Its latent space is geometrically shaped that distance represents the QoE-energy cost of a representations state transition, enabling selection through Model Predictive Control (MPC) over latent predictions rather than a learned policy. The formulation is evaluated on unseen content, and network traces against both QoE-focused and energy-aware (E-WISH) algorithms, improving QoE by 14.05-74.54% over QoE focused algorithms while consuming on average 2.1% less end-to-end energy. Against E-WISH, it improves QoE and Video Multi-Method Assessment Fusion (VMAF) by 15.74% and 22.78%, respectively, for a 2.38% increase in energy but yielding a 12.19% higher QoE per kilowatt. These results demonstrate that latent-space planning can balance QoE and energy efficiently, committing additional energy when it yields substantial gains in perceptual quality.",
+      "year": 2026,
+      "pub_date": "2026-11-19T14:45:30Z",
+      "authors": "Finn Dudley, Iain Rice, Yonghao Wang +1",
+      "paper_url": "https://arxiv.org/abs/2612.19092v1",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2611.01677v2",
+      "title": "Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence",
+      "abstract": "We present Xiaomi Auto World Model 2.0, a unified streaming causal world model for Physical AI. It models and generates causal physical evolution in the real world, and unifies heterogeneous conditioning inputs for view-consistent generation. The architecture integrates View-Temporal Attention (VTA) to capture cross-view spatial dependencies and temporal dynamics, together with Multi-view Rotary Position Encoding (RoPE) to encode positional relationships across views and time. WorldRec 2.0 reconstructs static and dynamic 3D Gaussians from multi-view, multi-temporal observations in a single forward pass and uses their renderings as explicit scene context to preserve geometry and appearance during long-horizon generation. Conditioning inputs are fused through VAE latent concatenation in a shared representation space. We incorporate Gated Linear Attention (GLA) into the temporal layers of VTA for efficient streaming inference, reducing computation and KV-cache memory during multi-view rollouts. A physical-interaction data pipeline covers diverse interactions and long-tailed events. From Pre-train onward, these data are combined with large-scale videos and heterogeneous visual modalities to learn visual, geometric, and dynamic priors. During Mid-train, training across diverse view configurations further improves the model's ability to capture how actions and object states shape subsequent scene evolution. After distillation-based Post-train, we apply the model to closed-loop simulation, closed-loop training, and World Action Model (WAM) applications. These applications generate physically consistent future states and support world-state prediction, policy learning, and action generation for Physical AI.",
+      "year": 2026,
+      "pub_date": "2026-11-01T07:53:48Z",
+      "authors": "Zhenxin Zhu, Zhijian Huang, Cheng Chi +20",
+      "paper_url": "https://arxiv.org/abs/2611.01677v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2610.34564v2",
+      "title": "FlockWorld: Toward Population-Scale Multi-Agent Video World Models through Artificial Life Simulation",
+      "abstract": "Most action-conditioned video world models remain limited to a single player, while existing multiplayer models support only small, fixed groups of agents. We introduce FlockWorld, an artificial-life environment built on Reynolds's Boids algorithm for studying population-scale multi-agent video world models. Specifically, FlockWorld renders synchronized egocentric crops, assigns distinct colors to preserve camera-agent identity across views, exposes rule-derived accelerations as actions, and lets the number of camera agents be configured independently of the size of the surrounding population. We further introduce FlockDiT, an action-conditioned latent diffusion transformer trained with flow matching on FlockWorld data to jointly generate synchronized egocentric videos for multiple agents. Our results suggest that joint generation benefits agent detection at density-matched settings and that diffusion forcing improves rollout fidelity. Together, FlockWorld and FlockDiT provide a controlled testbed for multi-agent video generation.",
+      "year": 2026,
+      "pub_date": "2026-10-25T21:07:26Z",
+      "authors": "Meryem Koksal, Yunzhe Wang, Volkan Ustun",
+      "paper_url": "https://arxiv.org/abs/2610.34564v2",
+      "venue": "NeurIPS 2026",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2610.32381v4",
+      "title": "UniWorld: Stateful Depth-Conditioned Rendering and Synchronized Continuation for Visual World Models",
+      "abstract": "Coupling structured physical simulators with photorealistic video diffusion to build interactive visual world models requires a stateful neural renderer that translates evolving scene geometry into temporally coherent video streams. Most depth-guided video generators operate as stateless offline renderers that assume complete depth trajectories, and often auxiliary RGB point tracks, upfront. Mid-stream control changes therefore either go ignored, trigger full re-rendering that rewrites committed history, or reset clips with visible boundary jumps. We present \\method{}, a stateful window-level causal streaming renderer for visual world models. A unified canonical rolling-depth interface decouples scene geometry from reference appearance, allowing physics engines, robotic simulators, synthetic worlds, and recorded videos to drive a few-step diffusion renderer incrementally; it locks committed visual history bitwise during live trajectory branching and supports zero-shot appearance swapping across runs from identical geometry. To control cross-window boundary seams within bounded working memory, a four-way synchronized continuation protocol aligns per-step history projection, shared global flow noise, read-once rolling depth, and suffix-only latent decoding, paired with training-free Boundary Clean-Latent (BC) Guidance at no extra denoising step. Experiments across interactive physics simulation, robotic manipulation, multi-domain continuation, and long-horizon rollouts show that \\method{} reduces cross-window seam discontinuities over rolling depth-only baselines, improves continuation-half reference fidelity over same-backbone block-causal rendering, and reaches strong visual and geometric fidelity without offline RGB tracks. Project page: https://zephipage.github.io/UniWorld",
+      "year": 2026,
+      "pub_date": "2026-10-23T09:09:32Z",
+      "authors": "Xin Zhang, Yabo Chen, Shuaiwei Wang +4",
+      "paper_url": "https://arxiv.org/abs/2610.32381v4",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2610.26811v2",
+      "title": "State World Models: Execute the Rules, Generate the Pixels",
+      "abstract": "Existing world models can generate action-conditioned videos from a single image, and many let users explore a scene by moving the camera. However, navigation alone does not ensure that an action follows persistent rules when its outcome depends on state that is invisible in the current frame. We present Stateful Harness, a framework that separates world evolution from video rendering. At each turn, the harness applies the specified rules to resolve the user's action given the current world state. It translates the resulting event into an instruction for a frozen video model, which renders the event with spatial and camera guidance from a preview clip generated by an editable 3D scene. The harness then uses the generated clip to update the world state for the next turn. To evaluate rule compliance, we build WorldState-Bench, a benchmark of 50 counterfactual twin pairs. The two cases in each pair share the same initial frame and action but differ in hidden state and required outcome. Under rule-only prompting, the best of the 11 evaluated video backends produces the correct endings in both cases for 32% of pairs. For MiniMax-H3, explicitly specifying the required endings increases pairwise success from 32% to 64%. With the same frozen backend, Stateful Harness achieves 92%, outperforming explicit outcome prompting. By separating rule execution from video rendering, the harness substantially improves a frozen video model's ability to depict rule-consistent outcomes when the consequences of an action depend on hidden state.",
+      "year": 2026,
+      "pub_date": "2026-10-19T17:50:32Z",
+      "authors": "Chan Yan Ki, Yanran Zhang, Wenzhao Zheng +5",
+      "paper_url": "https://arxiv.org/abs/2610.26811v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2609.37644v2",
+      "title": "LoL-WM: A Latent-over-Latent World Model for Long-Horizon Planning",
+      "abstract": "Latent world models have shown great promise for visual planning and decision-making across navigation, manipulation, and game playing. However, existing latent world models struggle with long-horizon tasks due to latent distance confusion and prediction error accumulation. To address these challenges, we introduce the Latent-over-Latent World Model (LoL-WM), which builds a high-level latent space over a low-level one, with the low level capturing local details and the high level capturing global information to alleviate latent distance confusion. To reduce prediction error accumulation, we design Long-Horizon Representation Learning with Weighted Rollout (LoRe), a multi-step recursive training method. Based on this framework, we further design Progressive Hierarchical Planning (PHP), which progressively transitions from high-level global planning to low-level local control. Across five visual control tasks evaluated under long-horizon settings, LoL-WM outperforms the strongest baselines on each task under comparable planning setups, achieving a 69.5% mean success rate and surpassing LeWM by 30.8 points.",
+      "year": 2026,
+      "pub_date": "2026-09-29T14:12:33Z",
+      "authors": "Delin Zhao, Zhengrong Yue, Shaobin Zhuang +6",
+      "paper_url": "https://arxiv.org/abs/2609.37644v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2609.33854v2",
+      "title": "ReDrive: Shaping Representations with World Modeling for End-to-End Driving",
+      "abstract": "Driving policies require capabilities of scene understanding and future evolution prediction. To achieve this goal, current end-to-end models typically construct complex perception-planning pipelines or introduce world models that explicitly predict future states, resulting in a complex system architecture. Inspired by the transferability of general-purpose visual representations, we argue that combining sufficiently strong visual representations with representation world modeling can support effective planning without relying on complex inference-time auxiliary modules. Based on this insight, we present ReDrive, an end-to-end driving framework that strengthens planning-oriented visual features via future representation prediction. To achieve this, ReDrive adopts a three-stage training pipeline consisting of driving video pretraining, joint world-modeling and planning training, and planner adaptation. This yields a strong planning-oriented representation and a high-performance planner, while requiring neither auxiliary perception modules nor future prediction at inference time. Experiments on NAVSIM demonstrate strong performance, achieving 91.0 PDMS on NAVSIM v1 and 90.8 EPDMS on NAVSIM v2. These results show that shaping representations with world modeling is sufficient to enable high-performance end-to-end planning while retaining a simple encoder-planner inference pipeline.",
+      "year": 2026,
+      "pub_date": "2026-09-27T19:12:15Z",
+      "authors": "Yueting Zhu, Shaoyu Chen, Yuehao Song +4",
+      "paper_url": "https://arxiv.org/abs/2609.33854v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2608.19779v3",
+      "title": "An Irreducible Quantum Advantage in Aligning World Models with Reality",
+      "abstract": "World models provide digital simulacra of the true world, allowing agents to be trained and tested before costly real-world deployment. At each time step, they receive an action and generate an observation and reward matching the statistics of the true world. In complex environments where present outcomes depend on events far in the past, this requires memory. One might expect that, by increasing memory, we can always build a model accurately enough to align the optimal agent policies of the real and virtual worlds. We show that this is false for classical models, even when modelling classical true worlds. We construct true worlds in which every finite-memory classical model fails along certain trajectories: they either predict a near tie between their top two actions when one action is clearly best in the true world, or repeatedly rank a suboptimal action first. When deployed, policies inferred to be optimal misalign, incurring loss per decision that stays bounded away from zero. In contrast, we design quantum world models with finite memory whose predicted returns and preferred actions match those of the true world after every possible history, ensuring that the optimal policies of the real and virtual worlds remain perfectly aligned.",
+      "year": 2026,
+      "pub_date": "2026-08-20T08:23:48Z",
+      "authors": "Josep Lumbreras, Hailan Ma, Jayne Thompson +1",
+      "paper_url": "https://arxiv.org/abs/2608.19779v3",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2608.16354v2",
+      "title": "DriveCache: Action-Aware Cache for Efficient Driving World Model Inference",
+      "abstract": "Driving video generation models support autonomous-driving development by predicting controllable future scenes for simulation, planning evaluation, and offline data generation. Diffusion-based driving generators repeatedly evaluate large backbones across denoising steps, which limits generation throughput. Existing diffusion acceleration methods reduce this cost, but general-purpose designs omit driving signals available before generation, such as ego speed and planned trajectories. Experiments across driving motions show that cache tolerance varies with ego translation and rotation, denoising progress, and consecutive reuse length. We propose DriveCache, a training-free, action-aware controller that uses planned motion to allocate reuse across scenes and dynamic programming to place it across denoising steps under a calibrated response budget. A causal drift check refreshes features and replans the remaining schedule when generation departs from calibration. Across three generator configurations, DriveCache improves the overall fidelity-efficiency trade-off over evaluated cache methods.",
+      "year": 2026,
+      "pub_date": "2026-08-17T10:04:49Z",
+      "authors": "Jianchun Yang, Jian Liang, Xianda Guo +5",
+      "paper_url": "https://arxiv.org/abs/2608.16354v2",
+      "venue": "AAAI 2027",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2608.03211v2",
+      "title": "CrossScope: A Role-Asymmetric World Model for Joint Dual-Scope Surgical Video Prediction",
+      "abstract": "Visual world models typically learn future dynamics from a single observation stream, limiting their ability to model cooperative systems with multiple independently moving observers. We investigate this challenge in Mother--Child endoscopic retrograde cholangiopancreatography (ERCP), where two flexible scopes provide complementary yet role-dependent views without a calibrated stereo relationship. Unlike conventional multi-view fusion that assumes symmetric information exchange, we formulate \\textbf{role-asymmetric dual-scope future prediction}, where cross-view evidence is selectively transferred according to the prediction target and its underlying spatial requirements. We propose \\textbf{CrossScope}, a dual-stream surgical world model that preserves view-specific experts while enabling target-specific evidence routing through geometry-guided residual interactions. CrossScope learns two complementary communication directions: geometric motion cues from the Mother view guide Child-view future dynamics, while pose-aligned Child appearance supports Mother-view prediction only when valid spatial correspondence is established. This design allows each scope to contribute task-relevant evidence without compromising its view-specific representation. To evaluate this problem, we establish a paired dual-scope benchmark comprising synchronized phantom and real-world ERCP episodes, with evaluations assessing visual fidelity, structural preservation, target localization, and motion consistency. Experiments demonstrate that CrossScope consistently outperforms strong surgical video generation baselines, validating the importance of role-aware evidence routing for multi-observer visual world modeling.",
+      "year": 2026,
+      "pub_date": "2026-08-04T06:49:04Z",
+      "authors": "Wanhao Liu, Jinsong Lin, Rulin Zhou +11",
+      "paper_url": "https://arxiv.org/abs/2608.03211v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2607.13410v3",
+      "title": "Ego-Dynamics-Augmented World Model for Autonomous Driving with Zero-Shot Cross-Embodiment Adaptation",
+      "abstract": "End-to-end autonomous driving requires generalization ability across platforms with dissimilar physical characteristics. The chassis defines the physical embodiment of each platform, and real-world fleets span sub-tonne microcars to bus-class vehicles. Consequently, the driving stack must either be retrained per platform or adapt to the underlying chassis dynamics online. World model (WM)-based reinforcement learning offers a sample-efficient path toward end-to-end autonomous driving on egocentric bird's-eye-view (BEV) representations, but its effectiveness hinges on how faithfully the WM captures the ego vehicle's dynamics. This work identifies a structural bottleneck in BEV-based WMs: observation transitions entangle ego-motion with scene dynamics, consuming modeling capacity at the cost of imagination accuracy. This burden is embodiment-dependent: dissimilar chassis produce different observation warps under the same control input. The proposed DynaDreamer addresses this bottleneck by conditioning the WM's latent distributions on a physics-informed ego-dynamics context derived from a lateral dynamics model with a neural tire force formulation. This context is extracted online via a neural-ODE encoder-decoder that simultaneously identifies the underlying chassis parameters. Information-theoretic analysis confirms that this conditioning removes the ego-motion terms from both the WM's transition entropy and its prior-posterior KL divergence. The identified physical parameterization enables zero-shot cross-embodiment adaptation across a dynamically diverse fleet without per-platform retraining. Simulation results show 28% and 43% improvements in driving task success rates over the strongest baseline in urban and highway scenarios, and the advantage over the base Transformer WM reaches up to 73% when extrapolating to unseen chassis.",
+      "year": 2026,
+      "pub_date": "2026-07-15T03:20:53Z",
+      "authors": "Zhidong Wang, Jingsong Liang, Zirui Li +3",
+      "paper_url": "https://arxiv.org/abs/2607.13410v3",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2606.09032v2",
+      "title": "Bridging the Agent-World Gap: Language World Models for LLM-based Agents",
+      "abstract": "Large language model (LLM)-based agents are increasingly used for web navigation, code editing, tool use, and long-horizon dialogue. Yet many remain largely reactive, mapping observations to actions without an explicit model of environment structure and dynamics. This motivates language world models (LWMs), which use natural or formal language to represent world knowledge and predict the consequences of candidate actions given an agent-visible interaction history. Language serves as a modeling medium and can be combined with multimodal observations and outputs, including webpages, terminal outputs, API responses, user replies, and screenshots. These predictions support planning, efficient learning, and principled evaluation. This survey systematically reviews language world models for LLM-based agents through a formal framework organized around the agent lifecycle. It covers (1)Foundations, introducing a transition-centric formulation of language world models; (2)Construction, reviewing learning-based and prompt-based LLM-as-WM approaches alongside programmatic Code-as-WM methods; (3)Application, examining how world models support agents during training through experience synthesis and during inference through planning, verification, and adaptation; and (4)Evaluation, addressing both assessment of the world model itself and its use as an evaluation environment for agents. We aim to consolidate this rapidly developing area, clarify its design space, and identify open challenges for future research.",
+      "year": 2026,
+      "pub_date": "2026-06-08T04:58:52Z",
+      "authors": "Yixia Li, Hongru Wang, Peng Lai +13",
+      "paper_url": "https://arxiv.org/abs/2606.09032v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": "https://github.com/sustech-nlp/awesome-text-world-models"
+    },
+    {
+      "paperId": "2605.30880v6",
+      "title": "PatchWorld: Gradient-Free Optimization of Executable World Models for Agent Environments",
+      "abstract": "World models for interactive text agents must typically be learned from observation-action trajectories alone. The environment returns natural-language observations after each action, but exposes neither a ground-truth latent state nor an inspectable transition model. A research gap remains in how to induce executable code as a world model in this black-box setting for prediction and closed-loop decision making. We introduce PatchWorld, a gradient-free framework that turns offline trajectories into standalone Python world models through contrastive transition mining, parser-gated synthesis, and counterexample-guided replay repair across strictly disjoint splits. Rather than predicting the next observation with a black-box neural model, PatchWorld induces symbolic belief-state programs whose updates can be inspected, replayed, and locally patched with zero LLM calls inside the frozen predictor itself. Across ten AgentGym and BALROG interfaces, PatchWorld-BeliefExec achieves the highest code-based observation fidelity among evaluated methods at 0.795 held-out macro Token F1, outperforms model-free and single-program baselines in shared-instance live lookahead, and matches a multi-expert programmatic ensemble online. Comparing symbolic programs against surface lookup and selection-gated belief patches shows that surface fidelity decouples from actiondiscriminative control utility along a protocol-dependent frontier. Code, induced world models, and split manifests are available at https://github.com/HKBU-KnowComp/PatchWorld.",
+      "year": 2026,
+      "pub_date": "2026-05-29T06:11:14Z",
+      "authors": "Jiaxin Bai, Hongjun Xu, Yue Guo +14",
+      "paper_url": "https://arxiv.org/abs/2605.30880v6",
+      "venue": "",
+      "citations": 0,
+      "code_url": "https://github.com/HKBU-KnowComp/PatchWorld"
+    },
+    {
+      "paperId": "2605.16547v2",
+      "title": "World Model-Enabled Causal Digital Twins for Semantic Communications in Physical AI Systems",
+      "abstract": "Semantic communication has emerged as a promising paradigm for enabling goal-oriented networking. However, most existing semantic communication solutions are tailored to one-shot tasks and optimize instantaneous performance. Hence, they cannot be used to support closed-loop dynamic systems with physical artificial intelligence (AI), in which the transmitted semantics affect not only the current inference outcome but also future control actions, state evolution, and ultimately long-horizon task performance. To address this gap, this paper investigates goal-oriented semantic communications for physical AI systems with closed-loop sensing-communication-inference-control. In particular, the problem of semantic communications is formulated as a long-term return-per-bit maximization under wireless bit-budget constraints while capturing both control efficiency and communication efficiency. To solve this problem, a novel causal information value (CIV) metric is introduced to evaluate the marginal contribution of each semantic token to the expected long-term return by transmission interventions. Then, a world-model-enabled causal digital twin (WM-CDT) framework is proposed to capture the dynamics of closed-loop physical AI systems and enable counterfactual reasoning for long-horizon imagined rollouts. Based on these imagined rollouts, an actor-critic policy is trained for long-horizon agent control with high data efficiency, while the semantic token selector is trained through CIV-per-bit evaluation. Extensive simulations on an AirSim-Sionna-based unmanned aerial vehicle (UAV) navigation simulator show that the proposed WM-CDT framework achieves significant improvement in return-per-kbit and navigation success rate compared to existing reinforcement learning solutions.",
+      "year": 2026,
+      "pub_date": "2026-05-15T18:41:51Z",
+      "authors": "Lingyi Wang, Tingyu Shui, Walid Saad +1",
+      "paper_url": "https://arxiv.org/abs/2605.16547v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2603.27287v2",
+      "title": "Uni-World VLA: Depth-Aware Interleaved World Modeling and Planning for Autonomous Driving",
+      "abstract": "Autonomous driving requires jointly modeling future scene evolution and planning ego actions. Existing world-model-based approaches often separate future prediction from trajectory planning, limiting the interaction between visual dynamics and driving decisions. We present Uni-World VLA, a unified vision-language-action framework that interleaves future-frame prediction and trajectory planning within an autoregressive process, while incorporating monocular depth cues to enhance geometric modeling. Experiments on NAVSIM demonstrate strong planning performance, achieving a PDMS of 89.4 using only a single front-view camera, alongside competitive future-frame prediction quality. Controlled ablations show that interleaved generation outperforms both parallel predict-and-plan and sequential predict-then-plan paradigms, while depth fusion primarily improves future-scene modeling. These findings highlight the importance of how world prediction and planning are organized within a unified generative framework.",
+      "year": 2026,
+      "pub_date": "2026-03-28T14:39:51Z",
+      "authors": "Qiqi Liu, Huan Xu, Jingyu Li +5",
+      "paper_url": "https://arxiv.org/abs/2603.27287v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2510.24546v2",
+      "title": "Dual-Mind World Models: A General Framework for Learning in Dynamic Wireless Networks",
+      "abstract": "Despite the popularity of reinforcement learning (RL) in wireless networks, existing approaches that rely on model-free RL (MFRL) and model-based RL (MBRL) are data inefficient and short-sighted. Such RL-based solutions cannot generalize to novel network states since they capture only statistical patterns rather than the underlying physics and logic from wireless data. These limitations become particularly challenging in complex wireless networks with high dynamics and long-term planning requirements. To address these limitations, in this paper, a novel dual-mind world model-based learning framework is proposed with the goal of optimizing completeness-weighted age of information (CAoI) in a challenging mmWave V2X scenario. Inspired by cognitive psychology, the proposed dual-mind world model encompasses a pattern-driven System 1 component and a logic-driven System 2 component to learn dynamics and logic of the wireless network, and to provide long-term link scheduling over reliable imagined trajectories. Link scheduling is learned through end-to-end differentiable imagined trajectories with logical consistency over an extended horizon rather than relying on wireless data obtained from environment interactions. Moreover, through imagination rollouts, the proposed world model can jointly reason network states and plan link scheduling. During intervals without observations, the proposed method remains capable of making efficient decisions. Extensive experiments are conducted on a realistic simulator based on Sionna with real-world physical channel, ray-tracing, and scene objects with material properties. Simulation results show that the proposed world model achieves a significant improvement in data efficiency and achieves strong generalization and adaptation to unseen environments, compared to the state-of-the-art RL baselines, and the world model approach with only System 1.",
+      "year": 2025,
+      "pub_date": "2025-10-28T15:45:15Z",
+      "authors": "Lingyi Wang, Rashed Shelim, Walid Saad +1",
+      "paper_url": "https://arxiv.org/abs/2510.24546v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2612.06623v2",
+      "title": "FAR-1: a robotics-native omni-model",
+      "abstract": "We introduce FAR-1, a state-of-the-art foundation model for robotics and physical intelligence. FAR-1 is an autoregressive any-to-any model that natively supports text, images, depth maps, segmentation masks, and robot actions. It achieves state-of-the-art performance across many perception and understanding capabilities critical to robotics, and across a range of compute settings, from real-time to multimodal reasoning. Among perception tasks, FAR-1 outperforms specialist models like SAM 3 and DepthAnything3, and is competitive with frontier models like GPT-6 Astra, Gemini 4 Carbon, and Claude Fable 5.2 at a lower compute budget. On visual understanding, embodied reasoning and visual grounding, FAR-1 significantly outperforms the VLM backbones of popular robot manipulation and navigation policies, and also outperforms open-weight VLMs with similar per-token compute. We also demonstrate that FAR-1 can perform visual generation for world modeling applications without hurting its perception or understanding capabilities. We motivate FAR-1's design and showcase it as a powerful base model for a wide range of robotic capabilities, to be explored in future work.",
+      "year": 2026,
+      "pub_date": "2026-12-03T23:14:20Z",
+      "authors": "FAR Technical Staff",
+      "paper_url": "https://arxiv.org/abs/2612.06623v2",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
+    },
+    {
+      "paperId": "2510.21758v5",
+      "title": "Reinforcement Learning for Robotics and Control Systems: Algorithms, Training Regimes, and Deployment Readiness",
+      "abstract": "Reinforcement learning (RL) is now used to control legged robots, dexterous hands, racing drones and building energy systems, yet the literature that reports these results is fragmented across robotics, control and machine-learning venues, and it mixes simulation-only studies with systems validated on hardware. This structured review organises that literature along four dimensions: the task domain, the algorithm family, the training regime and the deployment readiness level. We first restate the Markov decision process formalism and the deep RL algorithms most used in robotics (DQN, DDPG, TD3, SAC, TRPO, PPO and A3C), citing each to its original source, and contrast them with PID, LQR and model predictive control. We then code 24 primary studies, spanning locomotion, manipulation, aerial, ground and marine navigation, and process and building control, against the four dimensions, and summarise relevant surveys separately. Within this corpus, the five studies validated outside the laboratory were three legged robots, a racing drone and an occupied building, and four of the five were trained in simulation with on-policy policy-gradient methods; by contrast, 11 of the 24 studies, all published in 2023--2025, were evaluated only in simulation. We discuss the practical barriers behind this gap, grouped as data efficiency, safety and verifiability, and transfer to the deployed system, and outline research directions, including RL fine-tuning of pretrained robot foundation models, world models, offline-to-online learning and hybrid RL--classical control.",
+      "year": 2025,
+      "pub_date": "2025-10-11T20:16:32Z",
+      "authors": "Kumater Ter, Abolanle Adetifa, Daniel Udekwe",
+      "paper_url": "https://arxiv.org/abs/2510.21758v5",
+      "venue": "",
+      "citations": 0,
+      "code_url": null
     }
   ],
-  "last_updated": "2026-12-14T01:24:35.082863Z",
-  "total": 3718
+  "last_updated": "2026-12-15T06:36:45.024884Z",
+  "total": 3777
 }
