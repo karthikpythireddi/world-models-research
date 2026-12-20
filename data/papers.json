@@ -249,7 +249,7 @@
       "authors": "Jiwen Yu, Jianxiong Gao, Jianhong Bai +7",
       "paper_url": "https://arxiv.org/abs/2606.31734v1",
       "venue": "ECCV 2026",
-      "citations": 25,
+      "citations": 26,
       "code_url": ""
     },
     {
@@ -273,7 +273,7 @@
       "authors": "Ting-Bing Xu, Jiacheng Sui, Zhe Gao +12",
       "paper_url": "https://arxiv.org/abs/2606.31672v2",
       "venue": "",
-      "citations": 24,
+      "citations": 25,
       "code_url": ""
     },
     {
@@ -297,7 +297,7 @@
       "authors": "Xinyuan Song, Zekun Cai",
       "paper_url": "https://arxiv.org/abs/2606.31399v1",
       "venue": "",
-      "citations": 2,
+      "citations": 3,
       "code_url": ""
     },
     {
@@ -309,7 +309,7 @@
       "authors": "Zhenghao Zhang, Yuanxiang Wang, Zhenyu Guan +11",
       "paper_url": "https://arxiv.org/abs/2606.31232v1",
       "venue": "",
-      "citations": 45,
+      "citations": 47,
       "code_url": ""
     },
     {
@@ -429,7 +429,7 @@
       "authors": "Francois Porcher, Nicolas Carion, Karteek Alahari +1",
       "paper_url": "https://arxiv.org/abs/2606.29059v1",
       "venue": "",
-      "citations": 15,
+      "citations": 16,
       "code_url": ""
     },
     {
@@ -585,7 +585,7 @@
       "authors": "Haoyu Chen, Kaichen Zhou, Hang Hua +11",
       "paper_url": "https://arxiv.org/abs/2606.27537v4",
       "venue": "Lecture notes in computer science",
-      "citations": 36,
+      "citations": 37,
       "code_url": ""
     },
     {
@@ -609,7 +609,7 @@
       "authors": "Nicklas Hansen, Xiaolong Wang",
       "paper_url": "https://arxiv.org/abs/2606.27326v1",
       "venue": "",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -645,7 +645,7 @@
       "authors": "Jingyi Cui, Qi Zhang, Hongwei Wen +1",
       "paper_url": "https://arxiv.org/abs/2606.27014v1",
       "venue": "",
-      "citations": 14,
+      "citations": 15,
       "code_url": ""
     },
     {
@@ -729,7 +729,7 @@
       "authors": "Kaiwen Zheng, Guande He, Min Zhao +7",
       "paper_url": "https://arxiv.org/abs/2606.25473v1",
       "venue": "",
-      "citations": 61,
+      "citations": 62,
       "code_url": ""
     },
     {
@@ -885,7 +885,7 @@
       "authors": "Pratyaksh Rao, Wancong Zhang, Randall Balestriero +2",
       "paper_url": "https://arxiv.org/abs/2606.23444v2",
       "venue": "",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -945,7 +945,7 @@
       "authors": "Yutian Cheng, Xiaojian Ma, Xianhao Wang +6",
       "paper_url": "https://arxiv.org/abs/2606.23079v1",
       "venue": "ICANN 2026",
-      "citations": 8,
+      "citations": 9,
       "code_url": ""
     },
     {
@@ -1041,7 +1041,7 @@
       "authors": "Pranav Singh",
       "paper_url": "https://arxiv.org/abs/2606.22030v1",
       "venue": "",
-      "citations": 15,
+      "citations": 16,
       "code_url": ""
     },
     {
@@ -1065,7 +1065,7 @@
       "authors": "Tianqi Du, Qi Zhang, Yifei Wang +1",
       "paper_url": "https://arxiv.org/abs/2606.21775v1",
       "venue": "",
-      "citations": 13,
+      "citations": 14,
       "code_url": ""
     },
     {
@@ -1137,7 +1137,7 @@
       "authors": "Jinpeng Lu, Dexu Zhu, Haoyuan Shi +8",
       "paper_url": "https://arxiv.org/abs/2606.20545v1",
       "venue": "",
-      "citations": 35,
+      "citations": 37,
       "code_url": ""
     },
     {
@@ -1161,7 +1161,7 @@
       "authors": "Petr Ivashkov, Randall Balestriero, Bernhard Sch\u00f6lkopf",
       "paper_url": "https://arxiv.org/abs/2606.20104v1",
       "venue": "",
-      "citations": 34,
+      "citations": 37,
       "code_url": ""
     },
     {
@@ -1221,7 +1221,7 @@
       "authors": "Zirui Zheng, Jiaqian Yu, Xiongfeng Peng +7",
       "paper_url": "https://arxiv.org/abs/2606.18960v2",
       "venue": "",
-      "citations": 18,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -1365,7 +1365,7 @@
       "authors": "Jie Zhang, Xiaoyue Chen, Anzhe Chen +36",
       "paper_url": "https://arxiv.org/abs/2606.17030v3",
       "venue": "",
-      "citations": 25,
+      "citations": 26,
       "code_url": ""
     },
     {
@@ -1377,7 +1377,7 @@
       "authors": " DreamX Team, Yancheng Bai, Rui Chen +20",
       "paper_url": "https://arxiv.org/abs/2606.16993v1",
       "venue": "",
-      "citations": 72,
+      "citations": 74,
       "code_url": ""
     },
     {
@@ -1497,7 +1497,7 @@
       "authors": "Weizhi Nie, Weichao Liu, Honglin Guo +1",
       "paper_url": "https://arxiv.org/abs/2606.16076v1",
       "venue": "",
-      "citations": 7,
+      "citations": 8,
       "code_url": ""
     },
     {
@@ -1653,7 +1653,7 @@
       "authors": "Seungjae Lee, Yoonkyo Jung, Jusuk Lee +6",
       "paper_url": "https://arxiv.org/abs/2606.13769v2",
       "venue": "",
-      "citations": 18,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -1665,7 +1665,7 @@
       "authors": "Arnav Kumar Jain, Yilin Wu, Jesse Farebrother +2",
       "paper_url": "https://arxiv.org/abs/2606.13672v2",
       "venue": "",
-      "citations": 14,
+      "citations": 15,
       "code_url": ""
     },
     {
@@ -1689,7 +1689,7 @@
       "authors": "Yang Zhou, Ziheng Wang, Yuqin Lu +4",
       "paper_url": "https://arxiv.org/abs/2606.13376v2",
       "venue": "",
-      "citations": 9,
+      "citations": 10,
       "code_url": ""
     },
     {
@@ -1713,7 +1713,7 @@
       "authors": "Kailin Wang, Haoxiang Jie, Yaoyuan Yan +2",
       "paper_url": "https://arxiv.org/abs/2606.13053v2",
       "venue": "",
-      "citations": 8,
+      "citations": 9,
       "code_url": ""
     },
     {
@@ -1833,7 +1833,7 @@
       "authors": "Gangwei Xu, Qihang Zhang, Jiaming Zhou +4",
       "paper_url": "https://arxiv.org/abs/2606.11187v1",
       "venue": "",
-      "citations": 34,
+      "citations": 36,
       "code_url": ""
     },
     {
@@ -1857,7 +1857,7 @@
       "authors": "Yuke Zhao, Wangbo Zhao, Weijie Wang +8",
       "paper_url": "https://arxiv.org/abs/2606.11129v2",
       "venue": "",
-      "citations": 15,
+      "citations": 16,
       "code_url": ""
     },
     {
@@ -2013,7 +2013,7 @@
       "authors": "Sergi Masip, Jonathan Swinnen, Yutong Hu +2",
       "paper_url": "https://arxiv.org/abs/2606.09311v1",
       "venue": "",
-      "citations": 20,
+      "citations": 22,
       "code_url": ""
     },
     {
@@ -2073,7 +2073,7 @@
       "authors": "Yuhai Wang, Jiawei Xia, Rongxuan Zhou +4",
       "paper_url": "https://arxiv.org/abs/2606.07974v1",
       "venue": "",
-      "citations": 18,
+      "citations": 20,
       "code_url": ""
     },
     {
@@ -2121,7 +2121,7 @@
       "authors": "Jewon Yeom, Hanseul Kim, Jeongjae Park +3",
       "paper_url": "https://arxiv.org/abs/2606.07687v1",
       "venue": "",
-      "citations": 19,
+      "citations": 20,
       "code_url": ""
     },
     {
@@ -2181,7 +2181,7 @@
       "authors": "Yi Yang, Zhihong Liu, Siqi Kou +9",
       "paper_url": "https://arxiv.org/abs/2606.05979v1",
       "venue": "",
-      "citations": 33,
+      "citations": 34,
       "code_url": ""
     },
     {
@@ -2193,7 +2193,7 @@
       "authors": "Guangyu Wang, Jingkun Yue, Siqi Zhang +19",
       "paper_url": "https://arxiv.org/abs/2606.05925v1",
       "venue": "",
-      "citations": 5,
+      "citations": 6,
       "code_url": ""
     },
     {
@@ -2205,7 +2205,7 @@
       "authors": "Chong Ma, Taiyi Su, Jian Zhu +4",
       "paper_url": "https://arxiv.org/abs/2606.05773v1",
       "venue": "",
-      "citations": 4,
+      "citations": 5,
       "code_url": ""
     },
     {
@@ -2265,7 +2265,7 @@
       "authors": "Zhuoyuan Wu, Jun Gao",
       "paper_url": "https://arxiv.org/abs/2606.04463v2",
       "venue": "",
-      "citations": 32,
+      "citations": 33,
       "code_url": ""
     },
     {
@@ -2349,7 +2349,7 @@
       "authors": " NVIDIA,  :, Aarti Basant +32",
       "paper_url": "https://arxiv.org/abs/2606.03159v1",
       "venue": "",
-      "citations": 45,
+      "citations": 47,
       "code_url": ""
     },
     {
@@ -2421,7 +2421,7 @@
       "authors": "Zhengxuan Wei, Xu Guo, Xinghui Li +8",
       "paper_url": "https://arxiv.org/abs/2606.02436v1",
       "venue": "SIGGRAPH Asia Conference Papers",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -2433,7 +2433,7 @@
       "authors": "Ning Lu, Baijiong Lin, Shengcai Liu +9",
       "paper_url": "https://arxiv.org/abs/2606.02388v1",
       "venue": "Conference on EMNLP (EMNLP)",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -2481,7 +2481,7 @@
       "authors": "Baoqi Gao, Ruize Han, Miao Wang +1",
       "paper_url": "https://arxiv.org/abs/2606.01626v1",
       "venue": "",
-      "citations": 14,
+      "citations": 15,
       "code_url": ""
     },
     {
@@ -2493,7 +2493,7 @@
       "authors": "Huiqiong Li, Jiayu Wang, Zhiting Mei +3",
       "paper_url": "https://arxiv.org/abs/2606.01600v1",
       "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
-      "citations": 16,
+      "citations": 17,
       "code_url": ""
     },
     {
@@ -2517,7 +2517,7 @@
       "authors": "Pengfei Zhou, Shengcong Chen, Di Chen +17",
       "paper_url": "https://arxiv.org/abs/2606.01027v1",
       "venue": "",
-      "citations": 65,
+      "citations": 66,
       "code_url": ""
     },
     {
@@ -2529,7 +2529,7 @@
       "authors": "Shengjun Zhang, Zhang Zhang, Simin Huang +11",
       "paper_url": "https://arxiv.org/abs/2606.00793v2",
       "venue": "",
-      "citations": 36,
+      "citations": 38,
       "code_url": ""
     },
     {
@@ -2577,7 +2577,7 @@
       "authors": "Junwon Seo, Sushant Veer, Ran Tian +6",
       "paper_url": "https://arxiv.org/abs/2606.00267v1",
       "venue": "",
-      "citations": 8,
+      "citations": 9,
       "code_url": ""
     },
     {
@@ -2625,7 +2625,7 @@
       "authors": "Lucas Thil, Jesse Read, Rim Kaddah +1",
       "paper_url": "https://arxiv.org/abs/2605.31111v1",
       "venue": "",
-      "citations": 16,
+      "citations": 17,
       "code_url": ""
     },
     {
@@ -2733,7 +2733,7 @@
       "authors": "Tianzhuo Yang, Zihan Shen, Zirui Mi +7",
       "paper_url": "https://arxiv.org/abs/2605.29360v1",
       "venue": "",
-      "citations": 32,
+      "citations": 34,
       "code_url": ""
     },
     {
@@ -2793,7 +2793,7 @@
       "authors": "Mufan Qiu, Genhui Zheng, Yinuo Xu +4",
       "paper_url": "https://arxiv.org/abs/2605.28111v1",
       "venue": "NeurIPS 2026",
-      "citations": 5,
+      "citations": 6,
       "code_url": ""
     },
     {
@@ -2829,7 +2829,7 @@
       "authors": "David Klindt, Yann LeCun, Randall Balestriero",
       "paper_url": "https://arxiv.org/abs/2605.26379v1",
       "venue": "",
-      "citations": 77,
+      "citations": 82,
       "code_url": ""
     },
     {
@@ -2889,7 +2889,7 @@
       "authors": "Santosh Kumar Radha, Oktay Goktas",
       "paper_url": "https://arxiv.org/abs/2605.25313v1",
       "venue": "",
-      "citations": 5,
+      "citations": 6,
       "code_url": ""
     },
     {
@@ -3081,7 +3081,7 @@
       "authors": "Liangyu Li, Shengzhi Wang, Qingwen Liu",
       "paper_url": "https://arxiv.org/abs/2605.22164v1",
       "venue": "",
-      "citations": 19,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -3105,7 +3105,7 @@
       "authors": "Lucas Maes, Quentin Le Lidec, Luiz Facury +9",
       "paper_url": "https://arxiv.org/abs/2605.21800v1",
       "venue": "",
-      "citations": 48,
+      "citations": 49,
       "code_url": ""
     },
     {
@@ -3117,7 +3117,7 @@
       "authors": "Kaichen Zhou, Yuzhen Chen, Fangneng Zhan +8",
       "paper_url": "https://arxiv.org/abs/2605.22882v3",
       "venue": "Lecture notes in computer science",
-      "citations": 16,
+      "citations": 17,
       "code_url": ""
     },
     {
@@ -3261,7 +3261,7 @@
       "authors": "Lijun Zhou, Hongcheng Luo, Zhenxin Zhu +34",
       "paper_url": "https://arxiv.org/abs/2605.18137v5",
       "venue": "",
-      "citations": 12,
+      "citations": 13,
       "code_url": ""
     },
     {
@@ -3273,7 +3273,7 @@
       "authors": "Jinrang Jia, Zhenjia Li, Yijiang Hu +1",
       "paper_url": "https://arxiv.org/abs/2605.17916v2",
       "venue": "SIGGRAPH Asia Conference Papers",
-      "citations": 12,
+      "citations": 14,
       "code_url": ""
     },
     {
@@ -3549,7 +3549,7 @@
       "authors": "Santosh Kumar Paidi",
       "paper_url": "https://arxiv.org/abs/2605.15466v2",
       "venue": "",
-      "citations": 0,
+      "citations": 1,
       "code_url": ""
     },
     {
@@ -3597,7 +3597,7 @@
       "authors": "Haoyi Zhu, Haozhe Liu, Yuyang Zhao +6",
       "paper_url": "https://arxiv.org/abs/2605.15178v1",
       "venue": "",
-      "citations": 118,
+      "citations": 120,
       "code_url": ""
     },
     {
@@ -3753,7 +3753,7 @@
       "authors": "Jishnu Sethumadhavan Nair, Patrice Bechard, Rishabh Maheshwary +14",
       "paper_url": "https://arxiv.org/abs/2605.12178v1",
       "venue": "",
-      "citations": 4,
+      "citations": 5,
       "code_url": ""
     },
     {
@@ -3789,7 +3789,7 @@
       "authors": "Conglang Zhang, Yifan Zhan, Qingjie Wang +10",
       "paper_url": "https://arxiv.org/abs/2605.11596v2",
       "venue": "",
-      "citations": 16,
+      "citations": 17,
       "code_url": ""
     },
     {
@@ -4005,7 +4005,7 @@
       "authors": "Haotian Xue, Yipu Chen, Liqian Ma +4",
       "paper_url": "https://arxiv.org/abs/2605.08567v2",
       "venue": "",
-      "citations": 17,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -4125,7 +4125,7 @@
       "authors": " Nilaksh, Saurav Jha, Artem Zholus +1",
       "paper_url": "https://arxiv.org/abs/2605.06388v1",
       "venue": "",
-      "citations": 40,
+      "citations": 42,
       "code_url": ""
     },
     {
@@ -4221,7 +4221,7 @@
       "authors": "Jianjie Fang, Yingshan Lei, Qin Wan +8",
       "paper_url": "https://arxiv.org/abs/2605.03941v2",
       "venue": "ICML 2026",
-      "citations": 34,
+      "citations": 36,
       "code_url": ""
     },
     {
@@ -4353,7 +4353,7 @@
       "authors": "Bohan Hou, Gen Li, Jindou Jia +15",
       "paper_url": "https://arxiv.org/abs/2605.00080v1",
       "venue": "The International Journal of Robotics Research",
-      "citations": 103,
+      "citations": 104,
       "code_url": ""
     },
     {
@@ -4461,7 +4461,7 @@
       "authors": "Yaxuan Li, Zhongyi Zhou, Yefei Chen +2",
       "paper_url": "https://arxiv.org/abs/2604.22152v1",
       "venue": "",
-      "citations": 26,
+      "citations": 27,
       "code_url": ""
     },
     {
@@ -4485,7 +4485,7 @@
       "authors": "Xiaojie Xu, Zhengyuan Lin, Kang He +5",
       "paper_url": "https://arxiv.org/abs/2604.21686v1",
       "venue": "",
-      "citations": 52,
+      "citations": 53,
       "code_url": ""
     },
     {
@@ -4557,7 +4557,7 @@
       "authors": "Yunfan Lou, Xiaowei Chi, Xiaojie Zhang +9",
       "paper_url": "https://arxiv.org/abs/2604.19683v2",
       "venue": "ICML",
-      "citations": 25,
+      "citations": 26,
       "code_url": ""
     },
     {
@@ -4581,7 +4581,7 @@
       "authors": "Feng Jiang, Yang Chen, Kyle Xu +8",
       "paper_url": "https://arxiv.org/abs/2604.19092v2",
       "venue": "IEEE/CVF Conference on CVPR Workshops (CVPRW)",
-      "citations": 51,
+      "citations": 52,
       "code_url": ""
     },
     {
@@ -4701,7 +4701,7 @@
       "authors": "Team HY-World, Chenjie Cao, Xuhui Zuo +42",
       "paper_url": "https://arxiv.org/abs/2604.14268v1",
       "venue": "",
-      "citations": 95,
+      "citations": 98,
       "code_url": ""
     },
     {
@@ -4833,7 +4833,7 @@
       "authors": "Zile Wang, Zexiang Liu, Jiaxing Li +20",
       "paper_url": "https://arxiv.org/abs/2604.08995v2",
       "venue": "",
-      "citations": 180,
+      "citations": 183,
       "code_url": ""
     },
     {
@@ -5013,7 +5013,7 @@
       "authors": "Wancong Zhang, Basile Terver, Artem Zholus +8",
       "paper_url": "https://arxiv.org/abs/2604.03208v2",
       "venue": "",
-      "citations": 104,
+      "citations": 107,
       "code_url": ""
     },
     {
@@ -5241,7 +5241,7 @@
       "authors": "Jai Bardhan, Patrik Drozdik, Josef Sivic +1",
       "paper_url": "https://arxiv.org/abs/2603.25685v1",
       "venue": "Lecture notes in computer science",
-      "citations": 20,
+      "citations": 22,
       "code_url": ""
     },
     {
@@ -5253,7 +5253,7 @@
       "authors": "Han Zhang, Guo-Hua Yuan, Chaohao Yuan +6",
       "paper_url": "https://arxiv.org/abs/2603.25240v1",
       "venue": "",
-      "citations": 15,
+      "citations": 16,
       "code_url": ""
     },
     {
@@ -5373,7 +5373,7 @@
       "authors": "Meiqi Wu, Zhixin Cai, Fufangchen Zhao +13",
       "paper_url": "https://arxiv.org/abs/2603.22212v1",
       "venue": "",
-      "citations": 26,
+      "citations": 27,
       "code_url": ""
     },
     {
@@ -5601,7 +5601,7 @@
       "authors": "Yang-Tian Sun, Zehuan Huang, Yifan Niu +4",
       "paper_url": "https://arxiv.org/abs/2603.17375v1",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 5,
+      "citations": 7,
       "code_url": ""
     },
     {
@@ -5649,7 +5649,7 @@
       "authors": "Jacob Levy, Tyler Westenbroek, Kevin Huang +6",
       "paper_url": "https://arxiv.org/abs/2603.15759v2",
       "venue": "RSS",
-      "citations": 29,
+      "citations": 30,
       "code_url": ""
     },
     {
@@ -5673,7 +5673,7 @@
       "authors": "Xingtai Gui, Meijie Zhang, Tianyi Yan +5",
       "paper_url": "https://arxiv.org/abs/2603.14948v1",
       "venue": "",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -5721,7 +5721,7 @@
       "authors": "Xiaotong Li, Gang Chen, Javier Alonso-Mora",
       "paper_url": "https://arxiv.org/abs/2603.13825v1",
       "venue": "",
-      "citations": 3,
+      "citations": 4,
       "code_url": ""
     },
     {
@@ -5745,7 +5745,7 @@
       "authors": "Ziqi Ma, Mengzhan Liufu, Georgia Gkioxari",
       "paper_url": "https://arxiv.org/abs/2603.13215v1",
       "venue": "Lecture notes in computer science",
-      "citations": 40,
+      "citations": 41,
       "code_url": ""
     },
     {
@@ -5793,7 +5793,7 @@
       "authors": "Ruicheng Zhang, Guangyu Chen, Zunnan Xu +5",
       "paper_url": "https://arxiv.org/abs/2603.12639v2",
       "venue": "",
-      "citations": 18,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -5877,7 +5877,7 @@
       "authors": "Mingkun Zhang, Wangtian Shen, Fan Zhang +3",
       "paper_url": "https://arxiv.org/abs/2603.09241v2",
       "venue": "Lecture notes in computer science",
-      "citations": 26,
+      "citations": 27,
       "code_url": ""
     },
     {
@@ -5901,7 +5901,7 @@
       "authors": "Tenny Yin, Zhiting Mei, Zhonghe Zheng +8",
       "paper_url": "https://arxiv.org/abs/2603.09030v3",
       "venue": "",
-      "citations": 43,
+      "citations": 45,
       "code_url": ""
     },
     {
@@ -5997,7 +5997,7 @@
       "authors": "Zicheng Duan, Jiatong Xia, Zeyu Zhang +7",
       "paper_url": "https://arxiv.org/abs/2603.07145v2",
       "venue": "",
-      "citations": 56,
+      "citations": 57,
       "code_url": ""
     },
     {
@@ -6141,7 +6141,7 @@
       "authors": "Samuel Garcin, Thomas Walker, Steven McDonagh +5",
       "paper_url": "https://arxiv.org/abs/2603.03482v2",
       "venue": "ICML",
-      "citations": 36,
+      "citations": 37,
       "code_url": ""
     },
     {
@@ -6189,7 +6189,7 @@
       "authors": "Jiayi Zhu, Jianing Zhang, Yiying Yang +2",
       "paper_url": "https://arxiv.org/abs/2603.02697v2",
       "venue": "",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -6549,7 +6549,7 @@
       "authors": "Yiming Guan, Rui Yu, John Zhang +15",
       "paper_url": "https://arxiv.org/abs/2602.17365v1",
       "venue": "",
-      "citations": 22,
+      "citations": 23,
       "code_url": ""
     },
     {
@@ -6657,7 +6657,7 @@
       "authors": "Zikai Xiao, Jianhong Tu, Chuhang Zou +7",
       "paper_url": "https://arxiv.org/abs/2602.14721v1",
       "venue": "ICML",
-      "citations": 43,
+      "citations": 44,
       "code_url": ""
     },
     {
@@ -6681,7 +6681,7 @@
       "authors": "Zhennan Jiang, Shangqing Zhou, Yutong Jiang +11",
       "paper_url": "https://arxiv.org/abs/2602.13977v2",
       "venue": "",
-      "citations": 97,
+      "citations": 98,
       "code_url": ""
     },
     {
@@ -6777,7 +6777,7 @@
       "authors": " GigaBrain Team, Boyuan Wang, Bohan Li +23",
       "paper_url": "https://arxiv.org/abs/2602.12099v2",
       "venue": "",
-      "citations": 62,
+      "citations": 64,
       "code_url": ""
     },
     {
@@ -6789,7 +6789,7 @@
       "authors": "Yanjiang Guo, Tony Lee, Lucy Xiaoyang Shi +3",
       "paper_url": "https://arxiv.org/abs/2602.12063v2",
       "venue": "ICML",
-      "citations": 83,
+      "citations": 84,
       "code_url": ""
     },
     {
@@ -6837,7 +6837,7 @@
       "authors": "Jinbang Huang, Wenyuan Chen, Zhiyuan Li +9",
       "paper_url": "https://arxiv.org/abs/2602.11291v2",
       "venue": "",
-      "citations": 16,
+      "citations": 17,
       "code_url": ""
     },
     {
@@ -6873,7 +6873,7 @@
       "authors": "Qian Long, Yueze Wang, Jiaxi Song +13",
       "paper_url": "https://arxiv.org/abs/2602.10983v2",
       "venue": "",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -6957,7 +6957,7 @@
       "authors": "Jingwen Sun, Wenyao Zhang, Zekun Qi +6",
       "paper_url": "https://arxiv.org/abs/2602.10098v2",
       "venue": "Lecture notes in computer science",
-      "citations": 252,
+      "citations": 254,
       "code_url": ""
     },
     {
@@ -7017,7 +7017,7 @@
       "authors": "Zehan Wang, Tengfei Wang, Haiyu Zhang +9",
       "paper_url": "https://arxiv.org/abs/2602.09022v1",
       "venue": "ICML",
-      "citations": 38,
+      "citations": 39,
       "code_url": ""
     },
     {
@@ -7029,7 +7029,7 @@
       "authors": "Yu Shang, Zhuohang Li, Yiding Ma +18",
       "paper_url": "https://arxiv.org/abs/2602.08971v2",
       "venue": "AI Open",
-      "citations": 141,
+      "citations": 144,
       "code_url": ""
     },
     {
@@ -7041,7 +7041,7 @@
       "authors": "Lucas Maes, Quentin Le Lidec, Dan Haramati +4",
       "paper_url": "https://arxiv.org/abs/2602.08968v2",
       "venue": "",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -7137,7 +7137,7 @@
       "authors": "Shenyuan Gao, William Liang, Kaiyuan Zheng +27",
       "paper_url": "https://arxiv.org/abs/2602.06949v1",
       "venue": "ICML",
-      "citations": 287,
+      "citations": 292,
       "code_url": ""
     },
     {
@@ -7197,7 +7197,7 @@
       "authors": "Yifu Qiu, Zheng Zhao, Waylon Li +4",
       "paper_url": "https://arxiv.org/abs/2602.06130v2",
       "venue": "",
-      "citations": 10,
+      "citations": 11,
       "code_url": ""
     },
     {
@@ -7233,7 +7233,7 @@
       "authors": "Xiao Yu, Baolin Peng, Ruize Xu +6",
       "paper_url": "https://arxiv.org/abs/2602.05842v2",
       "venue": "",
-      "citations": 41,
+      "citations": 43,
       "code_url": ""
     },
     {
@@ -7257,7 +7257,7 @@
       "authors": "Sonia Joseph, Quentin Garrido, Randall Balestriero +5",
       "paper_url": "https://arxiv.org/abs/2602.07050v1",
       "venue": "ICML",
-      "citations": 54,
+      "citations": 55,
       "code_url": ""
     },
     {
@@ -7293,7 +7293,7 @@
       "authors": "Junchao Huang, Ziyang Ye, Xinting Hu +5",
       "paper_url": "https://arxiv.org/abs/2602.03747v1",
       "venue": "ICML",
-      "citations": 30,
+      "citations": 31,
       "code_url": ""
     },
     {
@@ -7305,7 +7305,7 @@
       "authors": "Linjie Mu, Zhongzhen Huang, Yannian Gu +3",
       "paper_url": "https://arxiv.org/abs/2602.03569v1",
       "venue": "",
-      "citations": 39,
+      "citations": 40,
       "code_url": ""
     },
     {
@@ -7389,7 +7389,7 @@
       "authors": "Ruiqi Wu, Xuanhua He, Meng Cheng +8",
       "paper_url": "https://arxiv.org/abs/2602.02393v2",
       "venue": "ICML",
-      "citations": 66,
+      "citations": 68,
       "code_url": ""
     },
     {
@@ -7413,7 +7413,7 @@
       "authors": "Guosheng Zhao, Yaozeng Wang, Xiaofeng Wang +10",
       "paper_url": "https://arxiv.org/abs/2602.02002v1",
       "venue": "Lecture notes in computer science",
-      "citations": 18,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -7437,7 +7437,7 @@
       "authors": "Christos Ziakas, Amir Bar, Alessandra Russo",
       "paper_url": "https://arxiv.org/abs/2602.01960v3",
       "venue": "",
-      "citations": 13,
+      "citations": 14,
       "code_url": ""
     },
     {
@@ -7605,7 +7605,7 @@
       "authors": "Lakshya Gupta, Litao Li, Yizhe Liu +5",
       "paper_url": "https://arxiv.org/abs/2601.22130v2",
       "venue": "",
-      "citations": 18,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -7641,7 +7641,7 @@
       "authors": "Lin Li, Qihang Zhang, Yiming Luo +9",
       "paper_url": "https://arxiv.org/abs/2601.21998v2",
       "venue": "RSS",
-      "citations": 725,
+      "citations": 740,
       "code_url": ""
     },
     {
@@ -7665,7 +7665,7 @@
       "authors": " Robbyant Team, Zelin Gao, Qiuyu Wang +21",
       "paper_url": "https://arxiv.org/abs/2601.20540v1",
       "venue": "",
-      "citations": 309,
+      "citations": 312,
       "code_url": ""
     },
     {
@@ -7689,7 +7689,7 @@
       "authors": "Jialong Wu, Xiaoying Zhang, Hongyi Yuan +7",
       "paper_url": "https://arxiv.org/abs/2601.19834v1",
       "venue": "",
-      "citations": 22,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -7773,7 +7773,7 @@
       "authors": "Luozhou Wang, Zhifei Chen, Yihua Du +11",
       "paper_url": "https://arxiv.org/abs/2601.17067v1",
       "venue": "",
-      "citations": 12,
+      "citations": 13,
       "code_url": ""
     },
     {
@@ -7833,7 +7833,7 @@
       "authors": "Yongchao Huang",
       "paper_url": "https://arxiv.org/abs/2601.14354v1",
       "venue": "ICML",
-      "citations": 32,
+      "citations": 34,
       "code_url": ""
     },
     {
@@ -7845,7 +7845,7 @@
       "authors": "Baochang Ren, Yunzhi Yao, Rui Sun +3",
       "paper_url": "https://arxiv.org/abs/2601.13247v1",
       "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
-      "citations": 10,
+      "citations": 11,
       "code_url": ""
     },
     {
@@ -7905,7 +7905,7 @@
       "authors": "Jianhao Yuan, Xiaofeng Zhang, Felix Friedrich +7",
       "paper_url": "https://arxiv.org/abs/2601.10553v2",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 66,
+      "citations": 68,
       "code_url": ""
     },
     {
@@ -7977,7 +7977,7 @@
       "authors": "Quentin Garrido, Tushar Nagarajan, Basile Terver +3",
       "paper_url": "https://arxiv.org/abs/2601.05230v2",
       "venue": "ICML",
-      "citations": 87,
+      "citations": 88,
       "code_url": ""
     },
     {
@@ -8001,7 +8001,7 @@
       "authors": "Zhexiao Xiong, Xin Ye, Burhan Yaman +5",
       "paper_url": "https://arxiv.org/abs/2601.04453v4",
       "venue": "ECCV 2026",
-      "citations": 38,
+      "citations": 39,
       "code_url": ""
     },
     {
@@ -8037,7 +8037,7 @@
       "authors": "Cheng Qian, Emre Can Acikgoz, Bingxuan Li +8",
       "paper_url": "https://arxiv.org/abs/2601.03905v2",
       "venue": "conference - Association for Computational Linguistics. Meeting",
-      "citations": 28,
+      "citations": 29,
       "code_url": ""
     },
     {
@@ -8049,7 +8049,7 @@
       "authors": "Wenlong Huang, Yu-Wei Chao, Arsalan Mousavian +4",
       "paper_url": "https://arxiv.org/abs/2601.03782v1",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 179,
+      "citations": 182,
       "code_url": ""
     },
     {
@@ -8085,7 +8085,7 @@
       "authors": "Yang Zhou, Hao Shao, Letian Wang +3",
       "paper_url": "https://arxiv.org/abs/2601.01528v2",
       "venue": "ICLR 2026",
-      "citations": 48,
+      "citations": 50,
       "code_url": ""
     },
     {
@@ -8109,7 +8109,7 @@
       "authors": "Hansen Jin Lillemark, Benhao Huang, Fangneng Zhan +2",
       "paper_url": "https://arxiv.org/abs/2601.01075v2",
       "venue": "ICML 2026",
-      "citations": 25,
+      "citations": 26,
       "code_url": ""
     },
     {
@@ -8145,7 +8145,7 @@
       "authors": "Yuxue Yang, Lue Fan, Ziqi Shi +3",
       "paper_url": "https://arxiv.org/abs/2601.00393v2",
       "venue": "CVPR 2026",
-      "citations": 85,
+      "citations": 86,
       "code_url": ""
     },
     {
@@ -8217,7 +8217,7 @@
       "authors": "Pengfei Zhou, Liliang Chen, Shengcong Chen +5",
       "paper_url": "https://arxiv.org/abs/2512.23541v1",
       "venue": "RSS",
-      "citations": 29,
+      "citations": 30,
       "code_url": ""
     },
     {
@@ -8241,7 +8241,7 @@
       "authors": "Yufan He, Pengfei Guo, Mengya Xu +11",
       "paper_url": "https://arxiv.org/abs/2512.23162v4",
       "venue": "",
-      "citations": 48,
+      "citations": 49,
       "code_url": ""
     },
     {
@@ -8265,7 +8265,7 @@
       "authors": "Mengkang Hu, Bowei Xia, Yuran Wu +9",
       "paper_url": "https://arxiv.org/abs/2512.22336v1",
       "venue": "",
-      "citations": 13,
+      "citations": 14,
       "code_url": ""
     },
     {
@@ -8349,7 +8349,7 @@
       "authors": "Yixia Li, Hongru Wang, Jiahao Qiu +7",
       "paper_url": "https://arxiv.org/abs/2512.18832v2",
       "venue": "conference - Association for Computational Linguistics. Meeting",
-      "citations": 66,
+      "citations": 69,
       "code_url": ""
     },
     {
@@ -8385,7 +8385,7 @@
       "authors": "Byungjun Kim, Taeksoo Kim, Junyoung Lee +1",
       "paper_url": "https://arxiv.org/abs/2512.17907v1",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 23,
+      "citations": 25,
       "code_url": ""
     },
     {
@@ -8421,7 +8421,7 @@
       "authors": "Wenqiang Sun, Haiyu Zhang, Haoyuan Wang +7",
       "paper_url": "https://arxiv.org/abs/2512.14614v2",
       "venue": "ICML",
-      "citations": 294,
+      "citations": 298,
       "code_url": ""
     },
     {
@@ -8481,7 +8481,7 @@
       "authors": "Hongzhe Bi, Hengkai Tan, Shenghao Xie +13",
       "paper_url": "https://arxiv.org/abs/2512.13030v2",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 549,
+      "citations": 559,
       "code_url": ""
     },
     {
@@ -8541,7 +8541,7 @@
       "authors": "Felix O'Mahony, Roberto Cipolla, Ayush Tewari",
       "paper_url": "https://arxiv.org/abs/2512.11061v2",
       "venue": "SIGGRAPH Asia Conference Papers",
-      "citations": 7,
+      "citations": 8,
       "code_url": ""
     },
     {
@@ -8589,7 +8589,7 @@
       "authors": "Arjun Parthasarathy, Nimit Kalra, Rohun Agrawal +4",
       "paper_url": "https://arxiv.org/abs/2512.09929v1",
       "venue": "",
-      "citations": 23,
+      "citations": 25,
       "code_url": ""
     },
     {
@@ -8601,7 +8601,7 @@
       "authors": "Yixuan Zhu, Jiaqi Feng, Wenzhao Zheng +5",
       "paper_url": "https://arxiv.org/abs/2512.08931v3",
       "venue": "ICLR 2026",
-      "citations": 49,
+      "citations": 50,
       "code_url": ""
     },
     {
@@ -8613,7 +8613,7 @@
       "authors": "Yuning Gong, Yifei Liu, Yifan Zhan +21",
       "paper_url": "https://arxiv.org/abs/2512.08478v1",
       "venue": "",
-      "citations": 6,
+      "citations": 7,
       "code_url": ""
     },
     {
@@ -8733,7 +8733,7 @@
       "authors": "Zhiting Mei, Tenny Yin, Micah Baker +2",
       "paper_url": "https://arxiv.org/abs/2512.05927v2",
       "venue": "",
-      "citations": 22,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -8793,7 +8793,7 @@
       "authors": "Yicong Hong, Yiqun Mei, Chongjian Ge +11",
       "paper_url": "https://arxiv.org/abs/2512.04040v1",
       "venue": "",
-      "citations": 144,
+      "citations": 146,
       "code_url": ""
     },
     {
@@ -8949,7 +8949,7 @@
       "authors": "Fan Wu, Jiacheng Wei, Ruibo Li +4",
       "paper_url": "https://arxiv.org/abs/2512.02793v1",
       "venue": "Lecture notes in computer science",
-      "citations": 10,
+      "citations": 11,
       "code_url": ""
     },
     {
@@ -9093,7 +9093,7 @@
       "authors": "Seungjae Lee, Yoonkyo Jung, Inkook Chun +8",
       "paper_url": "https://arxiv.org/abs/2511.21690v1",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 35,
+      "citations": 36,
       "code_url": ""
     },
     {
@@ -9153,7 +9153,7 @@
       "authors": " GigaWorld Team, Angen Ye, Boyuan Wang +22",
       "paper_url": "https://arxiv.org/abs/2511.19861v2",
       "venue": "",
-      "citations": 92,
+      "citations": 93,
       "code_url": ""
     },
     {
@@ -9213,7 +9213,7 @@
       "authors": "Jun Cen, Siteng Huang, Yuqian Yuan +11",
       "paper_url": "https://arxiv.org/abs/2511.17502v3",
       "venue": "",
-      "citations": 116,
+      "citations": 117,
       "code_url": ""
     },
     {
@@ -9237,7 +9237,7 @@
       "authors": "Mohammad Areeb Qazi, Maryam Nadeem, Mohammad Yaqub",
       "paper_url": "https://arxiv.org/abs/2511.16333v1",
       "venue": "",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -9333,7 +9333,7 @@
       "authors": "Wei-Cheng Tseng, Jinwei Gu, Qinsheng Zhang +4",
       "paper_url": "https://arxiv.org/abs/2511.11520v3",
       "venue": "",
-      "citations": 44,
+      "citations": 45,
       "code_url": ""
     },
     {
@@ -9369,7 +9369,7 @@
       "authors": " PAN Team, Jiannan Xiang, Yi Gu +31",
       "paper_url": "https://arxiv.org/abs/2511.09057v3",
       "venue": "",
-      "citations": 72,
+      "citations": 74,
       "code_url": ""
     },
     {
@@ -9525,7 +9525,7 @@
       "authors": "Fan Feng, Phillip Lippe, Sara Magliacane",
       "paper_url": "https://arxiv.org/abs/2511.02225v1",
       "venue": "NeurIPS 2025",
-      "citations": 29,
+      "citations": 30,
       "code_url": ""
     },
     {
@@ -9633,7 +9633,7 @@
       "authors": "Zaishuo Xia, Yukuan Lu, Xinyi Li +2",
       "paper_url": "https://arxiv.org/abs/2510.26782v3",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 7,
+      "citations": 8,
       "code_url": ""
     },
     {
@@ -9729,7 +9729,7 @@
       "authors": "Yu Yang, Zhilu Zhang, Xiang Zhang +3",
       "paper_url": "https://arxiv.org/abs/2510.21447v1",
       "venue": "SmartBot",
-      "citations": 21,
+      "citations": 22,
       "code_url": ""
     },
     {
@@ -9801,7 +9801,7 @@
       "authors": "Archana Warrier, Dat Nguyen, Michelangelo Naim +8",
       "paper_url": "https://arxiv.org/abs/2510.19788v4",
       "venue": "ICML",
-      "citations": 39,
+      "citations": 40,
       "code_url": ""
     },
     {
@@ -9825,7 +9825,7 @@
       "authors": " GigaBrain Team, Angen Ye, Boyuan Wang +24",
       "paper_url": "https://arxiv.org/abs/2510.19430v3",
       "venue": "",
-      "citations": 65,
+      "citations": 66,
       "code_url": ""
     },
     {
@@ -9993,7 +9993,7 @@
       "authors": "Yuanhui Huang, Weiliang Chen, Wenzhao Zheng +4",
       "paper_url": "https://arxiv.org/abs/2510.14977v1",
       "venue": "",
-      "citations": 5,
+      "citations": 6,
       "code_url": ""
     },
     {
@@ -10065,7 +10065,7 @@
       "authors": "Zaid Khan, Archiki Prasad, Elias Stengel-Eskin +2",
       "paper_url": "https://arxiv.org/abs/2510.12088v2",
       "venue": "ICLR 2026",
-      "citations": 18,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -10101,7 +10101,7 @@
       "authors": "Yanjiang Guo, Lucy Xiaoyang Shi, Jianyu Chen +1",
       "paper_url": "https://arxiv.org/abs/2510.10125v3",
       "venue": "ICLR",
-      "citations": 334,
+      "citations": 341,
       "code_url": ""
     },
     {
@@ -10137,7 +10137,7 @@
       "authors": "Zeqing Wang, Xinyu Wei, Bairui Li +5",
       "paper_url": "https://arxiv.org/abs/2510.08398v4",
       "venue": "",
-      "citations": 21,
+      "citations": 22,
       "code_url": ""
     },
     {
@@ -10173,7 +10173,7 @@
       "authors": "Riccardo Mereu, Aidan Scannell, Yuxin Hou +6",
       "paper_url": "https://arxiv.org/abs/2510.07092v1",
       "venue": "",
-      "citations": 10,
+      "citations": 11,
       "code_url": ""
     },
     {
@@ -10233,7 +10233,7 @@
       "authors": "Wolfgang Lehrach, Daniel Hennes, Miguel Lazaro-Gredilla +13",
       "paper_url": "https://arxiv.org/abs/2510.04542v1",
       "venue": "ICLR",
-      "citations": 53,
+      "citations": 54,
       "code_url": ""
     },
     {
@@ -10365,7 +10365,7 @@
       "authors": "Danijar Hafner, Wilson Yan, Timothy Lillicrap",
       "paper_url": "https://arxiv.org/abs/2509.24527v1",
       "venue": "",
-      "citations": 238,
+      "citations": 241,
       "code_url": ""
     },
     {
@@ -10413,7 +10413,7 @@
       "authors": "Xiaowei Chi, Peidong Jia, Chun-Kai Fan +33",
       "paper_url": "https://arxiv.org/abs/2509.22642v2",
       "venue": "",
-      "citations": 95,
+      "citations": 96,
       "code_url": ""
     },
     {
@@ -10653,7 +10653,7 @@
       "authors": "Yang Zhou, Yifan Wang, Jianjun Zhou +16",
       "paper_url": "https://arxiv.org/abs/2509.12201v2",
       "venue": "ICLR",
-      "citations": 123,
+      "citations": 124,
       "code_url": ""
     },
     {
@@ -10845,7 +10845,7 @@
       "authors": "Ziyang Luo, Zhiqi Shen, Wenzhuo Yang +7",
       "paper_url": "https://arxiv.org/abs/2508.14704v1",
       "venue": "",
-      "citations": 165,
+      "citations": 170,
       "code_url": ""
     },
     {
@@ -10857,7 +10857,7 @@
       "authors": "Xianglong He, Chunli Peng, Zexiang Liu +16",
       "paper_url": "https://arxiv.org/abs/2508.13009v4",
       "venue": "",
-      "citations": 319,
+      "citations": 321,
       "code_url": ""
     },
     {
@@ -10965,7 +10965,7 @@
       "authors": "Ao Liang, Youquan Liu, Yu Yang +5",
       "paper_url": "https://arxiv.org/abs/2508.03692v3",
       "venue": "AAAI 2026",
-      "citations": 41,
+      "citations": 43,
       "code_url": ""
     },
     {
@@ -11085,7 +11085,7 @@
       "authors": "Federico Baldassarre, Marc Szafraniec, Basile Terver +6",
       "paper_url": "https://arxiv.org/abs/2507.19468v1",
       "venue": "",
-      "citations": 99,
+      "citations": 101,
       "code_url": ""
     },
     {
@@ -11241,7 +11241,7 @@
       "authors": "Haoyu Wu, Diankun Wu, Tianyu He +4",
       "paper_url": "https://arxiv.org/abs/2507.07982v2",
       "venue": "ICLR",
-      "citations": 142,
+      "citations": 144,
       "code_url": ""
     },
     {
@@ -11277,7 +11277,7 @@
       "authors": "Keyon Vafa, Peter G. Chang, Ashesh Rambachan +1",
       "paper_url": "https://arxiv.org/abs/2507.06952v4",
       "venue": "ICML 2025",
-      "citations": 99,
+      "citations": 100,
       "code_url": ""
     },
     {
@@ -11289,7 +11289,7 @@
       "authors": "Boyuan Wang, Xinpan Meng, Xiaofeng Wang +7",
       "paper_url": "https://arxiv.org/abs/2507.05198v1",
       "venue": "",
-      "citations": 49,
+      "citations": 50,
       "code_url": ""
     },
     {
@@ -11301,7 +11301,7 @@
       "authors": "Eric Xing, Mingkai Deng, Jinyu Hou",
       "paper_url": "https://arxiv.org/abs/2507.05169v5",
       "venue": "",
-      "citations": 58,
+      "citations": 59,
       "code_url": ""
     },
     {
@@ -11529,7 +11529,7 @@
       "authors": "Jun Cen, Chaohui Yu, Hangjie Yuan +9",
       "paper_url": "https://arxiv.org/abs/2506.21539v1",
       "venue": "",
-      "citations": 616,
+      "citations": 621,
       "code_url": ""
     },
     {
@@ -11565,7 +11565,7 @@
       "authors": "Xiaowei Chi, Kuangzhi Ge, Jiaming Liu +9",
       "paper_url": "https://arxiv.org/abs/2506.18897v2",
       "venue": "",
-      "citations": 33,
+      "citations": 34,
       "code_url": ""
     },
     {
@@ -11625,7 +11625,7 @@
       "authors": "Ying Chai, Litao Deng, Ruizhi Shao +6",
       "paper_url": "https://arxiv.org/abs/2506.14135v5",
       "venue": "Proceedings - IEEE ICRA/Proceedings",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -11745,7 +11745,7 @@
       "authors": "Hongyan Zhi, Peihao Chen, Siyuan Zhou +4",
       "paper_url": "https://arxiv.org/abs/2506.06199v1",
       "venue": "",
-      "citations": 62,
+      "citations": 63,
       "code_url": ""
     },
     {
@@ -11949,7 +11949,7 @@
       "authors": "Junyi Chen, Haoyi Zhu, Xianglong He +8",
       "paper_url": "https://arxiv.org/abs/2506.01103v1",
       "venue": "",
-      "citations": 62,
+      "citations": 63,
       "code_url": ""
     },
     {
@@ -11961,7 +11961,7 @@
       "authors": "Julian Quevedo, Ansh Kumar Sharma, Yixiang Sun +3",
       "paper_url": "https://arxiv.org/abs/2506.00613v3",
       "venue": "ICLR",
-      "citations": 168,
+      "citations": 172,
       "code_url": ""
     },
     {
@@ -11973,7 +11973,7 @@
       "authors": "Changyuan Zhao, Ruichen Zhang, Jiacheng Wang +5",
       "paper_url": "https://arxiv.org/abs/2506.00417v1",
       "venue": "IEEE Communications Magazine",
-      "citations": 34,
+      "citations": 33,
       "code_url": ""
     },
     {
@@ -11985,7 +11985,7 @@
       "authors": "Xiao Yu, Baolin Peng, Ruize Xu +5",
       "paper_url": "https://arxiv.org/abs/2506.00320v3",
       "venue": "",
-      "citations": 21,
+      "citations": 22,
       "code_url": ""
     },
     {
@@ -11997,7 +11997,7 @@
       "authors": "Kewei Lian, Shaofei Cai, Yitao Liang +1",
       "paper_url": "https://arxiv.org/abs/2505.22976v3",
       "venue": "",
-      "citations": 25,
+      "citations": 26,
       "code_url": ""
     },
     {
@@ -12033,7 +12033,7 @@
       "authors": "Nedko Savov, Naser Kazemi, Deheng Zhang +3",
       "paper_url": "https://arxiv.org/abs/2505.22246v3",
       "venue": "NeurIPS",
-      "citations": 32,
+      "citations": 33,
       "code_url": ""
     },
     {
@@ -12093,7 +12093,7 @@
       "authors": "Ryan Po, Yotam Nitzan, Richard Zhang +5",
       "paper_url": "https://arxiv.org/abs/2505.20171v1",
       "venue": "IEEE/CVF ICCV (ICCV)",
-      "citations": 114,
+      "citations": 116,
       "code_url": ""
     },
     {
@@ -12105,7 +12105,7 @@
       "authors": "Yaxuan Li, Yichen Zhu, Junjie Wen +2",
       "paper_url": "https://arxiv.org/abs/2505.19017v1",
       "venue": "",
-      "citations": 120,
+      "citations": 123,
       "code_url": ""
     },
     {
@@ -12177,7 +12177,7 @@
       "authors": "Ruijie Zheng, Jing Wang, Scott Reed +18",
       "paper_url": "https://arxiv.org/abs/2505.15659v1",
       "venue": "CoRL",
-      "citations": 230,
+      "citations": 232,
       "code_url": ""
     },
     {
@@ -12201,7 +12201,7 @@
       "authors": "Siqiao Huang, Jialong Wu, Qixing Zhou +2",
       "paper_url": "https://arxiv.org/abs/2505.14357v3",
       "venue": "ICLR",
-      "citations": 137,
+      "citations": 139,
       "code_url": ""
     },
     {
@@ -12261,7 +12261,7 @@
       "authors": "Wasu Top Piriyakulkij, Yichao Liang, Hao Tang +3",
       "paper_url": "https://arxiv.org/abs/2505.10819v4",
       "venue": "NeurIPS",
-      "citations": 44,
+      "citations": 46,
       "code_url": ""
     },
     {
@@ -12273,7 +12273,7 @@
       "authors": "Jun Guo, Xiaojian Ma, Yikai Wang +3",
       "paper_url": "https://arxiv.org/abs/2505.10075v1",
       "venue": "IEEE Robotics and Automation Letters",
-      "citations": 44,
+      "citations": 45,
       "code_url": ""
     },
     {
@@ -12297,7 +12297,7 @@
       "authors": "Yuhang Huang, Jiazhao Zhang, Shilong Zou +3",
       "paper_url": "https://arxiv.org/abs/2505.11528v6",
       "venue": "CoRL 2025",
-      "citations": 55,
+      "citations": 56,
       "code_url": ""
     },
     {
@@ -12333,7 +12333,7 @@
       "authors": "Hafez Ghaemi, Eilif Muller, Shahab Bakhtiari",
       "paper_url": "https://arxiv.org/abs/2505.03176v3",
       "venue": "NeurIPS",
-      "citations": 26,
+      "citations": 27,
       "code_url": ""
     },
     {
@@ -12417,7 +12417,7 @@
       "authors": "Haoyu Zhen, Qiao Sun, Hongxin Zhang +4",
       "paper_url": "https://arxiv.org/abs/2504.20995v1",
       "venue": "",
-      "citations": 144,
+      "citations": 145,
       "code_url": ""
     },
     {
@@ -12621,7 +12621,7 @@
       "authors": "Chenjie Hao, Weyl Lu, Yifan Xu +1",
       "paper_url": "https://arxiv.org/abs/2504.07095v1",
       "venue": "CVPR 2025",
-      "citations": 26,
+      "citations": 27,
       "code_url": ""
     },
     {
@@ -12669,7 +12669,7 @@
       "authors": "Chuning Zhu, Raymond Yu, Siyuan Feng +3",
       "paper_url": "https://arxiv.org/abs/2504.02792v3",
       "venue": "RSS",
-      "citations": 495,
+      "citations": 506,
       "code_url": ""
     },
     {
@@ -12681,7 +12681,7 @@
       "authors": "JB Lanier, Kyungmin Kim, Armin Karamzade +5",
       "paper_url": "https://arxiv.org/abs/2504.02252v1",
       "venue": "Learning for Dynamics and Control",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -12741,7 +12741,7 @@
       "authors": "Lloyd Russell, Anthony Hu, Lorenzo Bertoni +4",
       "paper_url": "https://arxiv.org/abs/2503.20523v1",
       "venue": "",
-      "citations": 294,
+      "citations": 297,
       "code_url": ""
     },
     {
@@ -12765,7 +12765,7 @@
       "authors": "Zergham Ahmed, Joshua B. Tenenbaum, Christopher J. Bates +1",
       "paper_url": "https://arxiv.org/abs/2503.20124v2",
       "venue": "Transactions on machine learning research",
-      "citations": 24,
+      "citations": 25,
       "code_url": ""
     },
     {
@@ -12777,7 +12777,7 @@
       "authors": " Aether Team, Haoyi Zhu, Yifan Wang +8",
       "paper_url": "https://arxiv.org/abs/2503.18945v3",
       "venue": "IEEE/CVF ICCV (ICCV)",
-      "citations": 157,
+      "citations": 159,
       "code_url": ""
     },
     {
@@ -12789,7 +12789,7 @@
       "authors": "Shenyuan Gao, Siyuan Zhou, Yilun Du +2",
       "paper_url": "https://arxiv.org/abs/2503.18938v4",
       "venue": "ICML 2025",
-      "citations": 185,
+      "citations": 186,
       "code_url": ""
     },
     {
@@ -12909,7 +12909,7 @@
       "authors": "Siyin Wang, Zhaoye Fei, Qinyuan Cheng +4",
       "paper_url": "https://arxiv.org/abs/2503.10480v1",
       "venue": "conference - Association for Computational Linguistics. Meeting",
-      "citations": 46,
+      "citations": 47,
       "code_url": ""
     },
     {
@@ -13065,7 +13065,7 @@
       "authors": "Dujun Nie, Xianda Guo, Yiqun Duan +2",
       "paper_url": "https://arxiv.org/abs/2503.02247v5",
       "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "citations": 124,
+      "citations": 126,
       "code_url": ""
     },
     {
@@ -13173,7 +13173,7 @@
       "authors": "Dacheng Li, Yunhao Fang, Yukang Chen +10",
       "paper_url": "https://arxiv.org/abs/2502.20694v1",
       "venue": "NeurIPS",
-      "citations": 229,
+      "citations": 233,
       "code_url": ""
     },
     {
@@ -13509,7 +13509,7 @@
       "authors": "Chenhao Li, Andreas Krause, Marco Hutter",
       "paper_url": "https://arxiv.org/abs/2501.10100v5",
       "venue": "",
-      "citations": 102,
+      "citations": 103,
       "code_url": ""
     },
     {
@@ -13605,7 +13605,7 @@
       "authors": "Yuntao Chen, Yuqi Wang, Zhaoxiang Zhang",
       "paper_url": "https://arxiv.org/abs/2412.18607v1",
       "venue": "IEEE/CVF ICCV (ICCV)",
-      "citations": 167,
+      "citations": 169,
       "code_url": ""
     },
     {
@@ -13617,7 +13617,7 @@
       "authors": "Leonardo Barcellona, Andrii Zadaianchuk, Davide Allegro +3",
       "paper_url": "https://arxiv.org/abs/2412.14957v2",
       "venue": "UvA-DARE (University of Amsterdam)",
-      "citations": 77,
+      "citations": 78,
       "code_url": ""
     },
     {
@@ -13797,7 +13797,7 @@
       "authors": "Amir Bar, Gaoyue Zhou, Danny Tran +2",
       "paper_url": "https://arxiv.org/abs/2412.03572v2",
       "venue": "CVPR 2025",
-      "citations": 533,
+      "citations": 538,
       "code_url": ""
     },
     {
@@ -13965,7 +13965,7 @@
       "authors": "Yu Gu, Kai Zhang, Yuting Ning +9",
       "paper_url": "https://arxiv.org/abs/2411.06559v2",
       "venue": "Transactions on machine learning research",
-      "citations": 215,
+      "citations": 217,
       "code_url": ""
     },
     {
@@ -13989,7 +13989,7 @@
       "authors": "Gaoyue Zhou, Hengkai Pan, Yann LeCun +1",
       "paper_url": "https://arxiv.org/abs/2411.04983v2",
       "venue": "ICML",
-      "citations": 806,
+      "citations": 825,
       "code_url": ""
     },
     {
@@ -14001,7 +14001,7 @@
       "authors": "Tim Pearce, Tabish Rashid, Dave Bignell +3",
       "paper_url": "https://arxiv.org/abs/2411.04434v2",
       "venue": "ICML",
-      "citations": 48,
+      "citations": 49,
       "code_url": ""
     },
     {
@@ -14025,7 +14025,7 @@
       "authors": "Bingyi Kang, Yang Yue, Rui Lu +5",
       "paper_url": "https://arxiv.org/abs/2411.02385v2",
       "venue": "ICML 2025",
-      "citations": 333,
+      "citations": 339,
       "code_url": ""
     },
     {
@@ -14085,7 +14085,7 @@
       "authors": "Huihan Liu, Yu Zhang, Vaarij Betala +4",
       "paper_url": "https://arxiv.org/abs/2410.22689v1",
       "venue": "CoRL 2024",
-      "citations": 68,
+      "citations": 70,
       "code_url": ""
     },
     {
@@ -14169,7 +14169,7 @@
       "authors": "Guosheng Zhao, Chaojun Ni, Xiaofeng Wang +9",
       "paper_url": "https://arxiv.org/abs/2410.13571v3",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 194,
+      "citations": 197,
       "code_url": ""
     },
     {
@@ -14181,7 +14181,7 @@
       "authors": "Hyungjoo Chae, Namyoung Kim, Kai Tzu-iunn Ong +6",
       "paper_url": "https://arxiv.org/abs/2410.13232v2",
       "venue": "ICLR 2025",
-      "citations": 187,
+      "citations": 189,
       "code_url": ""
     },
     {
@@ -14445,7 +14445,7 @@
       "authors": "Taoran Jiang, Yixuan Guan, Liqian Ma +7",
       "paper_url": "https://arxiv.org/abs/2409.08750v2",
       "venue": "IEEE Transactions on Robotics",
-      "citations": 22,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -14601,7 +14601,7 @@
       "authors": "Petr Anokhin, Nikita Semenov, Artyom Sorokin +4",
       "paper_url": "https://arxiv.org/abs/2407.04363v3",
       "venue": "IJCAI",
-      "citations": 203,
+      "citations": 206,
       "code_url": ""
     },
     {
@@ -14613,7 +14613,7 @@
       "authors": "Ignat Georgiev, Varun Giridhar, Nicklas Hansen +1",
       "paper_url": "https://arxiv.org/abs/2407.02466v3",
       "venue": "ICLR",
-      "citations": 49,
+      "citations": 51,
       "code_url": ""
     },
     {
@@ -14721,7 +14721,7 @@
       "authors": "Fangqi Zhu, Hongtao Wu, Song Guo +3",
       "paper_url": "https://arxiv.org/abs/2406.14540v2",
       "venue": "IEEE/CVF ICCV (ICCV)",
-      "citations": 272,
+      "citations": 274,
       "code_url": ""
     },
     {
@@ -14769,7 +14769,7 @@
       "authors": "Jad Abou-Chakra, Krishan Rana, Feras Dayoub +1",
       "paper_url": "https://arxiv.org/abs/2406.10788v1",
       "venue": "CoRL",
-      "citations": 61,
+      "citations": 62,
       "code_url": ""
     },
     {
@@ -14865,7 +14865,7 @@
       "authors": "Keyon Vafa, Justin Y. Chen, Ashesh Rambachan +2",
       "paper_url": "https://arxiv.org/abs/2406.03689v3",
       "venue": "NeurIPS",
-      "citations": 268,
+      "citations": 270,
       "code_url": ""
     },
     {
@@ -14913,7 +14913,7 @@
       "authors": "Nicklas Hansen, Jyothir S, Vlad Sobal +3",
       "paper_url": "https://arxiv.org/abs/2405.18418v3",
       "venue": "ICLR",
-      "citations": 59,
+      "citations": 60,
       "code_url": ""
     },
     {
@@ -14949,7 +14949,7 @@
       "authors": "Shenyuan Gao, Jiazhi Yang, Li Chen +5",
       "paper_url": "https://arxiv.org/abs/2405.17398v5",
       "venue": "NeurIPS 2024",
-      "citations": 561,
+      "citations": 567,
       "code_url": ""
     },
     {
@@ -14973,7 +14973,7 @@
       "authors": "Nicola Dainese, Matteo Merler, Minttu Alakuijala +1",
       "paper_url": "https://arxiv.org/abs/2405.15383v2",
       "venue": "NeurIPS 2024",
-      "citations": 118,
+      "citations": 120,
       "code_url": ""
     },
     {
@@ -14985,7 +14985,7 @@
       "authors": "Jialong Wu, Shaofeng Yin, Ningya Feng +4",
       "paper_url": "https://arxiv.org/abs/2405.15223v3",
       "venue": "NeurIPS 2024",
-      "citations": 275,
+      "citations": 278,
       "code_url": ""
     },
     {
@@ -15021,7 +15021,7 @@
       "authors": "Eloi Alonso, Adam Jelley, Vincent Micheli +4",
       "paper_url": "https://arxiv.org/abs/2405.12399v2",
       "venue": "NeurIPS 2024",
-      "citations": 595,
+      "citations": 600,
       "code_url": ""
     },
     {
@@ -15081,7 +15081,7 @@
       "authors": "Chen Min, Dawei Zhao, Liang Xiao +10",
       "paper_url": "https://arxiv.org/abs/2405.04390v1",
       "venue": "CVPR2024",
-      "citations": 190,
+      "citations": 191,
       "code_url": ""
     },
     {
@@ -15189,7 +15189,7 @@
       "authors": "Siyuan Zhou, Yilun Du, Jiaben Chen +3",
       "paper_url": "https://arxiv.org/abs/2404.12377v1",
       "venue": "",
-      "citations": 338,
+      "citations": 340,
       "code_url": ""
     },
     {
@@ -15201,7 +15201,7 @@
       "authors": "Hongxin Zhang, Zeyuan Wang, Qiushi Lyu +7",
       "paper_url": "https://arxiv.org/abs/2404.10775v3",
       "venue": "ICLR 2025",
-      "citations": 101,
+      "citations": 102,
       "code_url": ""
     },
     {
@@ -15297,7 +15297,7 @@
       "authors": "Haoyu Zhen, Xiaowen Qiu, Peihao Chen +5",
       "paper_url": "https://arxiv.org/abs/2403.09631v1",
       "venue": "ICML",
-      "citations": 525,
+      "citations": 526,
       "code_url": ""
     },
     {
@@ -15309,7 +15309,7 @@
       "authors": "Guosheng Zhao, Xiaofeng Wang, Zheng Zhu +4",
       "paper_url": "https://arxiv.org/abs/2403.06845v2",
       "venue": "AAAI Conference on Artificial Intelligence",
-      "citations": 339,
+      "citations": 341,
       "code_url": ""
     },
     {
@@ -15333,7 +15333,7 @@
       "authors": "Fachrina Dewi Puspitasari, Chaoning Zhang, Joseph Cho +13",
       "paper_url": "https://arxiv.org/abs/2403.05131v3",
       "venue": "",
-      "citations": 114,
+      "citations": 115,
       "code_url": ""
     },
     {
@@ -15369,7 +15369,7 @@
       "authors": "Quentin Garrido, Mahmoud Assran, Nicolas Ballas +3",
       "paper_url": "https://arxiv.org/abs/2403.00504v1",
       "venue": "",
-      "citations": 144,
+      "citations": 147,
       "code_url": ""
     },
     {
@@ -15393,7 +15393,7 @@
       "authors": "Qifeng Li, Xiaosong Jia, Shaobo Wang +1",
       "paper_url": "https://arxiv.org/abs/2402.16720v2",
       "venue": "ECCV 2024",
-      "citations": 214,
+      "citations": 215,
       "code_url": ""
     },
     {
@@ -15405,7 +15405,7 @@
       "authors": "Hao Tang, Darren Key, Kevin Ellis",
       "paper_url": "https://arxiv.org/abs/2402.12275v3",
       "venue": "NeurIPS",
-      "citations": 229,
+      "citations": 232,
       "code_url": ""
     },
     {
@@ -15453,7 +15453,7 @@
       "authors": "Michel Ma, Tianwei Ni, Clement Gehring +2",
       "paper_url": "https://arxiv.org/abs/2402.05290v2",
       "venue": "ICML",
-      "citations": 17,
+      "citations": 18,
       "code_url": ""
     },
     {
@@ -15537,7 +15537,7 @@
       "authors": "Tianhe Ren, Shilong Liu, Ailing Zeng +14",
       "paper_url": "https://arxiv.org/abs/2401.14159v1",
       "venue": "",
-      "citations": 2056,
+      "citations": 2059,
       "code_url": ""
     },
     {
@@ -15573,7 +15573,7 @@
       "authors": "Xiaofeng Wang, Zheng Zhu, Guan Huang +3",
       "paper_url": "https://arxiv.org/abs/2401.09985v1",
       "venue": "",
-      "citations": 127,
+      "citations": 129,
       "code_url": ""
     },
     {
@@ -15645,7 +15645,7 @@
       "authors": "Rahul Venkatesh, Honglin Chen, Kevin Feigelis +9",
       "paper_url": "https://arxiv.org/abs/2312.06721v3",
       "venue": "ECCV 2024",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -15657,7 +15657,7 @@
       "authors": "Zhiting Hu, Tianmin Shu",
       "paper_url": "https://arxiv.org/abs/2312.05230v1",
       "venue": "NeurIPS2023",
-      "citations": 76,
+      "citations": 77,
       "code_url": ""
     },
     {
@@ -15681,7 +15681,7 @@
       "authors": "Yuqi Wang, Jiawei He, Lue Fan +3",
       "paper_url": "https://arxiv.org/abs/2311.17918v1",
       "venue": "IEEE Computer Society Conference on CVPR/Proceedings - IEEE Computer Society Conference on CVPR/Proceedings",
-      "citations": 573,
+      "citations": 576,
       "code_url": ""
     },
     {
@@ -15777,7 +15777,7 @@
       "authors": "Lunjun Zhang, Yuwen Xiong, Ze Yang +3",
       "paper_url": "https://arxiv.org/abs/2311.01017v4",
       "venue": "ICLR 2024",
-      "citations": 158,
+      "citations": 159,
       "code_url": ""
     },
     {
@@ -15825,7 +15825,7 @@
       "authors": "Nicklas Hansen, Hao Su, Xiaolong Wang",
       "paper_url": "https://arxiv.org/abs/2310.16828v2",
       "venue": "ICLR 2024",
-      "citations": 1082,
+      "citations": 1095,
       "code_url": ""
     },
     {
@@ -15921,7 +15921,7 @@
       "authors": "Ilker Yildirim, L. A. Paul",
       "paper_url": "https://arxiv.org/abs/2310.04276v1",
       "venue": "Trends in Cognitive Sciences",
-      "citations": 203,
+      "citations": 205,
       "code_url": ""
     },
     {
@@ -15945,7 +15945,7 @@
       "authors": "Anthony Hu, Lloyd Russell, Hudson Yeo +5",
       "paper_url": "https://arxiv.org/abs/2309.17080v1",
       "venue": "",
-      "citations": 1043,
+      "citations": 1048,
       "code_url": ""
     },
     {
@@ -15981,7 +15981,7 @@
       "authors": "Xiaofeng Wang, Zheng Zhu, Guan Huang +3",
       "paper_url": "https://arxiv.org/abs/2309.09777v2",
       "venue": "Lecture notes in computer science",
-      "citations": 768,
+      "citations": 773,
       "code_url": ""
     },
     {
@@ -16005,7 +16005,7 @@
       "authors": "Neel Nanda, Andrew Lee, Martin Wattenberg",
       "paper_url": "https://arxiv.org/abs/2309.00941v2",
       "venue": "BlackboxNLP",
-      "citations": 516,
+      "citations": 519,
       "code_url": ""
     },
     {
@@ -16137,7 +16137,7 @@
       "authors": "Lionel Wong, Gabriel Grand, Alexander K. Lew +4",
       "paper_url": "https://arxiv.org/abs/2306.12672v2",
       "venue": "",
-      "citations": 224,
+      "citations": 226,
       "code_url": ""
     },
     {
@@ -16245,7 +16245,7 @@
       "authors": "Shibo Hao, Yi Gu, Haodi Ma +4",
       "paper_url": "https://arxiv.org/abs/2305.14992v2",
       "venue": "EMNLP 2023",
-      "citations": 1542,
+      "citations": 1547,
       "code_url": ""
     },
     {
@@ -16257,7 +16257,7 @@
       "authors": "Lin Guan, Karthik Valmeekam, Sarath Sreedharan +1",
       "paper_url": "https://arxiv.org/abs/2305.14909v2",
       "venue": "NeurIPS 2023",
-      "citations": 453,
+      "citations": 456,
       "code_url": ""
     },
     {
@@ -16413,7 +16413,7 @@
       "authors": "Zhejun Zhang, Alexander Liniger, Dengxin Dai +2",
       "paper_url": "https://arxiv.org/abs/2303.04116v2",
       "venue": "ICRA 2023",
-      "citations": 114,
+      "citations": 116,
       "code_url": ""
     },
     {
@@ -16449,7 +16449,7 @@
       "authors": "Younggyo Seo, Junsu Kim, Stephen James +3",
       "paper_url": "https://arxiv.org/abs/2302.02408v2",
       "venue": "ICML 2023",
-      "citations": 143,
+      "citations": 144,
       "code_url": ""
     },
     {
@@ -16533,7 +16533,7 @@
       "authors": "Danijar Hafner, Jurgis Pasukonis, Jimmy Ba +1",
       "paper_url": "https://arxiv.org/abs/2301.04104v2",
       "venue": "Nature",
-      "citations": 3271,
+      "citations": 3296,
       "code_url": ""
     },
     {
@@ -16701,7 +16701,7 @@
       "authors": "Tongzhou Wang, Simon S. Du, Antonio Torralba +3",
       "paper_url": "https://arxiv.org/abs/2206.15477v6",
       "venue": "ICML",
-      "citations": 95,
+      "citations": 96,
       "code_url": ""
     },
     {
@@ -16737,7 +16737,7 @@
       "authors": "Philipp Wu, Alejandro Escontrela, Danijar Hafner +2",
       "paper_url": "https://arxiv.org/abs/2206.14176v1",
       "venue": "CoRL",
-      "citations": 712,
+      "citations": 717,
       "code_url": ""
     },
     {
@@ -17073,7 +17073,7 @@
       "authors": "Jing Yu Koh, Honglak Lee, Yinfei Yang +2",
       "paper_url": "https://arxiv.org/abs/2105.08756v2",
       "venue": "ICCV 2021",
-      "citations": 194,
+      "citations": 196,
       "code_url": ""
     },
     {
@@ -17109,7 +17109,7 @@
       "authors": "Dani\u00ebl Willemsen, Mario Coppola, Guido C. H. E. de Croon",
       "paper_url": "https://arxiv.org/abs/2103.03662v1",
       "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "citations": 63,
+      "citations": 64,
       "code_url": ""
     },
     {
@@ -17181,7 +17181,7 @@
       "authors": "Danijar Hafner, Timothy Lillicrap, Mohammad Norouzi +1",
       "paper_url": "https://arxiv.org/abs/2010.02193v4",
       "venue": "ICLR 2021",
-      "citations": 1706,
+      "citations": 1712,
       "code_url": ""
     },
     {
@@ -17193,7 +17193,7 @@
       "authors": "Zhixuan Lin, Yi-Fu Wu, Skand Peri +3",
       "paper_url": "https://arxiv.org/abs/2010.02054v1",
       "venue": "ICML 2020",
-      "citations": 106,
+      "citations": 108,
       "code_url": ""
     },
     {
@@ -17217,7 +17217,7 @@
       "authors": "Ramanan Sekar, Oleh Rybkin, Kostas Daniilidis +3",
       "paper_url": "https://arxiv.org/abs/2005.05960v2",
       "venue": "ICML 2020",
-      "citations": 622,
+      "citations": 625,
       "code_url": ""
     },
     {
@@ -17265,7 +17265,7 @@
       "authors": "Thomas Kipf, Elise van der Pol, Max Welling",
       "paper_url": "https://arxiv.org/abs/1911.12247v2",
       "venue": "ICLR 2020",
-      "citations": 366,
+      "citations": 369,
       "code_url": ""
     },
     {
@@ -17277,7 +17277,7 @@
       "authors": "C. Daniel Freeman, Luke Metz, David Ha",
       "paper_url": "https://arxiv.org/abs/1910.13038v2",
       "venue": "NeurIPS 2019",
-      "citations": 43,
+      "citations": 44,
       "code_url": ""
     },
     {
@@ -17385,7 +17385,7 @@
       "authors": "David Ha, J\u00fcrgen Schmidhuber",
       "paper_url": "https://arxiv.org/abs/1809.01999v1",
       "venue": "NIPS 2018",
-      "citations": 1635,
+      "citations": 1649,
       "code_url": ""
     },
     {
@@ -17421,7 +17421,7 @@
       "authors": "David Ha, J\u00fcrgen Schmidhuber",
       "paper_url": "https://arxiv.org/abs/1803.10122v4",
       "venue": "",
-      "citations": 3007,
+      "citations": 3026,
       "code_url": ""
     },
     {
@@ -17817,7 +17817,7 @@
       "authors": "L. \u00c1. Gergely, T. Harko, M. Dwornik +2",
       "paper_url": "https://arxiv.org/abs/1105.0159v2",
       "venue": "Monthly Notices of the Royal Astronomical Society",
-      "citations": 43,
+      "citations": 44,
       "code_url": ""
     },
     {
@@ -17985,7 +17985,7 @@
       "authors": "F. Rahaman, M. Kalam, A. DeBenedictis +2",
       "paper_url": "https://arxiv.org/abs/0802.3453v2",
       "venue": "Monthly Notices of the Royal Astronomical Society",
-      "citations": 52,
+      "citations": 53,
       "code_url": ""
     },
     {
@@ -18621,7 +18621,7 @@
       "authors": "Yongjie Bai, Hanting Wang, Mingtong Dai +3",
       "paper_url": "https://arxiv.org/abs/2607.02195v1",
       "venue": "",
-      "citations": 7,
+      "citations": 8,
       "code_url": ""
     },
     {
@@ -18633,7 +18633,7 @@
       "authors": "Byeongguk Jeon, Seonghyeon Ye, JaeHyeok Doo +4",
       "paper_url": "https://arxiv.org/abs/2607.01060v1",
       "venue": "ICML 2026",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -18681,7 +18681,7 @@
       "authors": "Wei-Cheng Tseng, Gashon Hussein, Yuzhu Dong +9",
       "paper_url": "https://arxiv.org/abs/2606.18610v3",
       "venue": "",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -18693,7 +18693,7 @@
       "authors": "Yuhang Huang, Xuan Lv, Junyan Xu +25",
       "paper_url": "https://arxiv.org/abs/2606.18375v3",
       "venue": "",
-      "citations": 8,
+      "citations": 10,
       "code_url": ""
     },
     {
@@ -18705,7 +18705,7 @@
       "authors": "Jisang Han, Seonghu Jeon, Jaewoo Jung +7",
       "paper_url": "https://arxiv.org/abs/2606.17046v2",
       "venue": "",
-      "citations": 41,
+      "citations": 44,
       "code_url": ""
     },
     {
@@ -18717,7 +18717,7 @@
       "authors": "Jialei Chen, Kai Wang, Kang Chen +9",
       "paper_url": "https://arxiv.org/abs/2606.15768v1",
       "venue": "",
-      "citations": 136,
+      "citations": 141,
       "code_url": ""
     },
     {
@@ -18777,7 +18777,7 @@
       "authors": "Sizhe Lester Li, Evan Kim, Xingjian Bai +4",
       "paper_url": "https://arxiv.org/abs/2605.27817v1",
       "venue": "",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -18789,7 +18789,7 @@
       "authors": "Boxiang Qiu, Liliang Chen, Yue Liao +12",
       "paper_url": "https://arxiv.org/abs/2605.27491v1",
       "venue": "",
-      "citations": 33,
+      "citations": 36,
       "code_url": ""
     },
     {
@@ -18825,7 +18825,7 @@
       "authors": "Zilin Zhu, Longteng Guo, Yanghong Mei +5",
       "paper_url": "https://arxiv.org/abs/2605.14504v2",
       "venue": "",
-      "citations": 9,
+      "citations": 10,
       "code_url": ""
     },
     {
@@ -18861,7 +18861,7 @@
       "authors": "Hao Chen, Jiaming Liu, Zhonghao Yan +10",
       "paper_url": "https://arxiv.org/abs/2604.28192v3",
       "venue": "",
-      "citations": 12,
+      "citations": 13,
       "code_url": ""
     },
     {
@@ -18873,7 +18873,7 @@
       "authors": " MotuBrain Team, Chendong Xiang, Fan Bao +17",
       "paper_url": "https://arxiv.org/abs/2604.27792v2",
       "venue": "",
-      "citations": 107,
+      "citations": 108,
       "code_url": ""
     },
     {
@@ -18897,7 +18897,7 @@
       "authors": "Zijian Song, Qichang Li, Jiawei Zhou +4",
       "paper_url": "https://arxiv.org/abs/2604.12908v1",
       "venue": "ACM International Conference on Multimedia (ACM MM)",
-      "citations": 13,
+      "citations": 14,
       "code_url": ""
     },
     {
@@ -18957,7 +18957,7 @@
       "authors": "Yuzhi Chen, Ronghan Chen, Dongjie Huo +11",
       "paper_url": "https://arxiv.org/abs/2603.23376v2",
       "venue": "",
-      "citations": 53,
+      "citations": 54,
       "code_url": ""
     },
     {
@@ -19005,7 +19005,7 @@
       "authors": "Yixuan Wang, Rhythm Syed, Fangyu Wu +7",
       "paper_url": "https://arxiv.org/abs/2603.08546v1",
       "venue": "RSS",
-      "citations": 70,
+      "citations": 73,
       "code_url": ""
     },
     {
@@ -19041,7 +19041,7 @@
       "authors": "Haojun Chen, Zili Zou, Chengdong Ma +4",
       "paper_url": "https://arxiv.org/abs/2602.11978v2",
       "venue": "",
-      "citations": 1,
+      "citations": 2,
       "code_url": ""
     },
     {
@@ -19137,7 +19137,7 @@
       "authors": " Gemini Robotics Team, Krzysztof Choromanski, Coline Devin +20",
       "paper_url": "https://arxiv.org/abs/2512.10675v2",
       "venue": "",
-      "citations": 107,
+      "citations": 109,
       "code_url": ""
     },
     {
@@ -19389,7 +19389,7 @@
       "authors": "Youpeng Wen, Junfan Lin, Yi Zhu +4",
       "paper_url": "https://arxiv.org/abs/2411.09153v1",
       "venue": "NeurIPS 2024",
-      "citations": 89,
+      "citations": 91,
       "code_url": ""
     },
     {
@@ -19449,7 +19449,7 @@
       "authors": "Skand Peri, Iain Lee, Chanho Kim +3",
       "paper_url": "https://arxiv.org/abs/2404.18926v1",
       "venue": "Proceedings - IEEE ICRA/Proceedings",
-      "citations": 26,
+      "citations": 27,
       "code_url": ""
     },
     {
@@ -19473,7 +19473,7 @@
       "authors": "Guanxing Lu, Shiyi Zhang, Ziwei Wang +3",
       "paper_url": "https://arxiv.org/abs/2403.08321v2",
       "venue": "Lecture notes in computer science",
-      "citations": 212,
+      "citations": 213,
       "code_url": ""
     },
     {
@@ -19557,7 +19557,7 @@
       "authors": "Oier Mees, Lukas Hermann, Erick Rosete-Beas +1",
       "paper_url": "https://arxiv.org/abs/2112.03227v4",
       "venue": "IEEE Robotics and Automation Letters",
-      "citations": 1120,
+      "citations": 1129,
       "code_url": ""
     },
     {
@@ -19701,7 +19701,7 @@
       "authors": "Hongyu Li, Wanjia Fu, Xiaoyan Cong +11",
       "paper_url": "https://arxiv.org/abs/2607.05390v1",
       "venue": "ECCV 2026",
-      "citations": 8,
+      "citations": 9,
       "code_url": ""
     },
     {
@@ -19905,7 +19905,7 @@
       "authors": " GigaWorld Team, Angyuan Ma, Boyuan Wang +24",
       "paper_url": "https://arxiv.org/abs/2607.02642v1",
       "venue": "",
-      "citations": 39,
+      "citations": 41,
       "code_url": ""
     },
     {
@@ -19965,7 +19965,7 @@
       "authors": "Ting-Bing Xu, Jiacheng Sui, Zhe Gao +12",
       "paper_url": "https://arxiv.org/abs/2606.31672v3",
       "venue": "",
-      "citations": 24,
+      "citations": 25,
       "code_url": ""
     },
     {
@@ -19989,7 +19989,7 @@
       "authors": "Xinyuan Song, Zekun Cai",
       "paper_url": "https://arxiv.org/abs/2606.31399v2",
       "venue": "",
-      "citations": 2,
+      "citations": 3,
       "code_url": ""
     },
     {
@@ -20157,7 +20157,7 @@
       "authors": "Xinyuan Chen, Haoyu Guo, Shi Guo +10",
       "paper_url": "https://arxiv.org/abs/2607.06401v1",
       "venue": "",
-      "citations": 14,
+      "citations": 15,
       "code_url": ""
     },
     {
@@ -20169,7 +20169,7 @@
       "authors": "Team Moxin, Deyi Ji, Tianrun Chen +26",
       "paper_url": "https://arxiv.org/abs/2607.06216v1",
       "venue": "",
-      "citations": 4,
+      "citations": 5,
       "code_url": ""
     },
     {
@@ -20373,7 +20373,7 @@
       "authors": "Yufan Wei, Kun Zhou, Lingjun Mao +9",
       "paper_url": "https://arxiv.org/abs/2607.09185v1",
       "venue": "",
-      "citations": 15,
+      "citations": 16,
       "code_url": ""
     },
     {
@@ -20529,7 +20529,7 @@
       "authors": "Haoyu Chen, Kaichen Zhou, Hang Hua +11",
       "paper_url": "https://arxiv.org/abs/2606.27537v5",
       "venue": "Lecture notes in computer science",
-      "citations": 36,
+      "citations": 37,
       "code_url": ""
     },
     {
@@ -20601,7 +20601,7 @@
       "authors": "Byeongguk Jeon, Seonghyeon Ye, JaeHyeok Doo +4",
       "paper_url": "https://arxiv.org/abs/2607.01060v2",
       "venue": "",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -20613,7 +20613,7 @@
       "authors": " MotuBrain Team, Chendong Xiang, Fan Bao +17",
       "paper_url": "https://arxiv.org/abs/2604.27792v3",
       "venue": "",
-      "citations": 107,
+      "citations": 108,
       "code_url": ""
     },
     {
@@ -20685,7 +20685,7 @@
       "authors": "Byeongguk Jeon, Seonghyeon Ye, JaeHyeok Doo +4",
       "paper_url": "https://arxiv.org/abs/2607.01060v3",
       "venue": "",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -20697,7 +20697,7 @@
       "authors": " Motubrain Team, Chendong Xiang, Fan Bao +17",
       "paper_url": "https://arxiv.org/abs/2604.27792v4",
       "venue": "",
-      "citations": 107,
+      "citations": 108,
       "code_url": ""
     },
     {
@@ -20841,7 +20841,7 @@
       "authors": "Byeongguk Jeon, Seonghyeon Ye, JaeHyeok Doo +4",
       "paper_url": "https://arxiv.org/abs/2607.01060v4",
       "venue": "",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -20853,7 +20853,7 @@
       "authors": " Motubrain Team, Chendong Xiang, Fan Bao +17",
       "paper_url": "https://arxiv.org/abs/2604.27792v5",
       "venue": "",
-      "citations": 107,
+      "citations": 108,
       "code_url": ""
     },
     {
@@ -20925,7 +20925,7 @@
       "authors": "Francois Porcher, Nicolas Carion, Karteek Alahari +1",
       "paper_url": "https://arxiv.org/abs/2606.29059v2",
       "venue": "",
-      "citations": 15,
+      "citations": 16,
       "code_url": ""
     },
     {
@@ -20937,7 +20937,7 @@
       "authors": "Zherui Yang, Fan Liu, Hao Liu",
       "paper_url": "https://arxiv.org/abs/2607.15901v1",
       "venue": "",
-      "citations": 2,
+      "citations": 3,
       "code_url": ""
     },
     {
@@ -20961,7 +20961,7 @@
       "authors": "Xue Yu, Bo Yuan, Pengshuai Yang +3",
       "paper_url": "https://arxiv.org/abs/2607.15550v1",
       "venue": "ACM International Conference on Multimedia (ACM MM)",
-      "citations": 10,
+      "citations": 11,
       "code_url": ""
     },
     {
@@ -21009,7 +21009,7 @@
       "authors": "Letian Cheng, Qi Zhang, Yisen Wang",
       "paper_url": "https://arxiv.org/abs/2607.17973v1",
       "venue": "",
-      "citations": 17,
+      "citations": 19,
       "code_url": ""
     },
     {
@@ -21105,7 +21105,7 @@
       "authors": "Haoyu Chen, Kaichen Zhou, Hang Hua +11",
       "paper_url": "https://arxiv.org/abs/2606.27537v6",
       "venue": "Lecture notes in computer science",
-      "citations": 36,
+      "citations": 37,
       "code_url": ""
     },
     {
@@ -21177,7 +21177,7 @@
       "authors": "Hadi Alzayer, Wenlong Huang, Haonan Chen +8",
       "paper_url": "https://arxiv.org/abs/2607.19343v1",
       "venue": "",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -21189,7 +21189,7 @@
       "authors": "Guanxiong Chen, Qianjun Xia, Jiawei Peng +20",
       "paper_url": "https://arxiv.org/abs/2607.19190v1",
       "venue": "",
-      "citations": 54,
+      "citations": 55,
       "code_url": ""
     },
     {
@@ -21249,7 +21249,7 @@
       "authors": " AlayaWorld Team, Kaipeng Zhang, Chuanhao Li +15",
       "paper_url": "https://arxiv.org/abs/2607.18367v1",
       "venue": "",
-      "citations": 23,
+      "citations": 24,
       "code_url": ""
     },
     {
@@ -21345,7 +21345,7 @@
       "authors": "Guanxiong Chen, Qianjun Xia, Jiawei Peng +20",
       "paper_url": "https://arxiv.org/abs/2607.19190v2",
       "venue": "",
-      "citations": 54,
+      "citations": 55,
       "code_url": ""
     },
     {
@@ -21417,7 +21417,7 @@
       "authors": "Byungjun Kim, Taeksoo Kim, Hyunsoo Cha +1",
       "paper_url": "https://arxiv.org/abs/2607.22535v1",
       "venue": "",
-      "citations": 20,
+      "citations": 21,
       "code_url": ""
     },
     {
@@ -21441,7 +21441,7 @@
       "authors": "Xiangteng Zhang, Yang Guan, Bo Zhang +2",
       "paper_url": "https://arxiv.org/abs/2607.22430v1",
       "venue": "",
-      "citations": 21,
+      "citations": 23,
       "code_url": ""
     },
     {
@@ -21501,7 +21501,7 @@
       "authors": "Guanxiong Chen, Qianjun Xia, Jiawei Peng +21",
       "paper_url": "https://arxiv.org/abs/2607.19190v3",
       "venue": "",
-      "citations": 54,
+      "citations": 55,
       "code_url": ""
     },
     {
@@ -21525,7 +21525,7 @@
       "authors": " NVIDIA,  :, Aarti Basant +32",
       "paper_url": "https://arxiv.org/abs/2606.03159v2",
       "venue": "",
-      "citations": 45,
+      "citations": 47,
       "code_url": ""
     },
     {
@@ -21597,7 +21597,7 @@
       "authors": "Xiangteng Zhang, Yang Guan, Bo Zhang +3",
       "paper_url": "https://arxiv.org/abs/2607.22430v2",
       "venue": "",
-      "citations": 21,
+      "citations": 23,
       "code_url": ""
     },
     {
@@ -21645,7 +21645,7 @@
       "authors": "Junhan Sun, Hao Zhao, Guofeng Zhang",
       "paper_url": "https://arxiv.org/abs/2607.26056v1",
       "venue": "",
-      "citations": 31,
+      "citations": 39,
       "code_url": ""
     },
     {
@@ -21669,7 +21669,7 @@
       "authors": "Jiacong Xu, Hanwen Jiang, Zhixin Shu +3",
       "paper_url": "https://arxiv.org/abs/2607.26037v1",
       "venue": "",
-      "citations": 34,
+      "citations": 35,
       "code_url": ""
     },
     {
@@ -21693,7 +21693,7 @@
       "authors": "Zhaoyan Chen, Zhongxiu Cong, Zhuanfeng Jin +7",
       "paper_url": "https://arxiv.org/abs/2607.25242v1",
       "venue": "",
-      "citations": 7,
+      "citations": 8,
       "code_url": ""
     },
     {
@@ -46441,6 +46441,6 @@
       "code_url": null
     }
   ],
-  "last_updated": "2026-12-19T15:12:42.754009Z",
+  "last_updated": "2026-12-20T15:25:47.390473Z",
   "total": 3870
 }
