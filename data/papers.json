@@ -6321,7 +6321,7 @@
       "authors": "Jingxuan Wei, Siyuan Li, Yuhang Xu +21",
       "paper_url": "https://arxiv.org/abs/2602.23152v1",
       "venue": "",
-      "citations": 7,
+      "citations": 8,
       "code_url": ""
     },
     {
@@ -13029,7 +13029,7 @@
       "authors": "Yifei Yuan, Anders S\u00f8gaard",
       "paper_url": "https://arxiv.org/abs/2503.04421v1",
       "venue": "ICLR",
-      "citations": 22,
+      "citations": 23,
       "code_url": ""
     },
     {
@@ -13989,7 +13989,7 @@
       "authors": "Gaoyue Zhou, Hengkai Pan, Yann LeCun +1",
       "paper_url": "https://arxiv.org/abs/2411.04983v2",
       "venue": "ICML",
-      "citations": 882,
+      "citations": 883,
       "code_url": ""
     },
     {
@@ -15321,7 +15321,7 @@
       "authors": "Deshun Yang, Luhui Hu, Yu Tian +5",
       "paper_url": "https://arxiv.org/abs/2403.07944v1",
       "venue": "",
-      "citations": 32,
+      "citations": 33,
       "code_url": ""
     },
     {
@@ -15537,7 +15537,7 @@
       "authors": "Tianhe Ren, Shilong Liu, Ailing Zeng +14",
       "paper_url": "https://arxiv.org/abs/2401.14159v1",
       "venue": "",
-      "citations": 2095,
+      "citations": 2096,
       "code_url": ""
     },
     {
@@ -15573,7 +15573,7 @@
       "authors": "Xiaofeng Wang, Zheng Zhu, Guan Huang +3",
       "paper_url": "https://arxiv.org/abs/2401.09985v1",
       "venue": "",
-      "citations": 130,
+      "citations": 131,
       "code_url": ""
     },
     {
@@ -15825,7 +15825,7 @@
       "authors": "Nicklas Hansen, Hao Su, Xiaolong Wang",
       "paper_url": "https://arxiv.org/abs/2310.16828v2",
       "venue": "ICLR 2024",
-      "citations": 1143,
+      "citations": 1144,
       "code_url": ""
     },
     {
@@ -16245,7 +16245,7 @@
       "authors": "Shibo Hao, Yi Gu, Haodi Ma +4",
       "paper_url": "https://arxiv.org/abs/2305.14992v2",
       "venue": "EMNLP 2023",
-      "citations": 1563,
+      "citations": 1564,
       "code_url": ""
     },
     {
@@ -16533,7 +16533,7 @@
       "authors": "Danijar Hafner, Jurgis Pasukonis, Jimmy Ba +1",
       "paper_url": "https://arxiv.org/abs/2301.04104v2",
       "venue": "Nature",
-      "citations": 3394,
+      "citations": 3398,
       "code_url": ""
     },
     {
@@ -17109,7 +17109,7 @@
       "authors": "Dani\u00ebl Willemsen, Mario Coppola, Guido C. H. E. de Croon",
       "paper_url": "https://arxiv.org/abs/2103.03662v1",
       "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "citations": 64,
+      "citations": 65,
       "code_url": ""
     },
     {
@@ -17181,7 +17181,7 @@
       "authors": "Danijar Hafner, Timothy Lillicrap, Mohammad Norouzi +1",
       "paper_url": "https://arxiv.org/abs/2010.02193v4",
       "venue": "ICLR 2021",
-      "citations": 1734,
+      "citations": 1736,
       "code_url": ""
     },
     {
@@ -17421,7 +17421,7 @@
       "authors": "David Ha, J\u00fcrgen Schmidhuber",
       "paper_url": "https://arxiv.org/abs/1803.10122v4",
       "venue": "",
-      "citations": 3103,
+      "citations": 3107,
       "code_url": ""
     },
     {
@@ -48493,6 +48493,6 @@
       "code_url": null
     }
   ],
-  "last_updated": "2026-12-27T16:15:34.506477Z",
+  "last_updated": "2026-12-28T20:11:46.336016Z",
   "total": 4041
 }
